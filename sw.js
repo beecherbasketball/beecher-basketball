@@ -1,5 +1,7 @@
+// OneSignal push handling (alerts), then our offline cache.
+try { importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js'); } catch (e) {}
 // Network first so new scores show right away; falls back to the saved copy when offline.
-const C = 'beecher-v1';
+const C = 'beecher-v2';
 const PRE = ['./', 'girls/', 'boys/', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(PRE))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x))))); self.clients.claim(); });

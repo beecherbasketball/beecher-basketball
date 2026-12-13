@@ -31,6 +31,13 @@ for rel, (p, g, b) in PAGES.items():
         s = s.replace("https://claude.ai/artifact/" + slug, local)
     if MARK not in s:
         s = re.sub(r"<head>", "<head>" + MARK + head(p), s, count=1, flags=re.I)
+    appid = (ROOT / "onesignal_app_id.txt").read_text().strip() if (ROOT / "onesignal_app_id.txt").exists() else ""
+    s = re.sub(r"<!--alerts-->.*?<!--/alerts-->", "", s, flags=re.S)
+    if appid:
+        team = "girls" if rel.startswith("girls") else "boys"
+        snip = (ROOT / "tools/alerts.html").read_text(encoding="utf-8").replace("__APPID__", appid).replace("__TEAM__", team).strip()
+        i = s.lower().rfind("</body>")
+        s = s[:i] + snip + s[i:] if i >= 0 else s + snip
     f.write_text(s, encoding="utf-8")
     left = s.count("claude.ai/artifact/")
     print(rel, "ok", "| leftover artifact links:", left)

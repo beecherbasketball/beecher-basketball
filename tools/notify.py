@@ -1,0 +1,84 @@
+"""Fan alerts through OneSignal. Runs in GitHub Actions (see .github/workflows/notify.yml).
+
+MODE=push    : compares each team's schedule (bg-state in girls/boys index.html) before and after the push
+               and sends "Final" alerts for games that just got a score. Also sends any manual lines
+               'notify <girls|boys|both>: Title | Body' found in the pushed commit messages.
+MODE=gameday : sends "Game day" alerts for today's games (Central time), with the preview's first sentence.
+"""
+import json, os, re, subprocess, sys, urllib.request, datetime
+BASE = "https://beecherbasketball.github.io/beecher-basketball/"
+TEAMS = ("girls", "boys")
+APP = open("onesignal_app_id.txt").read().strip() if os.path.exists("onesignal_app_id.txt") else ""
+KEY = os.environ.get("KEY", "")
+
+def state(html):
+    m = re.search(r'<script id="?bg-state"?[^>]*>(.*?)</script>', html or "", re.S)
+    try: return json.loads(m.group(1)) if m else {}
+    except Exception: return {}
+
+def at_rev(rev, path):
+    try: return subprocess.run(["git", "show", f"{rev}:{path}"], capture_output=True, text=True, check=True).stdout
+    except Exception: return ""
+
+def first_sentence(t):
+    t = (t or "").strip().split("\n")[0]
+    m = re.match(r"(.+?[.!?])(\s|$)", t)
+    return (m.group(1) if m else t)[:180]
+
+def send(team, title, body, hash_=""):
+    teams = ["girls", "boys"] if team == "both" else [team]
+    filters = []
+    for i, t in enumerate(teams):
+        if i: filters.append({"operator": "OR"})
+        filters.append({"field": "tag", "key": t, "relation": "=", "value": "1"})
+    data = {"app_id": APP, "target_channel": "push", "filters": filters,
+            "headings": {"en": title}, "contents": {"en": body or title},
+            "url": BASE + ("boys/" if team == "boys" else "girls/") + hash_,
+            "chrome_web_icon": BASE + "icon-192.png"}
+    print("SEND", team, "|", title, "|", body)
+    if os.environ.get("DRY"): return 0
+    req = urllib.request.Request("https://api.onesignal.com/notifications", json.dumps(data).encode(),
+                                 {"Content-Type": "application/json", "Authorization": "Key " + KEY})
+    try:
+        with urllib.request.urlopen(req) as r: print("  ->", r.status, r.read()[:200]); return 0
+    except urllib.error.HTTPError as e:
+        print("  FAILED", e.code, e.read()[:300]); return 1
+
+def final_title(g):
+    us, them = g["bs"], g["os"]
+    w, l = (("Beecher", us), (g["opp"], them)) if us > them else ((g["opp"], them), ("Beecher", us))
+    return f"{'Final/OT' if g.get('ot') else 'Final'}: {w[0]} {w[1]}, {l[0]} {l[1]}"
+
+def main():
+    if not APP or (not KEY and not os.environ.get("DRY")):
+        print("Alerts not set up yet (need onesignal_app_id.txt and ONESIGNAL_API_KEY)."); return 0
+    mode, fail = os.environ.get("MODE", "push"), 0
+    if mode == "push":
+        before = os.environ.get("BEFORE", "")
+        for t in TEAMS:
+            old = {g.get("id"): g for g in state(at_rev(before, f"{t}/index.html")).get("games", [])} if before else {}
+            for g in state(open(f"{t}/index.html", encoding="utf-8").read()).get("games", []):
+                o = old.get(g.get("id"))
+                if g.get("bs") is not None and g.get("os") is not None and o is not None and o.get("bs") is None:
+                    body = first_sentence(g.get("recap")) or "Tap for the box score."
+                    fail |= send(t, final_title(g), body, f"#box-{g['id']}" if g.get("box") else "")
+        msgs = json.loads(os.environ.get("COMMITS") or "[]")
+        lines = [l for c in msgs for l in c.get("message", "").splitlines()] + [os.environ.get("LINE", "")]
+        for l in lines:
+            m = re.match(r"\s*notify (girls|boys|both):\s*(.+)", l, re.I)
+            if m:
+                title, _, body = m.group(2).partition(" | ")
+                fail |= send(m.group(1).lower(), title.strip(), body.strip())
+    else:
+        today = (datetime.datetime.utcnow() - datetime.timedelta(hours=6)).date().isoformat()
+        for t in TEAMS:
+            for g in state(open(f"{t}/index.html", encoding="utf-8").read()).get("games", []):
+                if g.get("date") == today and g.get("bs") is None:
+                    where = "vs." if g.get("ha") == "H" else "at"
+                    title = f"Game day: Beecher {where} {g['opp']}, {g.get('time','')}".rstrip(", ")
+                    pv = g.get("preview")
+                    body = first_sentence(pv.get("intro") if isinstance(pv, dict) else "") or "Preview and watch link in the app."
+                    fail |= send(t, title, body)
+    return fail
+
+sys.exit(main())

@@ -22,3 +22,11 @@ Steps after you publish (only the files you changed):
    sw.js is network-first, so no cache bump is needed.
 
 Never push app-only edits that are not on claude.ai first.
+
+## Fan alerts (OneSignal push)
+- Automatic. When a pushed sync gives a game its final score (bs/os in bg-state), GitHub sends a "Final: Winner X, Loser Y" alert
+  (body = first sentence of the recap). So push the score update promptly at the final. Don't push test or placeholder scores.
+- A "Game day" alert goes out automatically at 8 AM Central for each game that day, using the first sentence of the preview intro.
+  So make sure the preview is in the synced site before 8 AM.
+- Manual one-off: add a line to the commit message: notify girls|boys|both: Title | Body
+- The "Alerts" button on both team pages is added by tools/pwa_build.py (needs onesignal_app_id.txt). Always run the build after copying index.html.
