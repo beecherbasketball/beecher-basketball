@@ -1271,4 +1271,50 @@ setInterval(function(){if(!document.querySelector('.ovl'))render();},60000);
 </script>
 </body></html>
 
-</body></html>
+<!--alerts--><style>
+#bbAl{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:9998;display:flex;align-items:center;gap:6px;height:44px;padding:0 16px;border:0;border-radius:22px;background:#f26a1b;color:#000;font:700 15px system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.45);cursor:pointer}
+#bbAl svg{width:18px;height:18px}
+#bbAs{position:fixed;inset:0;z-index:9999;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6)}
+#bbAs.on{display:flex}
+#bbAs .p{width:min(420px,100%);margin:0 8px calc(8px + env(safe-area-inset-bottom,0px));padding:20px;border-radius:16px;background:#111;color:#fff;border:1px solid #333;font:16px/1.45 system-ui,sans-serif}
+#bbAs h2{margin:0 0 6px;font-size:20px}#bbAs p{margin:0 0 14px;color:#ccc;font-size:15px}
+#bbAs label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:17px}
+#bbAs input{width:22px;height:22px;accent-color:#f26a1b}
+#bbAs .b{display:flex;gap:10px;margin-top:14px}#bbAs button{flex:1;height:46px;border-radius:10px;border:1px solid #444;background:#222;color:#fff;font:600 16px system-ui,sans-serif}
+#bbAs button.go{background:#f26a1b;border-color:#f26a1b;color:#000}#bbAs .m{min-height:20px;margin-top:10px;font-size:14px;color:#f9a66c}
+</style>
+<button id="bbAl" type="button" aria-label="Score alerts"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3a1.5 1.5 0 0 0-3 0v1.16A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg>Alerts</button>
+<div id="bbAs" role="dialog" aria-modal="true" aria-labelledby="bbAh"><div class="p">
+<h2 id="bbAh">Score alerts</h2><p>Get a notification when a game goes final and on game day with the preview and watch link.</p>
+<div id="bbAi"><label><input type="checkbox" id="bbAg"> Girls</label><label><input type="checkbox" id="bbAb"> Boys</label></div>
+<div class="b"><button type="button" id="bbAx">Close</button><button type="button" class="go" id="bbAo">Save</button></div><div class="m" id="bbAm" aria-live="polite"></div>
+</div></div>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>{
+const ID="8a88b235-0ad9-4e0c-b37a-db8935d93c7b",TEAM="girls";
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(async OS=>{await OS.init({appId:ID,serviceWorkerPath:"beecher-basketball/sw.js",serviceWorkerParam:{scope:"/beecher-basketball/"},notifyButton:{enable:false},promptOptions:{slidedown:{prompts:[]}}});});
+const $=i=>document.getElementById(i),sh=$("bbAs"),msg=t=>$("bbAm").textContent=t;
+const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const app=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+let saved={};try{saved=JSON.parse(localStorage.getItem("bb-alerts")||"{}")}catch(e){}
+function open(){msg("");
+  if(ios&&!app){$("bbAi").hidden=true;$("bbAo").hidden=true;msg("On iPhone, first add this app to your Home Screen: tap Share, then Add to Home Screen. Open it from there and tap Alerts again.");}
+  else{$("bbAg").checked=saved.girls??(TEAM==="girls");$("bbAb").checked=saved.boys??(TEAM==="boys");}
+  sh.classList.add("on");}
+$("bbAl").addEventListener("click",open);
+$("bbAx").addEventListener("click",()=>sh.classList.remove("on"));
+sh.addEventListener("click",e=>{if(e.target===sh)sh.classList.remove("on")});
+$("bbAo").addEventListener("click",()=>{
+  const g=$("bbAg").checked,b=$("bbAb").checked;msg("Saving...");
+  if(!window.OneSignalDeferred||!("Notification" in window)){msg("This browser can't show notifications.");return}
+  OneSignalDeferred.push(async OS=>{try{
+    if(g||b){if(!OS.Notifications.permission)await OS.Notifications.requestPermission();
+      if(!OS.Notifications.permission){msg("Notifications are blocked. Turn them on in your phone's settings for this app.");return}
+      await OS.User.PushSubscription.optIn();}
+    await OS.User.addTags({girls:g?"1":"0",boys:b?"1":"0"});
+    saved={girls:g,boys:b};try{localStorage.setItem("bb-alerts",JSON.stringify(saved))}catch(e){}
+    msg(g||b?"You're set. Alerts on for "+[g&&"girls",b&&"boys"].filter(Boolean).join(" and ")+".":"Alerts are off.");
+  }catch(e){msg("Couldn't save. Check your connection and try again.")}});
+});
+}</script><!--/alerts--></body></html>
