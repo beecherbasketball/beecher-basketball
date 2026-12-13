@@ -33,6 +33,10 @@ for rel, (p, g, b) in PAGES.items():
         s = re.sub(r"<head>", "<head>" + MARK + head(p), s, count=1, flags=re.I)
     appid = (ROOT / "onesignal_app_id.txt").read_text().strip() if (ROOT / "onesignal_app_id.txt").exists() else ""
     s = re.sub(r"<!--alerts-->.*?<!--/alerts-->", "", s, flags=re.S)
+    s = re.sub(r"<!--swipe-->.*?<!--/swipe-->", "", s, flags=re.S)
+    sw = (ROOT / "tools/swipe.html").read_text(encoding="utf-8").strip()
+    i = s.lower().rfind("</body>")
+    s = s[:i] + sw + s[i:] if i >= 0 else s + sw
     if appid:
         team = "girls" if rel.startswith("girls") else "boys"
         snip = (ROOT / "tools/alerts.html").read_text(encoding="utf-8").replace("__APPID__", appid).replace("__TEAM__", team).strip()

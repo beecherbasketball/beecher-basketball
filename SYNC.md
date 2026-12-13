@@ -29,4 +29,4 @@ Never push app-only edits that are not on claude.ai first.
 - A "Game day" alert goes out automatically at 8 AM Central for each game that day, using the first sentence of the preview intro.
   So make sure the preview is in the synced site before 8 AM.
 - Manual one-off: add a line to the commit message: notify girls|boys|both: Title | Body
-- The "Alerts" button on both team pages is added by tools/pwa_build.py (needs onesignal_app_id.txt). Always run the build after copying index.html.
+- The "Alerts" button and the swipe-back gesture (app only) are added by tools/pwa_build.py (needs onesignal_app_id.txt). Always run the build after copying index.html.
