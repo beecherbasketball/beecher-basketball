@@ -37,6 +37,7 @@ def send(team, title, body, hash_=""):
             "chrome_web_icon": BASE + "icon-192.png"}
     print("SEND", team, "|", title, "|", body)
     if os.environ.get("DRY"): return 0
+    if not KEY: print("  FAILED: ONESIGNAL_API_KEY secret missing"); return 1
     req = urllib.request.Request("https://api.onesignal.com/notifications", json.dumps(data).encode(),
                                  {"Content-Type": "application/json", "Authorization": "Key " + KEY})
     try:
@@ -50,8 +51,8 @@ def final_title(g):
     return f"{'Final/OT' if g.get('ot') else 'Final'}: {w[0]} {w[1]}, {l[0]} {l[1]}"
 
 def main():
-    if not APP or (not KEY and not os.environ.get("DRY")):
-        print("Alerts not set up yet (need onesignal_app_id.txt and ONESIGNAL_API_KEY)."); return 0
+    if not APP:
+        print("Alerts not set up yet (need onesignal_app_id.txt)."); return 0
     mode, fail = os.environ.get("MODE", "push"), 0
     if mode == "push":
         before = os.environ.get("BEFORE", "")
