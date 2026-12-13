@@ -19,7 +19,7 @@ def head(p):
             '<meta name="apple-mobile-web-app-title" content="Beecher BB">'
             f'<link rel="apple-touch-icon" href="{p}icon-180.png">'
             f'<link rel="icon" type="image/png" href="{p}icon-192.png">'
-            f"<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('{p}sw.js'))</script>")
+            f"<script>if('serviceWorker' in navigator){{addEventListener('load',()=>navigator.serviceWorker.register('{p}sw.js').then(r=>r.update()).catch(()=>{{}}));let h=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{{if(h&&!sessionStorage.getItem('bb-swr')){{sessionStorage.setItem('bb-swr','1');location.reload()}}h=true}})}}</script>")
 MARK = "<!--pwa-->"
 for rel, (p, g, b) in PAGES.items():
     f = ROOT / rel
@@ -29,8 +29,8 @@ for rel, (p, g, b) in PAGES.items():
         s = re.sub(r'(<a\b[^>]*?)href="https://claude\.ai/artifact/%s(#[^"]*)?"([^>]*)>' % slug,
                    lambda m: re.sub(r'\s(target|rel)="[^"]*"', '', m.group(1) + 'href="' + local + (m.group(2) or '') + '"' + m.group(3)) + '>', s)
         s = s.replace("https://claude.ai/artifact/" + slug, local)
-    if MARK not in s:
-        s = re.sub(r"<head>", "<head>" + MARK + head(p), s, count=1, flags=re.I)
+    s = re.sub(re.escape(MARK) + r".*?</script>", "", s, count=1, flags=re.S)
+    s = re.sub(r"<head>", "<head>" + MARK + head(p), s, count=1, flags=re.I)
     appid = (ROOT / "onesignal_app_id.txt").read_text().strip() if (ROOT / "onesignal_app_id.txt").exists() else ""
     s = re.sub(r"<!--alerts-->.*?<!--/alerts-->", "", s, flags=re.S)
     s = re.sub(r"<!--swipe-->.*?<!--/swipe-->", "", s, flags=re.S)
