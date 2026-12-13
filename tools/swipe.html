@@ -15,10 +15,14 @@ if(app){
     try{sessionStorage.removeItem(K)}catch(e){}location.reload();
   }
   const ind=document.getElementById("bbSw");let x0=null,y0=0,dx=0,lock=false;
-  addEventListener("touchstart",e=>{const t=e.touches[0];if(e.touches.length===1&&t.clientX<28){x0=t.clientX;y0=t.clientY;dx=0;lock=false}else x0=null},{passive:true});
-  addEventListener("touchmove",e=>{if(x0===null)return;const t=e.touches[0];dx=t.clientX-x0;const dy=Math.abs(t.clientY-y0);
+  const scrolledX=el=>{for(;el&&el!==document.body;el=el.parentElement){if(el.scrollWidth>el.clientWidth+2&&el.scrollLeft>0&&getComputedStyle(el).overflowX!=="visible")return true}return false};
+  document.addEventListener("touchstart",e=>{const t=e.touches[0];x0=null;if(e.touches.length!==1)return;
+    const ovl=document.querySelector(".ovl");
+    if(t.clientX<40||(ovl&&!scrolledX(e.target))){x0=t.clientX;y0=t.clientY;dx=0;lock=false}},{passive:true,capture:true});
+  document.addEventListener("touchmove",e=>{if(x0===null)return;const t=e.touches[0];dx=t.clientX-x0;const dy=Math.abs(t.clientY-y0);
     if(!lock&&dy>30&&dy>dx){x0=null;ind.style.opacity=0;return}
-    if(dx>10){lock=true;const d=Math.min(dx,120);ind.style.transform="translateX("+(d*0.8-50)+"px)";ind.style.opacity=Math.min(1,d/60);ind.classList.toggle("go",dx>80)}},{passive:true});
-  addEventListener("touchend",()=>{if(x0===null)return;const ok=lock&&dx>80;x0=null;ind.style.transition="transform .2s,opacity .2s";ind.style.transform="translateX(-60px)";ind.style.opacity=0;ind.classList.remove("go");setTimeout(()=>ind.style.transition="",220);if(ok)back()},{passive:true});
+    if(dx>10){lock=true;const d=Math.min(dx,120);ind.style.transform="translateX("+(d*0.8-50)+"px)";ind.style.opacity=Math.min(1,d/60);ind.classList.toggle("go",dx>80)}},{passive:true,capture:true});
+  document.addEventListener("touchend",()=>{if(x0===null)return;const ok=lock&&dx>80;x0=null;ind.style.transition="transform .2s,opacity .2s";ind.style.transform="translateX(-60px)";ind.style.opacity=0;ind.classList.remove("go");setTimeout(()=>ind.style.transition="",220);if(ok)back()},{passive:true,capture:true});
+  document.addEventListener("touchcancel",()=>{x0=null;ind.style.transform="translateX(-60px)";ind.style.opacity=0},{passive:true,capture:true});
 }
 }</script><!--/swipe-->
