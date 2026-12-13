@@ -1,0 +1,36 @@
+"""Turn claude.ai artifact copies into the installable app.
+Run after copying fresh index.html files into ./, girls/ and boys/:
+    python3 tools/pwa_build.py
+Rewrites links between the sites to local paths and adds the app tags."""
+import re, pathlib
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+GIRLS, BOYS = "Q1JxyCX6tYHBUrqiucjk8o", "GpEruM3HTegj9HqyWsLtkx"
+PAGES = {  # file: (prefix to root, girls link, boys link)
+    "index.html": ("", "girls/", "boys/"),
+    "girls/index.html": ("../", "./", "../boys/"),
+    "boys/index.html": ("../", "../girls/", "./"),
+}
+def head(p):
+    return (f'<link rel="manifest" href="{p}manifest.webmanifest">'
+            '<meta name="theme-color" content="#000000">'
+            '<meta name="mobile-web-app-capable" content="yes">'
+            '<meta name="apple-mobile-web-app-capable" content="yes">'
+            '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">'
+            '<meta name="apple-mobile-web-app-title" content="Beecher BB">'
+            f'<link rel="apple-touch-icon" href="{p}icon-180.png">'
+            f'<link rel="icon" type="image/png" href="{p}icon-192.png">'
+            f"<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('{p}sw.js'))</script>")
+MARK = "<!--pwa-->"
+for rel, (p, g, b) in PAGES.items():
+    f = ROOT / rel
+    s = f.read_text(encoding="utf-8")
+    for slug, local in ((GIRLS, g), (BOYS, b)):
+        # anchors: drop target/rel so the link stays inside the app
+        s = re.sub(r'(<a\b[^>]*?)href="https://claude\.ai/artifact/%s(#[^"]*)?"([^>]*)>' % slug,
+                   lambda m: re.sub(r'\s(target|rel)="[^"]*"', '', m.group(1) + 'href="' + local + (m.group(2) or '') + '"' + m.group(3)) + '>', s)
+        s = s.replace("https://claude.ai/artifact/" + slug, local)
+    if MARK not in s:
+        s = re.sub(r"<head>", "<head>" + MARK + head(p), s, count=1, flags=re.I)
+    f.write_text(s, encoding="utf-8")
+    left = s.count("claude.ai/artifact/")
+    print(rel, "ok", "| leftover artifact links:", left)

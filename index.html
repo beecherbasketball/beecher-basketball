@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en"><head><!--pwa--><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#000000"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Beecher BB"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/png" href="icon-192.png"><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Beecher Basketball</title>
+<meta name="claude:search" content="Front page for Beecher Bobcats high school basketball, where visitors pick the boys or girls team site. Includes a weekly recap of last week's results and standout players plus this week's schedule with where to watch. Black and orange gym-poster look with a big drawn basketball.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=Kaushan+Script&display=swap">
+<style>
+/* VOICE: hometown gym, proud and loud, same as the team sites.
+   IDEA: the tunnel into the gym; two doors, Boys and Girls.
+   PICTURE: an orange halftone banner with a big drawn ball, then two court-floor cards.
+   COLOUR and TYPE: black with Beecher orange, slab headings, condensed labels, matching the girls site.
+   LAYOUT: banner full width, two cards side by side, stacked on phones. */
+:root{
+  --bg:#0B0907;--surface:#16120E;--surface-2:#211A14;--ink:#F7EEE2;--muted:#B3A28E;--line:#2E251C;
+  --orange:#F27A2C;--orange-ink:#FF9450;--orange-soft:#3A2210;--hero:#120E0A;--dots:rgba(242,122,44,.16);
+  --slab:"Alfa Slab One","Rockwell","Roboto Slab",Georgia,serif;
+  --display:"Big Shoulders Display","Oswald","Arial Narrow",Impact,sans-serif;
+  --script:"Kaushan Script","Brush Script MT",cursive;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --label:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);display:flex;flex-direction:column;min-height:100vh}
+.wrap{max-width:1120px;margin:0 auto;width:100%;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+.hero{background:radial-gradient(var(--dots) 1.6px,transparent 1.8px) 0 0/12px 12px,var(--hero);border-bottom:5px solid var(--orange)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:20px 36px;align-items:center;padding-block:clamp(28px,5vw,56px)}
+.eyebrow{font-family:var(--label);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:15px;color:var(--orange-ink);margin:0}
+h1{font-family:var(--slab);font-weight:400;font-size:clamp(44px,8vw,88px);line-height:.95;margin:6px 0 10px;text-wrap:balance}
+h1 span{display:block;color:var(--orange)}
+.tag{font-family:var(--script);font-size:clamp(22px,3vw,30px);color:var(--ink);margin:0;opacity:.92}
+.ball{justify-self:center;width:min(100%,300px);aspect-ratio:1;filter:drop-shadow(0 18px 24px rgba(0,0,0,.7))}
+.ball svg{width:100%;height:100%;display:block;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ball svg{animation:none}}
+
+main{flex:1;padding-block:clamp(28px,5vw,56px) 56px}
+.pick-h{font-family:var(--label);font-weight:600;font-size:18px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.door{position:relative;display:grid;gap:10px;align-content:end;min-height:260px;padding:22px 22px 20px;border-radius:14px;border:2px solid var(--line);color:var(--ink);text-decoration:none;overflow:hidden;
+  background:
+    linear-gradient(180deg,rgba(11,9,7,.15),rgba(11,9,7,.88) 75%),
+    repeating-linear-gradient(90deg,#3a2414 0 26px,#432a17 26px 52px),
+    #3a2414;
+  box-shadow:6px 6px 0 var(--orange);transition:transform .15s,box-shadow .15s,border-color .15s}
+.door:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--orange);border-color:var(--orange)}
+.door svg.court{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.door>*:not(svg){position:relative}
+.door .k{font-family:var(--label);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:var(--orange-ink)}
+.door .n{font-family:var(--slab);font-size:clamp(34px,5vw,52px);line-height:1;text-transform:uppercase}
+.door .d{color:var(--muted);font-size:15.5px;max-width:34ch}
+.go{justify-self:start;display:inline-flex;align-items:center;gap:10px;margin-top:6px;background:var(--orange);color:#fff;font-family:var(--display);font-weight:900;font-size:20px;letter-spacing:.05em;text-transform:uppercase;padding:10px 18px;border-radius:8px;border:2px solid #000;box-shadow:3px 3px 0 #000;min-height:44px}
+.go b{font-family:var(--body);font-weight:700}
+
+/* WEEKLY RECAP: a scoreboard-style strip under the doors, two panels (last week / this week). */
+.recap{margin-top:clamp(36px,6vw,56px)}
+.recap-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;border-bottom:3px solid var(--orange);padding-bottom:10px;margin-bottom:18px}
+.recap-head h2{font-family:var(--slab);font-weight:400;font-size:clamp(28px,4.2vw,40px);line-height:1;margin:0;text-transform:uppercase}
+.recap-head h2 span{color:var(--orange)}
+.recap-head .wk{font-family:var(--label);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:15px;color:var(--muted)}
+.recap-lede{margin:0 0 20px;max-width:72ch;font-size:17px}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px}
+.panel h3{font-family:var(--display);font-weight:900;font-size:24px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 12px;color:var(--orange-ink)}
+.tm{margin:0 0 16px}
+.tm-h{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-family:var(--label);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:15px}
+.tm-h .pill{background:var(--orange);color:#fff;border:2px solid #000;border-radius:6px;padding:1px 9px;box-shadow:2px 2px 0 #000}
+.tm-h .rec{color:var(--muted);font-weight:600}
+.g{border-top:1px solid var(--line);padding:12px 0}
+.tm-h+.g{border-top:0;padding-top:4px}
+.g .meta{font-family:var(--label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13.5px;color:var(--muted)}
+.g .score{font-family:var(--display);font-weight:800;font-size:22px;line-height:1.15;margin:2px 0 4px}
+.g .score .fin{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.1em;color:var(--orange-ink);margin-left:6px;vertical-align:2px}
+.g p{margin:0;color:var(--ink);font-size:15.5px}
+.g .stars{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:3px;font-size:15px;color:var(--muted)}
+.g .stars b{color:var(--ink);font-weight:600}
+.g .opp{font-family:var(--display);font-weight:800;font-size:21px;line-height:1.15;margin:2px 0 4px}
+.g .opp small{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-ink);margin-left:6px}
+.watch{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-family:var(--label);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px;color:var(--orange-ink);text-decoration:none;border:1px solid var(--orange);border-radius:6px;padding:4px 10px;min-height:32px}
+.watch:hover{background:var(--orange-soft)}
+.recap-src{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
+.recap-src a{color:var(--orange-ink)}
+@media (max-width:820px){.panels{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);background:var(--surface)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;padding-block:16px;font-family:var(--label);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:14px;color:var(--muted)}
+footer a{color:var(--orange-ink);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+@media (max-width:720px){
+  .hero-in{grid-template-columns:1fr;text-align:center}
+  .ball{width:min(60vw,200px);order:-1}
+  .doors{grid-template-columns:1fr}
+  .door{min-height:210px}
+}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="court" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke="#F7EEE2" stroke-width="2.5" opacity=".7">
+        <rect x="140" y="-2" width="120" height="120"/>
+        <circle cx="200" cy="118" r="44"/>
+        <path d="M40 -2v70a160 160 0 0 0 320 0v-70"/>
+        <circle cx="200" cy="262" r="40"/>
+        <line x1="0" y1="262" x2="400" y2="262"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">Beecher, Illinois · Home of the Bobcats</p>
+      <h1>Beecher <span>Basketball</span></h1>
+      <p class="tag">Pick your team</p>
+    </div>
+    <div class="ball" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <defs>
+          <radialGradient id="g" cx="38%" cy="32%" r="75%">
+            <stop offset="0" stop-color="#FFB073"/>
+            <stop offset=".45" stop-color="#F27A2C"/>
+            <stop offset="1" stop-color="#9C3F0C"/>
+          </radialGradient>
+        </defs>
+        <circle cx="100" cy="100" r="94" fill="url(#g)" stroke="#000" stroke-width="5"/>
+        <g fill="none" stroke="#1A0E06" stroke-width="5" stroke-linecap="round">
+          <path d="M6 100h188"/>
+          <path d="M100 6v188"/>
+          <path d="M34 32c30 30 30 106 0 136"/>
+          <path d="M166 32c-30 30-30 106 0 136"/>
+        </g>
+        <ellipse cx="70" cy="58" rx="26" ry="14" fill="#fff" opacity=".18" transform="rotate(-30 70 58)"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 class="pick-h">Choose a team</h2>
+  <div class="doors">
+    <a class="door" id="boys" href="boys/">
+      <svg class="court" aria-hidden="true"><use href="#court"/></svg>
+      <span class="k">Bobcats</span>
+      <span class="n">Boys</span>
+      <span class="d">Schedule, scores, box scores, season stats, roster and game previews.</span>
+      <span class="go">Boys site <b>→</b></span>
+    </a>
+    <a class="door" id="girls" href="girls/">
+      <svg class="court" aria-hidden="true"><use href="#court"/></svg>
+      <span class="k">Bobcats</span>
+      <span class="n">Girls</span>
+      <span class="d">Schedule, scores, box scores, season stats, roster and game previews.</span>
+      <span class="go">Girls site <b>→</b></span>
+    </a>
+  </div>
+
+  <section class="recap" id="weekly" aria-labelledby="weekly-h">
+    <div class="recap-head">
+      <h2 id="weekly-h">Weekly <span>Recap</span></h2>
+      <span class="wk">Week of Dec. 7–12 · Updated Dec. 12</span>
+    </div>
+    <p class="recap-lede">A perfect week for the Bobcats: the girls won twice to stay unbeaten in the River Valley Conference, and the boys snapped a two-game skid against Tri-Point. Both teams are on the road early this week, and the girls close it with three straight games at the Den.</p>
+
+    <div class="panels">
+      <div class="panel">
+        <h3>Last week</h3>
+
+        <div class="tm">
+          <div class="tm-h"><span class="pill">Girls</span><span class="rec">9–1 · 5–0 RVC</span></div>
+          <div class="g">
+            <div class="meta">Mon., Dec. 7 · The Den · RVC</div>
+            <div class="score">Beecher 52, Gardner-South Wilmington 32<span class="fin">Final</span></div>
+            <p>Beecher broke open an 8–7 game with a 21–12 second quarter and forced 43 turnovers.</p>
+            <ul class="stars">
+              <li><b>Grace Wuest</b> · 24 points (matching her season high), season-high four 3-pointers, 5 rebounds</li>
+              <li><b>Gianna Bonomo</b> · 12 points, 7 steals</li>
+              <li><b>Madison Smith</b> · 6 steals</li>
+            </ul>
+          </div>
+          <div class="g">
+            <div class="meta">Fri., Dec. 11 · The Den · RVC</div>
+            <div class="score">Beecher 54, Grace Christian Academy 8<span class="fin">Final</span></div>
+            <p>A 28–3 third quarter put it away. The Bobcats set a season high with 28 steals, forced 40 turnovers and had nine different scorers.</p>
+            <ul class="stars">
+              <li><b>Kaylee Kopec</b> · season-high 13 points</li>
+              <li><b>Allie Johnson</b> · 11 points, 11 rebounds (9 offensive)</li>
+              <li><b>Carmela Irwin</b> · season highs of 9 points and 7 steals</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tm">
+          <div class="tm-h"><span class="pill">Boys</span><span class="rec">3–5 · 2–1 RVC</span></div>
+          <div class="g">
+            <div class="meta">Tue., Dec. 8 · Beecher · RVC</div>
+            <div class="score">Beecher 53, Tri-Point 40<span class="fin">Final</span></div>
+            <p>Beecher led 25–16 at the half, turned 18 Tri-Point turnovers into 20 points and won the paint 28–18.</p>
+            <ul class="stars">
+              <li><b>Gavin Van Ness</b> · 11 points, 6 rebounds, 3 assists</li>
+              <li><b>Niccolo Carter</b> · 11 points, 7 rebounds</li>
+              <li><b>Vincent Durante</b> · 6 points, season highs of 6 assists and 6 rebounds</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>This week</h3>
+
+        <div class="tm">
+          <div class="tm-h"><span class="pill">Girls</span><span class="rec">4 games</span></div>
+          <div class="g">
+            <div class="meta">Mon., Dec. 14 · 7:00 PM · at Momence · RVC</div>
+            <div class="opp">at Momence<small>1–4</small></div>
+            <p>Beecher has won the last four meetings. Momence has lost four straight.</p>
+            <a class="watch" href="https://www.nfhsnetwork.com/events/momence-high-school-momence-il/gamebbf7dc390" target="_blank" rel="noopener">Watch on NFHS Network →</a>
+          </div>
+          <div class="g">
+            <div class="meta">Wed., Dec. 16 · 7:00 PM · The Den</div>
+            <div class="opp">vs. Manteno<small>7th/8th Grade Honorary Game</small></div>
+            <a class="watch" href="https://fan.hudl.com/usa/il/beecher/organization/129609/beecher-high-school" target="_blank" rel="noopener">Watch on Beecher Hudl →</a>
+          </div>
+          <div class="g">
+            <div class="meta">Thu., Dec. 17 · 5:30 PM · The Den · RVC</div>
+            <div class="opp">vs. Illinois Lutheran</div>
+            <a class="watch" href="https://fan.hudl.com/usa/il/beecher/organization/129609/beecher-high-school" target="_blank" rel="noopener">Watch on Beecher Hudl →</a>
+          </div>
+          <div class="g">
+            <div class="meta">Sat., Dec. 19 · 11:45 AM · The Den</div>
+            <div class="opp">vs. North Newton</div>
+            <a class="watch" href="https://fan.hudl.com/usa/il/beecher/organization/129609/beecher-high-school" target="_blank" rel="noopener">Watch on Beecher Hudl →</a>
+          </div>
+        </div>
+
+        <div class="tm">
+          <div class="tm-h"><span class="pill">Boys</span><span class="rec">1 game</span></div>
+          <div class="g">
+            <div class="meta">Tue., Dec. 15 · 7:00 PM · at Illinois Lutheran (Crete) · RVC</div>
+            <div class="opp">at Illinois Lutheran</div>
+            <p>Beecher has won the last 10 meetings. A win would move the Bobcats to 3–1 in the RVC.</p>
+            <a class="watch" href="https://www.youtube.com/@ilstv9992/streams" target="_blank" rel="noopener">Watch on ILS TV (YouTube) →</a>
+          </div>
+          <div class="g">
+            <div class="meta">Next up</div>
+            <p>Warkins Memorial Holiday Tournament starts Dec. 26.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="recap-src">Results, stats and schedules from the <a href="boys/">boys</a> and <a href="girls/">girls</a> sites (Hudl box scores and scorebooks) and MaxPreps.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Beecher Basketball</span>
+    <span><a href="boys/">Boys</a> · <a href="girls/">Girls</a></span>
+  </div>
+</footer>
+</body></html>

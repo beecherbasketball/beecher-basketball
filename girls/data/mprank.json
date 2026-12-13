@@ -1,0 +1,419 @@
+{
+ "src": "MaxPreps Illinois class rankings (rank; SOS rank = Str. ranked within class)",
+ "updated": "2026-12-10T11:15:00-06:00",
+ "teams": {
+  "Oak Forest": {
+   "cls": "3A",
+   "rank": 94,
+   "sos": 2.1,
+   "sosRank": 59,
+   "of": 127
+  },
+  "Andrew": {
+   "cls": "4A",
+   "rank": 61,
+   "sos": 10.3,
+   "sosRank": 26,
+   "of": 139
+  },
+  "Peotone": {
+   "cls": "2A",
+   "rank": 78,
+   "sos": -1.9,
+   "sosRank": 113,
+   "of": 150
+  },
+  "Crete-Monee": {
+   "cls": "3A",
+   "rank": 16,
+   "sos": 0.2,
+   "sosRank": 73,
+   "of": 127
+  },
+  "Watseka": {
+   "cls": "2A",
+   "rank": 80,
+   "sos": 2.5,
+   "sosRank": 70,
+   "of": 150
+  },
+  "Manteno": {
+   "cls": "2A",
+   "rank": 106,
+   "sos": -1.0,
+   "sosRank": 104,
+   "of": 150
+  },
+  "Wilmington": {
+   "cls": "2A",
+   "rank": 32,
+   "sos": -1.6,
+   "sosRank": 111,
+   "of": 150
+  },
+  "Reed-Custer": {
+   "cls": "2A",
+   "rank": 130,
+   "sos": -2.1,
+   "sosRank": 116,
+   "of": 150
+  },
+  "Prairie Central": {
+   "cls": "2A",
+   "rank": 76,
+   "sos": 2.5,
+   "sosRank": 71,
+   "of": 150
+  },
+  "Iroquois West": {
+   "cls": "1A",
+   "rank": 73,
+   "sos": 2.4,
+   "sosRank": 40,
+   "of": 153
+  },
+  "GSW/Tri-Point": {
+   "cls": "1A",
+   "rank": 71,
+   "sos": -0.0,
+   "sosRank": 58,
+   "of": 153
+  },
+  "Clifton Central": {
+   "cls": "1A",
+   "rank": 101,
+   "sos": -0.2,
+   "sosRank": 61,
+   "of": 153
+  },
+  "Grace Christian": {
+   "cls": "1A",
+   "rank": 112,
+   "sos": -7.9,
+   "sosRank": 132,
+   "of": 153
+  },
+  "Grant Park": {
+   "cls": "1A",
+   "rank": 150,
+   "sos": -5.3,
+   "sosRank": 109,
+   "of": 153
+  },
+  "Illinois Lutheran": {
+   "cls": "1A",
+   "rank": 153,
+   "sos": -10.3,
+   "sosRank": 146,
+   "of": 153
+  },
+  "Olympia": {
+   "cls": "2A",
+   "rank": 103,
+   "sos": 7.9,
+   "sosRank": 17,
+   "of": 150
+  },
+  "Serena": {
+   "cls": "1A",
+   "rank": 66,
+   "sos": 3.4,
+   "sosRank": 30,
+   "of": 153
+  },
+  "Lincoln-Way West": {
+   "cls": "4A",
+   "rank": 14,
+   "sos": 5.5,
+   "sosRank": 58,
+   "of": 139
+  },
+  "Bradley-Bourbonnais": {
+   "cls": "4A",
+   "rank": 79,
+   "sos": 2.3,
+   "sosRank": 84,
+   "of": 139
+  },
+  "Sandburg": {
+   "cls": "4A",
+   "rank": 103,
+   "sos": 11.0,
+   "sosRank": 17,
+   "of": 139
+  },
+  "Bishop McNamara": {
+   "cls": "2A",
+   "rank": 5,
+   "sos": 4.3,
+   "sosRank": 55,
+   "of": 150
+  },
+  "Homewood-Flossmoor": {
+   "cls": "4A",
+   "rank": 8,
+   "sos": 11.0,
+   "sosRank": 19,
+   "of": 139
+  },
+  "Lincoln-Way Central": {
+   "cls": "4A",
+   "rank": 63,
+   "sos": 1.1,
+   "sosRank": 90,
+   "of": 139
+  },
+  "Bloomington Central Catholic": {
+   "cls": "2A",
+   "rank": 110,
+   "sos": 13.3,
+   "sosRank": 2,
+   "of": 150
+  },
+  "Chicago Christian": {
+   "cls": "2A",
+   "rank": 63,
+   "sos": 1.0,
+   "sosRank": 86,
+   "of": 150
+  },
+  "Centennial": {
+   "cls": "3A",
+   "rank": 64,
+   "sos": 2.4,
+   "sosRank": 58,
+   "of": 127
+  },
+  "Mother McAuley": {
+   "cls": "4A",
+   "rank": 17,
+   "sos": 11.0,
+   "sosRank": 18,
+   "of": 139
+  },
+  "Lisle": {
+   "cls": "2A",
+   "rank": 39,
+   "sos": -2.3,
+   "sosRank": 119,
+   "of": 150
+  },
+  "Coal City": {
+   "cls": "2A",
+   "rank": 73,
+   "sos": 3.8,
+   "sosRank": 56,
+   "of": 150
+  },
+  "Herscher": {
+   "cls": "2A",
+   "rank": 92,
+   "sos": -6.6,
+   "sosRank": 145,
+   "of": 150
+  },
+  "Streator": {
+   "cls": "3A",
+   "rank": 117,
+   "sos": 5.8,
+   "sosRank": 35,
+   "of": 127
+  },
+  "Pontiac": {
+   "cls": "2A",
+   "rank": 99,
+   "sos": 6.4,
+   "sosRank": 31,
+   "of": 150
+  },
+  "Cissna Park": {
+   "cls": "1A",
+   "rank": 32,
+   "sos": 5.3,
+   "sosRank": 17,
+   "of": 153
+  },
+  "Rich Township": {
+   "cls": "4A",
+   "rank": 104,
+   "sos": 4.7,
+   "sosRank": 67,
+   "of": 139
+  },
+  "Kankakee": {
+   "cls": "3A",
+   "rank": 55,
+   "sos": 4.8,
+   "sosRank": 40,
+   "of": 127
+  },
+  "Thornton": {
+   "cls": "3A",
+   "rank": 107,
+   "sos": 0.2,
+   "sosRank": 74,
+   "of": 127
+  },
+  "Tolono Unity": {
+   "cls": "2A",
+   "rank": 59,
+   "sos": 2.8,
+   "sosRank": 65,
+   "of": 150
+  },
+  "Dwight": {
+   "cls": "1A",
+   "rank": 54,
+   "sos": -5.2,
+   "sosRank": 107,
+   "of": 153
+  },
+  "Rantoul": {
+   "cls": "3A",
+   "rank": 75,
+   "sos": -1.9,
+   "sosRank": 94,
+   "of": 127
+  },
+  "Richards": {
+   "cls": "4A",
+   "rank": 98,
+   "sos": -4.6,
+   "sosRank": 125,
+   "of": 139
+  },
+  "El Paso-Gridley": {
+   "cls": "2A",
+   "rank": 30,
+   "sos": 2.9,
+   "sosRank": 64,
+   "of": 150
+  },
+  "Marian Catholic": {
+   "cls": "3A",
+   "rank": 69,
+   "sos": 2.7,
+   "sosRank": 56,
+   "of": 127
+  },
+  "Ridgeview": {
+   "cls": "1A",
+   "rank": 58,
+   "sos": -3.2,
+   "sosRank": 93,
+   "of": 153
+  },
+  "Gibson City-Melvin-Sibley": {
+   "cls": "1A",
+   "rank": 4,
+   "sos": 6.0,
+   "sosRank": 10,
+   "of": 153
+  },
+  "Danville": {
+   "cls": "3A",
+   "rank": 80,
+   "sos": 4.2,
+   "sosRank": 47,
+   "of": 127
+  },
+  "Thornwood": {
+   "cls": "4A",
+   "rank": 80,
+   "sos": 3.3,
+   "sosRank": 73,
+   "of": 139
+  },
+  "Oak Lawn": {
+   "cls": "4A",
+   "rank": 71,
+   "sos": -0.5,
+   "sosRank": 101,
+   "of": 139
+  },
+  "Chicago Hope Academy": {
+   "cls": "2A",
+   "rank": 26,
+   "sos": 3.5,
+   "sosRank": 57,
+   "of": 150
+  },
+  "Lockport": {
+   "cls": "4A",
+   "rank": 24,
+   "sos": 8.9,
+   "sosRank": 36,
+   "of": 139
+  },
+  "Nazareth Academy": {
+   "cls": "4A",
+   "rank": 3,
+   "sos": 9.1,
+   "sosRank": 33,
+   "of": 139
+  },
+  "Chrisman": {
+   "cls": "1A",
+   "rank": 135,
+   "sos": -0.8,
+   "sosRank": 71,
+   "of": 153
+  },
+  "Evergreen Park": {
+   "cls": "3A",
+   "rank": 42,
+   "sos": -5.5,
+   "sosRank": 112,
+   "of": 127
+  },
+  "Normal University": {
+   "cls": "2A",
+   "rank": 18,
+   "sos": 3.2,
+   "sosRank": 61,
+   "of": 150
+  },
+  "Stagg": {
+   "cls": "4A",
+   "rank": 109,
+   "sos": 1.7,
+   "sosRank": 88,
+   "of": 139
+  },
+  "Hoopeston": {
+   "cls": "1A",
+   "rank": 139,
+   "sos": -3.8,
+   "sosRank": 99,
+   "of": 153
+  },
+  "Southland College Prep": {
+   "cls": "3A",
+   "rank": 68,
+   "sos": 10.6,
+   "sosRank": 9,
+   "of": 127
+  },
+  "Crane Medical": {
+   "cls": "2A",
+   "rank": 10,
+   "sos": 3.4,
+   "sosRank": 60,
+   "of": 150
+  },
+  "Tri-Valley": {
+   "cls": "2A",
+   "rank": 25,
+   "sos": -3.8,
+   "sosRank": 134,
+   "of": 150
+  },
+  "Beecher": {
+   "cls": "2A",
+   "rank": 45,
+   "sos": -2.2,
+   "sosRank": 118,
+   "of": 150
+  }
+ }
+}
