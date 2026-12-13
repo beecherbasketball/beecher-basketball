@@ -1,4 +1,5 @@
-"""Turn claude.ai artifact copies into the installable app.
+"""Root index.html is a fixed redirect to girls/ (the Choose-a-team splash lives inside each team site).
+Turn claude.ai artifact copies into the installable app.
 Run after copying fresh index.html files into ./, girls/ and boys/:
     python3 tools/pwa_build.py
 Rewrites links between the sites to local paths and adds the app tags."""
@@ -6,7 +7,6 @@ import re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GIRLS, BOYS = "Q1JxyCX6tYHBUrqiucjk8o", "GpEruM3HTegj9HqyWsLtkx"
 PAGES = {  # file: (prefix to root, girls link, boys link)
-    "index.html": ("", "girls/", "boys/"),
     "girls/index.html": ("../", "./", "../boys/"),
     "boys/index.html": ("../", "../girls/", "./"),
 }

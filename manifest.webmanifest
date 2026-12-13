@@ -1,7 +1,7 @@
 {
   "name": "Beecher Basketball",
   "short_name": "Beecher BB",
-  "start_url": "./",
+  "start_url": "girls/",
   "scope": "./",
   "display": "standalone",
   "background_color": "#000000",
