@@ -466,6 +466,67 @@ a.box-btn{text-decoration:none;display:inline-flex;align-items:center}
 .tdih-perf .num{color:#FFD400;font-size:16px}
 .tdih-perf .tdih-yr{margin:0;grid-column:auto}
 .tdih-sub{font-family:var(--label);font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+
+/* game preview */
+.modal.pv{padding:0;max-width:760px;background:#0F0C09;border:2px solid var(--orange);box-shadow:6px 6px 0 var(--orange)}
+.pv-hero{position:relative;padding:14px 18px 18px;background:radial-gradient(120% 90% at 50% 0%,#3A1D08 0%,#1A0F06 45%,#0B0907 100%);border-bottom:3px solid var(--orange);text-align:center}
+.pv-hero::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--orange),#F59A3A 60%,var(--orange))}
+.pv-top{display:flex;justify-content:space-between;align-items:center;margin-top:4px}
+.pv-eye{background:var(--orange);color:#000;font-family:var(--display);font-weight:900;font-size:15px;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;border-radius:6px;border:2px solid #000}
+.pv-x{appearance:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(0,0,0,.5);color:var(--ink);font-size:16px;cursor:pointer;line-height:1}
+.pv-x:hover{border-color:var(--orange);color:var(--orange-ink)}
+.pv-when{margin-top:12px;font-family:var(--display);font-weight:900;font-size:24px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+.pv-when span{color:var(--orange)}
+.pv-mu{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:8px;margin-top:14px}
+.pv-tm{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.pv-tm .tlogo.pv-lg{width:72px;height:72px;border-radius:14px;box-shadow:0 0 0 2px #000,3px 3px 0 2px var(--orange)}
+.pv-tm .tlogo.blank.pv-lg{display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:34px;color:#000}
+.pv-tn{font-family:var(--display);font-weight:900;font-size:24px;line-height:1.02;letter-spacing:.03em;text-transform:uppercase;color:#fff;overflow-wrap:anywhere}
+.pv-tr{display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap}
+.pv-rec{font-family:var(--label);font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--orange-ink);background:var(--orange-soft);border-radius:5px;padding:1px 7px;font-variant-numeric:tabular-nums}
+.pv-rk{font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.04em;color:#000;background:#FFD400;border-radius:5px;padding:1px 6px}
+.pv-vs{font-family:var(--script);color:var(--orange);font-size:30px;line-height:1;padding-top:22px}
+.pv-info{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:14px;font-family:var(--label);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pv-info span+span::before{content:"•";color:var(--orange);margin-right:14px}
+.pv-watch{display:flex;justify-content:center;align-items:center;gap:10px;margin:16px auto 0;max-width:420px;background:var(--orange);color:#000;text-decoration:none;font-family:var(--display);font-weight:900;font-size:20px;letter-spacing:.06em;text-transform:uppercase;padding:11px 14px;border-radius:8px;border:2px solid #000;box-shadow:3px 3px 0 #000}
+.pv-watch:hover{background:#FF9450}
+.pv-dot{width:10px;height:10px;border-radius:50%;background:#C8102E;box-shadow:0 0 0 2px #000}
+.pv-body{padding:16px 18px 20px}
+.pv-lede{margin:0 0 4px;font-size:16.5px;line-height:1.55;color:var(--ink);border-left:4px solid var(--orange);padding:2px 0 2px 12px}
+.pv-sec{margin-top:18px}
+.pv-h{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-family:var(--display);font-weight:900;font-size:19px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-ink)}
+.pv-h::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}
+.pv-sec>p{margin:0 0 10px;line-height:1.55}
+.pv-ul{list-style:none;margin:0;padding:0;display:grid;gap:0;background:#16120E;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pv-ul>li{padding:8px 12px 8px 26px;position:relative;line-height:1.45}
+.pv-ul>li+li{border-top:1px solid var(--line)}
+.pv-ul>li::before{content:"";position:absolute;left:12px;top:15px;width:6px;height:6px;border-radius:2px;background:var(--orange);transform:rotate(45deg)}
+.pv-ul>li.pv-res{display:flex;gap:10px;align-items:baseline;padding-left:12px}
+.pv-ul>li.pv-res::before{display:none}
+.pv-wl{flex:none;width:22px;text-align:center;font-family:var(--display);font-weight:900;font-size:14px;border-radius:4px;padding:1px 0}
+.pv-wl.w{background:var(--good-soft);color:var(--good)}.pv-wl.l{background:var(--bad-soft);color:var(--bad)}
+.pv-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.pv-card{background:#16120E;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.pv-card>p{margin:0 0 6px;line-height:1.5}
+.pv-card .pv-ul{background:transparent;border:0;border-radius:0}
+.pv-card .pv-ul>li{padding-left:16px;padding-right:0}.pv-card .pv-ul>li::before{left:2px}
+.pv-tc{padding:0;overflow:hidden}
+.pv-tc.us{border-color:var(--orange)}
+.pv-ch{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#211A14;border-bottom:2px solid var(--line)}
+.pv-tc.us .pv-ch{background:linear-gradient(90deg,#3A2210,#211A14);border-bottom-color:var(--orange)}
+.pv-cn{flex:1;font-family:var(--display);font-weight:900;font-size:20px;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.pv-pls{list-style:none;margin:0;padding:0}
+.pv-pl{display:grid;gap:1px;padding:9px 14px}
+.pv-pl+.pv-pl{border-top:1px solid var(--line)}
+.pv-pn{font-weight:700;font-size:16px;color:#fff}
+.pv-pm{font-weight:500;font-size:13px;color:var(--muted)}
+.pv-pd{font-size:14px;color:#D9CBB8;line-height:1.45}
+.pv-pls>li:not(.pv-pl){padding:9px 14px}.pv-pls>li:not(.pv-pl)+li{border-top:1px solid var(--line)}
+.pv-src{margin-top:22px;padding-top:12px;border-top:1px solid var(--line)}
+.pv-src .pv-h{font-size:15px;color:var(--muted)}
+.pv-src ul{margin:0;padding-left:16px;color:var(--muted);font-size:13px;line-height:1.5}
+@media (max-width:520px){.pv-hero{padding:12px 12px 16px}.pv-body{padding:14px 12px 18px}.pv-tm .tlogo.pv-lg{width:60px;height:60px}.pv-tn{font-size:20px}.pv-when{font-size:21px}.pv-vs{font-size:26px;padding-top:18px}.pv-lede{font-size:15.5px}}
+/* end game preview */
 </style></head><body>
 <style>
 #bg-announce{overflow:hidden;background:#F26B1D;color:#0B0907;font-weight:700;font-size:15px;line-height:1.35}
@@ -1011,17 +1072,34 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
 /* ---------- game preview ---------- */
 function md(x){return esc(x).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');}
 function showPreview(id){var g=G.filter(function(x){return x.id===id;})[0];if(!previewLive(g))return;var P=g.preview;
-  function ul(a){return '<ul>'+(a||[]).map(function(x){return '<li>'+md(x)+'</li>';}).join('')+'</ul>';}
-  var body=(P.intro?'<div class="pv-sec"><p>'+md(P.intro)+'</p></div>':'')+(P.blocks||[]).map(function(b){var h='<div class="pv-sec">'+(b.h?'<h3>'+esc(b.h)+'</h3>':'');
-    if(b.p)h+='<p>'+md(b.p)+'</p>';if(b.items)h+=ul(b.items);
-    if(b.cols)h+='<div class="pv-cols">'+b.cols.map(function(c){return '<div>'+(c.p?'<p>'+md(c.p)+'</p>':'')+ul(c.items)+'</div>';}).join('')+'</div>';
-    if(b.cards)h+='<div class="pv-cols">'+b.cards.map(function(c){return '<div class="pv-card"><div class="pv-ch">'+tname(c.team)+(c.rec?'<span class="pill win">'+esc(c.rec)+'</span>':'')+'</div>'+ul(c.items)+'</div>';}).join('')+'</div>';
-    return h+'</div>';}).join('')+(P.src?'<p class="note" style="margin-top:14px;font-size:12.5px">Sources: '+esc(P.src)+'.</p>':'');
-  /* overall records in the preview header: live game-log record, or the preview card's record if it covers more games */
-  function pvRec(t){var r=String(recOf(t,/^beecher$/i.test(t)?null:g)||'').replace('-','–'),c='';(P.blocks||[]).forEach(function(b){(b.cards||[]).forEach(function(x){if(x.rec&&norm(x.team)===norm(t))c=String(x.rec);});});function gp(s){var m=String(s).split(/[–-]/);return m.length===2?(+m[0])+(+m[1]):-1;}if(c&&gp(c)>gp(r))r=c;return r?' ('+esc(r)+')':'';}
+  /* list item: "W 54–27 vs. X" gets a W/L chip; "**Name** (#11) · detail" gets a player row */
+  function li(x,pl){var s=String(x),m=/^([WL])\s+(\d.*)$/.exec(s);
+    if(m)return '<li class="pv-res"><span class="pv-wl '+(m[1]==='W'?'w':'l')+'">'+m[1]+'</span><span>'+md(m[2])+'</span></li>';
+    var k=pl&&/^\*\*(.+?)\*\*([^·]*)·\s*(.*)$/.exec(s);
+    if(k)return '<li class="pv-pl"><span class="pv-pn">'+esc(k[1])+(k[2].trim()?' <span class="pv-pm">'+esc(k[2].trim())+'</span>':'')+'</span><span class="pv-pd">'+md(k[3])+'</span></li>';
+    return '<li>'+md(s)+'</li>';}
+  function ul(a,pl){return (a&&a.length)?'<ul class="'+(pl?'pv-pls':'pv-ul')+'">'+a.map(function(x){return li(x,pl);}).join('')+'</ul>':'';}
+  /* overall records: live game-log record, or the preview card's record if it covers more games */
+  function pvRec(t){var r=String(recOf(t,/^beecher$/i.test(t)?null:g)||'').replace('-','–'),c='';(P.blocks||[]).forEach(function(b){(b.cards||[]).forEach(function(x){if(x.rec&&norm(x.team)===norm(t))c=String(x.rec);});});function gp(s){var m=String(s).split(/[–-]/);return m.length===2?(+m[0])+(+m[1]):-1;}if(c&&gp(c)>gp(r))r=c;return r;}
+  function rk(t){try{return nrTag(t).replace('class="nr"','class="pv-rk"');}catch(e){return '';}}
+  function side(t){var r=pvRec(t);return '<div class="pv-tm">'+logo(t,'pv-lg')+'<div class="pv-tn">'+esc(t)+'</div><div class="pv-tr">'+rk(t)+(r?'<span class="pv-rec">'+esc(r)+'</span>':'')+'</div></div>';}
+  var u=streamFor(g),info=[g.loc||haLabel(g),g.event,g.conf?'River Valley Conference':''].filter(Boolean);
+  var hero='<div class="pv-hero"><div class="pv-top"><span class="pv-eye">Game preview</span><button class="pv-x" id="pv-close" aria-label="Close preview">✕</button></div>'+
+    '<div class="pv-when">'+esc(dlabel(g))+(g.time?' <span>·</span> '+esc(g.time):'')+'</div>'+
+    '<div class="pv-mu">'+side('Beecher')+'<div class="pv-vs">'+(g.ha==='A'?'at':'vs')+'</div>'+side(g.opp)+'</div>'+
+    '<div class="pv-info">'+info.map(function(x){return '<span>'+esc(x)+'</span>';}).join('')+'</div>'+
+    (u?'<a class="pv-watch" href="'+esc(u)+'" target="_blank" rel="noopener"><span class="pv-dot"></span>Watch live'+(/nfhsnetwork/.test(u)?' on NFHS':/youtu/.test(u)?' on YouTube':' on Hudl')+'</a>':'')+'</div>';
+  var body=(P.intro?'<p class="pv-lede">'+md(P.intro)+'</p>':'')+(P.blocks||[]).map(function(b){
+    var h='<section class="pv-sec'+(b.cards?' pv-sec-pl':'')+'">'+(b.h?'<h3 class="pv-h">'+esc(b.h)+'</h3>':'');
+    if(b.p)h+='<p>'+md(b.p)+'</p>';h+=ul(b.items);
+    if(b.cols)h+='<div class="pv-cols">'+b.cols.map(function(c){return '<div class="pv-card">'+(c.p?'<p>'+md(c.p)+'</p>':'')+ul(c.items)+'</div>';}).join('')+'</div>';
+    if(b.cards)h+='<div class="pv-cols">'+b.cards.map(function(c){return '<div class="pv-card pv-tc'+(/^beecher$/i.test(c.team)?' us':'')+'"><div class="pv-ch">'+logo(c.team,'sm')+'<span class="pv-cn">'+esc(c.team)+'</span>'+(c.rec?'<span class="pv-rec">'+esc(c.rec)+'</span>':'')+'</div>'+ul(c.items,1)+'</div>';}).join('')+'</div>';
+    return h+'</section>';}).join('');
+  var src=[],dep=0,cur='';String(P.src||'').split('').forEach(function(ch){if(ch==='(')dep++;if(ch===')')dep--;if(ch===';'&&dep<=0){src.push(cur);cur='';}else cur+=ch;});src.push(cur);src=src.map(function(x){return x.trim();}).filter(Boolean);
+  var foot=src.length?'<footer class="pv-src"><h3 class="pv-h">Sources</h3><ul>'+src.map(function(x){return '<li>'+esc(x.replace(/\.$/,''))+'</li>';}).join('')+'</ul></footer>':'';
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   var o=document.createElement('div');o.className='ovl';
-  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="pv-h"><div class="modal-h"><div><h3>'+esc(dlabel(g))+' · '+esc(g.time)+(g.event?' · '+esc(g.event):'')+'</h3><h2 id="pv-h" style="margin-top:6px">Preview: Beecher'+pvRec('Beecher')+' '+(g.ha==='A'?'at':'vs.')+' '+esc(g.opp)+pvRec(g.opp)+'</h2></div><button class="btn" id="pv-close">Close</button></div>'+body+'</div>';
+  o.innerHTML='<div class="modal pv" role="dialog" aria-modal="true" aria-label="Preview: Beecher '+(g.ha==='A'?'at':'vs.')+' '+esc(g.opp)+'">'+hero+'<div class="pv-body">'+body+foot+'</div></div>';
   document.body.appendChild(o);function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(e.key==='Escape')close();}
   document.addEventListener('keydown',kd);o.addEventListener('click',function(e){if(e.target===o||e.target.id==='pv-close')close();});$('pv-close').focus();}
 
