@@ -1,17 +1,24 @@
 name: Send fan alerts
 # Automatic: "Final" alert when a game gets its score in a pushed site update,
-# and a "Game day" alert at 8 AM Central for each game that day.
+# and a "Game day" alert each game morning. GitHub often starts scheduled jobs late,
+# so it is tried at 7:30, 8:00 and 8:30 AM Central; the first run that works sends it
+# and leaves a marker commit so later tries (or a manual send) don't repeat it.
 # Manual: a commit message line "notify <girls|boys|both>: Title | Body" sends that alert too.
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 14 * * *"   # 8 AM CST
+    - cron: "30 13 * * *"
+    - cron: "0 14 * * *"
+    - cron: "30 14 * * *"
   workflow_dispatch:
     inputs:
       line:
         description: 'Manual alert, e.g. "notify girls: Test | Hello"'
         required: true
+concurrency: alerts
+permissions:
+  contents: write
 jobs:
   send:
     runs-on: ubuntu-latest
@@ -20,6 +27,7 @@ jobs:
         with:
           fetch-depth: 50
       - name: Send alerts
+        id: s
         env:
           KEY: ${{ secrets.ONESIGNAL_API_KEY }}
           MODE: ${{ github.event_name == 'schedule' && 'gameday' || 'push' }}
@@ -27,3 +35,10 @@ jobs:
           COMMITS: ${{ toJson(github.event.commits) }}
           LINE: ${{ github.event.inputs.line }}
         run: python3 tools/notify.py
+      - name: Mark game-day alerts as sent
+        if: steps.s.outputs.sent != ''
+        run: |
+          git config user.name "alerts-bot"; git config user.email "alerts-bot@users.noreply.github.com"
+          git pull -q --rebase origin main || true
+          git commit --allow-empty -m "Game day alerts sent: ${{ steps.s.outputs.sent }}"
+          git push origin HEAD:main

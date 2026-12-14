@@ -71,15 +71,27 @@ def main():
                 title, _, body = m.group(2).partition(" | ")
                 fail |= send(m.group(1).lower(), title.strip(), body.strip())
     else:
-        today = (datetime.datetime.utcnow() - datetime.timedelta(hours=6)).date().isoformat()
+        now = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=6)
+        today = now.date().isoformat()
+        if now.hour >= 12:
+            print("Past noon Central, skipping game-day alerts."); return 0
+        # skip a team whose game-day alert already went out today (manual line or earlier run's marker commit)
+        log = subprocess.run(["git", "log", "--since", today + "T06:00:00Z", "--format=%B"], capture_output=True, text=True).stdout
+        sent = {t for t in TEAMS if re.search(r"notify (%s|both): Game day|Game day alerts sent:.*\b%s\b" % (t, t), log, re.I)}
+        done = []
         for t in TEAMS:
+            if t in sent:
+                print(t, "game-day alert already sent today"); continue
             for g in state(open(f"{t}/index.html", encoding="utf-8").read()).get("games", []):
                 if g.get("date") == today and g.get("bs") is None:
                     where = "vs." if g.get("ha") == "H" else "at"
                     title = f"Game day: Beecher {where} {g['opp']}, {g.get('time','')}".rstrip(", ")
                     pv = g.get("preview")
                     body = first_sentence(pv.get("intro") if isinstance(pv, dict) else "") or "Preview and watch link in the app."
-                    fail |= send(t, title, body)
+                    r = send(t, title, body); fail |= r
+                    if not r: done.append(t)
+        if done and not os.environ.get("DRY"):
+            open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("sent=" + " ".join(sorted(set(done))) + "\n")
     return fail
 
 sys.exit(main())
