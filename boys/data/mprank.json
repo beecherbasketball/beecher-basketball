@@ -582,6 +582,13 @@
    "sos": -5.0,
    "sosRank": 128,
    "of": 147
+  },
+  "Erie-Prophetstown": {
+   "cls": "2A",
+   "rank": 91,
+   "sos": -3.5,
+   "sosRank": 122,
+   "of": 148
   }
  }
 }
