@@ -1,1 +1,135 @@
-{"updated": "2026-12-07T11:00:00-06:00", "src": "Nesto Hoops (x.com/NestoHoops)", "week": "2026-12-07", "ranks": {"Ridgeview": {"r": 7, "c": "1A"}, "Tuscola": {"r": 9, "c": "1A"}, "Marquette": {"r": 11, "c": "1A"}, "East Dubuque": {"r": 19, "c": "1A"}, "Marian Central Catholic": {"r": 20, "c": "1A"}, "St. Francis de Sales": {"r": 21, "c": "1A"}, "St. Bede": {"r": 22, "c": "1A"}, "LeRoy": {"r": 24, "c": "1A"}, "Breese Central": {"r": 7, "c": "2A"}, "Crane Medical": {"r": 13, "c": "2A"}, "Mendota": {"r": 17, "c": "2A"}, "Eureka": {"r": 19, "c": "2A"}, "St. Joseph-Ogden": {"r": 23, "c": "2A"}, "Tri-Valley": {"r": 24, "c": "2A"}, "Taylorville": {"r": 25, "c": "2A"}, "Metamora": {"r": 18, "c": "3A"}, "Bloomington": {"r": 19, "c": "3A"}, "St. Francis": {"r": 22, "c": "3A"}, "Lockport": {"r": 3, "c": "4A"}, "Benet Academy": {"r": 9, "c": "4A"}, "Oswego": {"r": 13, "c": "4A"}, "Rich Township": {"r": 18, "c": "4A"}, "Brother Rice": {"r": 21, "c": "4A"}, "Orion": {"r": 18, "c": "1A"}, "Newman": {"r": 23, "c": "1A"}, "Riverdale": {"r": 18, "c": "2A"}}}
+{
+ "updated": "2026-12-14T09:20:00-06:00",
+ "src": "Nesto Hoops (x.com/NestoHoops)",
+ "week": "2026-12-14",
+ "ranks": {
+  "Phillips": {
+   "r": 2,
+   "c": "2A"
+  },
+  "Breese Central": {
+   "r": 5,
+   "c": "2A"
+  },
+  "Eureka": {
+   "r": 11,
+   "c": "2A"
+  },
+  "Riverdale": {
+   "r": 12,
+   "c": "2A"
+  },
+  "Crane Medical": {
+   "r": 13,
+   "c": "2A"
+  },
+  "Riverton": {
+   "r": 14,
+   "c": "2A"
+  },
+  "Mendota": {
+   "r": 18,
+   "c": "2A"
+  },
+  "Tri-Valley": {
+   "r": 20,
+   "c": "2A"
+  },
+  "Warrensburg-Latham": {
+   "r": 21,
+   "c": "2A"
+  },
+  "Taylorville": {
+   "r": 22,
+   "c": "2A"
+  },
+  "Paris": {
+   "r": 23,
+   "c": "2A"
+  },
+  "MacArthur": {
+   "r": 9,
+   "c": "3A"
+  },
+  "Peoria": {
+   "r": 10,
+   "c": "3A"
+  },
+  "Metamora": {
+   "r": 15,
+   "c": "3A"
+  },
+  "Bloomington": {
+   "r": 16,
+   "c": "3A"
+  },
+  "De La Salle": {
+   "r": 17,
+   "c": "3A"
+  },
+  "St. Francis": {
+   "r": 19,
+   "c": "3A"
+  },
+  "Limestone": {
+   "r": 21,
+   "c": "3A"
+  },
+  "Wheaton Academy": {
+   "r": 22,
+   "c": "3A"
+  },
+  "Brooks": {
+   "r": 24,
+   "c": "3A"
+  },
+  "Mahomet-Seymour": {
+   "r": 25,
+   "c": "3A"
+  },
+  "Lyons": {
+   "r": 2,
+   "c": "4A"
+  },
+  "Lockport": {
+   "r": 3,
+   "c": "4A"
+  },
+  "Benet Academy": {
+   "r": 5,
+   "c": "4A"
+  },
+  "DePaul College Prep": {
+   "r": 9,
+   "c": "4A"
+  },
+  "Neuqua Valley": {
+   "r": 10,
+   "c": "4A"
+  },
+  "Oswego": {
+   "r": 11,
+   "c": "4A"
+  },
+  "St. Patrick": {
+   "r": 14,
+   "c": "4A"
+  },
+  "Homewood-Flossmoor": {
+   "r": 15,
+   "c": "4A"
+  },
+  "Brother Rice": {
+   "r": 17,
+   "c": "4A"
+  },
+  "York": {
+   "r": 19,
+   "c": "4A"
+  },
+  "Rich Township": {
+   "r": 21,
+   "c": "4A"
+  }
+ }
+}
