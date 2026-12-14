@@ -616,7 +616,7 @@ function gameCard(g){
   var big=/championship|regional|sectional/i.test(g.event||'');
   var loc=(g.ha==='H'?'Home':g.ha==='A'?'Away':'Neutral')+(g.loc?' · '+String(g.loc).replace(/^Beecher HS · /,''):'');
   return '<div class="gl'+(big?' big':'')+(live&&!fin?' is-live':'')+'"><div class="gl-d"><b>'+d.day+'</b><span>'+d.dow+'</span></div>'+
-    '<div class="gl-o">'+logo(g.opp,'sm',g.event)+'<div><div class="gl-n"><span class="gl-va">'+(g.ha==='A'?'at':'vs')+'</span> '+(G.indexOf(g)>-1?'<button class="plink" data-rvcteam="'+esc(g.opp)+'">'+esc(g.opp)+'</button>':esc(g.opp))+nrTag(g.opp)+'</div><div class="gl-x">'+(g.conf?'<b style="color:var(--orange-ink)">RVC</b> · ':'')+(g.event?esc(g.event)+' · ':'')+esc(loc)+'</div></div></div>'+
+    '<div class="gl-o">'+logo(g.opp,'sm',g.event)+'<div><div class="gl-n"><span class="gl-va">'+(g.ha==='A'?'at':'vs')+'</span> '+(G.indexOf(g)>-1?'<button class="plink" data-rvcteam="'+esc(g.opp)+'">'+esc(schN(g.opp))+'</button>':esc(schN(g.opp)))+nrTag(g.opp)+'</div><div class="gl-x">'+(g.conf?'<b style="color:var(--orange-ink)">RVC</b> · ':'')+(g.event?esc(g.event)+' · ':'')+esc(loc)+'</div></div></div>'+
     '<div class="gl-r">'+res+'</div><div class="gl-a">'+acts+'</div></div>';
 }
 function sideExtras(){
@@ -896,6 +896,8 @@ function viewSeason(){
 
 
 var SHORT={'Gardner-South Wilmington':'GSW','Cornerstone Christian':'Cornerstone','Illinois Lutheran':'Ill. Lutheran','Grace Christian':'Grace Christian','Donovan/St. Anne':'Donovan/St. Anne','Bradley-Bourbonnais':'BBCHS','Bishop McNamara':'Bishop Mac','Gibson City-Melvin-Sibley':'GCMS'};
+/* schedule display names that are too long for a phone (Nathan 12/13) */
+function schN(t){return {'Gardner-South Wilmington':'GSW'}[t]||t;}
 function shortN(t){return SHORT[t]||t;}
 function viewRVC(){
   var me={name:'Beecher',w:record().w,l:record().l,me:true};
