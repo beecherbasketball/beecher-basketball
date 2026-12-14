@@ -670,7 +670,7 @@ function viewJV(){
       P.map(function(p){return '<tr>'+(hasNo?'<td class="l seed">'+esc(p.no)+'</td>':'')+'<td class="l team">'+esc(p.name)+'</td><td>'+esc(p.ht||'')+'</td><td class="l">'+esc(p.yr||'')+'</td></tr>';}).join('')+'</tbody></table></div></div>';}
   return h+sch+'</div>';
 }
-var statSort={key:'pts',dir:-1};
+var statSort={key:'no',dir:1};
 function viewStats(){
   var ps=playerStats().filter(function(p){return p.pts>0;}),b=teamStats('b'),o=teamStats('o');
   if(!b.gp)return '<div class="panel empty"><b>Stats start with the first final</b><p class="note">Team and player stats fill in as box scores are added.</p></div>';
@@ -1269,7 +1269,7 @@ function render(){
   var body=TAB==='stats'?viewStats():TAB==='teamstats'?viewTeamStats():TAB==='roster'?viewRoster():TAB==='rvc'?viewRVC():TAB==='area'?viewArea():TAB==='records'?viewRecords():TAB==='season'?viewSeason():TAB==='jv'?viewJV():(viewSchedule()+viewTDIH());
   $('app').innerHTML=header()+'<main class="wrap" id="main">'+body+'</main>'+footer();
 }
-function setTab(t){TAB=t;try{history.replaceState(null,'','#'+(t==='season'?'season-'+SEL:t==='records'&&RSUB!=='records'?'records-'+RSUB:t));}catch(e){}render();window.scrollTo(0,0);}
+function setTab(t){if(t==='stats'&&TAB!=='stats')statSort={key:'no',dir:1};TAB=t;try{history.replaceState(null,'','#'+(t==='season'?'season-'+SEL:t==='records'&&RSUB!=='records'?'records-'+RSUB:t));}catch(e){}render();window.scrollTo(0,0);}
 function openSeason(k){document.querySelectorAll('.ovl').forEach(function(x){x.remove();});SEL=k;setTab('season');}
 document.addEventListener('click',function(e){
   var el=e.target.closest('[data-tab],[data-box],[data-sort],[data-tsort],[data-season],[data-rsub],[data-player],[data-alum],[data-preview]');if(!el)return;
