@@ -1298,6 +1298,13 @@ setInterval(function(){if(!document.querySelector('.ovl'))render();},60000);
 <!--swipe--><style>#bbSw{position:fixed;left:0;top:50%;z-index:10002;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#000;border:2px solid #f26a1b;display:grid;place-items:center;transform:translateX(-60px);opacity:0;pointer-events:none}#bbSw svg{width:20px;height:20px;color:#f26a1b}#bbSw.go{background:#f26a1b}#bbSw.go svg{color:#000}</style>
 <div id="bbSw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>{
+/* deep link from alerts: #preview-<game id> opens that game's preview */
+const pm=/^#preview-([\w-]+)$/.exec(location.hash);
+if(pm)addEventListener("load",()=>setTimeout(()=>{try{sessionStorage.setItem("bb-splash-seen","1")}catch(e){}
+  const sp=document.getElementById("splash");if(sp){sp.remove();document.documentElement.classList.remove("splash-on")}
+  const b=document.createElement("button");b.hidden=true;b.setAttribute("data-preview",pm[1]);document.body.appendChild(b);b.click();b.remove();
+  try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}},80));
+}</script><script>{
 const app=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 if(app){
   const K="bb-splash-seen",stack=[];let busy=false;

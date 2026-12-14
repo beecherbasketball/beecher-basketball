@@ -87,8 +87,9 @@ def main():
                     where = "vs." if g.get("ha") == "H" else "at"
                     title = f"Game day: Beecher {where} {g['opp']}, {g.get('time','')}".rstrip(", ")
                     pv = g.get("preview")
-                    body = first_sentence(pv.get("intro") if isinstance(pv, dict) else "") or "Preview and watch link in the app."
-                    r = send(t, title, body); fail |= r
+                    has = isinstance(pv, dict) and (pv.get("intro") or pv.get("blocks"))
+                    body = "Check out full preview here." if has else "Game info and watch link in the app."
+                    r = send(t, title, body, f"#preview-{g['id']}" if has else ""); fail |= r
                     if not r: done.append(t)
         if done and not os.environ.get("DRY"):
             open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("sent=" + " ".join(sorted(set(done))) + "\n")
