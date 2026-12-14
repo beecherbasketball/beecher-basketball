@@ -951,12 +951,12 @@ function isBch(x){return /^beecher$/i.test(String(x||'').trim());}
 var SM={};fetch('data/streams.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams)SM=j.teams;}).catch(function(){});
 function smGet(name){if(SM[name])return SM[name];var k=rtKey(name),D=rtFind(name);for(var y in SM){if(rtKey(y)===k||(D&&rtFind(y)===D))return SM[y];}return null;}
 function smTag(name){var L=smGet(name);if(!L)return '';var h=[].concat(L).map(function(x){var u=safeUrl(x&&x.u);if(!u)return '';var w=/nfhsnetwork/i.test(u)?'NFHS':/youtu/i.test(u)?'YouTube':'Hudl';var c=/^#[0-9a-f]{3,8}$/i,st=(c.test(x.bg||'')?'background:'+x.bg+';':'')+(c.test(x.fg||'')?'color:'+x.fg+';':'');return '<a class="watch-btn sm" href="'+esc(u)+'" target="_blank" rel="noopener"'+(st?' style="'+st+'"':'')+'>'+esc(x.n||name)+' on '+w+'</a>';}).join('');return h?'<div class="sm-row">'+h+'</div>':'';}
-/* Game-log watch links: data/replays.json (one stream link per game, matched from Hudl, NFHS Network and YouTube; Nathan 12/14). Finals: the score opens the replay. Upcoming: the time opens the game's event page, or else the home team's stream page (data/streams.json). Not used for Beecher's own games. */
+/* Game-log watch links: data/replays.json (one stream link per game, matched from Hudl, NFHS Network and YouTube; Nathan 12/14). Finals: the score opens the replay. Upcoming: the time opens the game's event page, or else the home team's stream page (data/streams.json), then the other team's (neutral sites and tournaments too). Not used for Beecher's own games. */
 var RP=[];fetch('data/replays.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.games)RP=j.games;}).catch(function(){});
 function rpSame(a,b){if(rtKey(a)===rtKey(b))return true;var A=rtFind(a);return !!A&&A===rtFind(b);}
 function rpUrl(team,x){if(!x||isBch(team))return '';for(var i=0;i<RP.length;i++){var r=RP[i];if(r.d!==x.d)continue;if((rpSame(r.a,team)&&rpSame(r.b,x.opp))||(rpSame(r.b,team)&&rpSame(r.a,x.opp)))return safeUrl(r.u)||'';}
   if(x.s!=null&&x.s!=='')return '';var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Chicago'});if(String(x.d)<today)return '';
-  var home=x.ha==='H'?team:x.ha==='A'?x.opp:null;if(!home||isBch(home))return '';var L=smGet(home);L=L&&[].concat(L)[0];return (L&&safeUrl(L.u))||'';}
+  var c=x.ha==='A'?[x.opp,team]:[team,x.opp];for(var j=0;j<c.length;j++){if(!c[j]||isBch(c[j]))continue;var L=smGet(c[j]);L=L&&[].concat(L)[0];var u=L&&safeUrl(L.u);if(u)return u;}return '';}
 function rpWrap(h,u){return u?'<a class="rp-link" href="'+esc(u)+'" target="_blank" rel="noopener" title="Watch">'+h+'</a>':h;}
 function showRVCTeam(name){
   var BC=isBch(name),D=BC?bgTeam():(rtFind(name)||{}),gs=(D.games||[]).slice(),k=rtKey(name),fromMP=gs.length>0;
