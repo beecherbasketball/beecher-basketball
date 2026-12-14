@@ -1179,7 +1179,7 @@ function viewArea(){
   function pk(a,b){return [slug(cn(a)),slug(cn(b))].sort().join('|');}
   function lg(t,at){return (String(shortN(t)).length+(at?3:0))>13?' class="lng"':'';}
   function arL(t,inner){return ((typeof rtFind==='function'&&rtFind(t))?'<button class="plink" data-rvcteam="'+esc(t)+'">'+inner+'</button>':inner)+(typeof nrTag==='function'?nrTag(t):'');}
-  var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Beecher opponents, BBCHS, Kankakee and Daily Journal area teams · resets every Monday at 9 AM</p></div>',any=0,TB=[],PB=[],FB=[];
+  var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Area teams plus Beecher opponents · Scores update a few times per night · Resets every Monday morning</p></div>',any=0,TB=[],PB=[],FB=[];
   for(var i=0;i<6;i++){var dt=new Date(Date.UTC(q[0],q[1]-1,q[2]+i)),ds=dt.toISOString().slice(0,10),res=R[ds]||[],done={};
     res.forEach(function(g){done[pk(g.a,g.b)]=1;});
     var sc=(SC[ds]||[]).filter(function(g){return g.a&&g.b&&!/^tba$/i.test(g.a)&&!/^tba$/i.test(g.b)&&!done[pk(g.a,g.b)];});
@@ -1203,7 +1203,7 @@ function viewAreaOld(){
   var days=(A.days||[]).filter(function(d){return d.date>=ws&&d.date<=today&&(d.games||[]).length;}).sort(function(a,b){return b.date.localeCompare(a.date);});
   var up=A.upcoming&&A.upcoming.date===today?(A.upcoming.games||[]):[];
   function dh(ds,cnt,lbl){var p=ds.split('-').map(Number),dd=new Date(Date.UTC(p[0],p[1]-1,p[2]));return '<div class="month-h"><b style="font-size:17px">'+(lbl?lbl+' · ':'')+DOW[dd.getUTCDay()]+', '+MON[p[1]-1]+' '+p[2]+'</b><span>'+cnt+' game'+(cnt>1?'s':'')+'</span></div>';}
-  var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Beecher opponents, BBCHS, Kankakee and Daily Journal area teams · resets every Monday at 9 AM</p></div>';
+  var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Area teams plus Beecher opponents · Scores update a few times per night · Resets every Monday morning</p></div>';
   if(up.length)h+='<div class="month">'+dh(today,up.length,'Tonight')+'<div class="panel sbgrid">'+up.map(function(g){var a=cn(g.a),b=cn(g.b);
     return '<div class="sb"><span class="sb-w">'+logo(a,'sm')+'<span>'+esc(shortN(a))+'</span></span><span class="sb-w">'+logo(b,'sm')+'<span>'+esc(shortN(b))+'</span></span><span class="sb-m"><span class="sb-tag">'+esc(g.time||'TBA')+'</span></span></div>';}).join('')+'</div></div>';
   days.forEach(function(d){h+='<div class="month">'+dh(d.date,d.games.length)+'<div class="panel sbgrid">'+d.games.map(function(g){
