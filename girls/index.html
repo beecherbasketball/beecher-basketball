@@ -527,6 +527,29 @@ a.box-btn{text-decoration:none;display:inline-flex;align-items:center}
 .pv-src ul{margin:0;padding-left:16px;color:var(--muted);font-size:13px;line-height:1.5}
 @media (max-width:520px){.pv-hero{padding:12px 12px 16px}.pv-body{padding:14px 12px 18px}.pv-tm .tlogo.pv-lg{width:60px;height:60px}.pv-tn{font-size:20px}.pv-when{font-size:21px}.pv-vs{font-size:26px;padding-top:18px}.pv-lede{font-size:15.5px}}
 /* end game preview */
+
+/* team card */
+.modal.tm{max-width:760px;background:#0F0C09;border:2px solid var(--orange);box-shadow:6px 6px 0 var(--orange);padding-top:0}
+.tm-hero{position:relative;margin:0 -18px 4px;padding:14px 18px 18px;background:radial-gradient(120% 100% at 30% 0%,#3A1D08 0%,#1A0F06 50%,#0B0907 100%);border-bottom:3px solid var(--orange)}
+.tm-hero::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--orange),#F59A3A 60%,var(--orange))}
+.tm-id{display:flex;align-items:center;gap:14px;margin-top:12px}
+.tm-id .tlogo.pv-lg{width:76px;height:76px;border-radius:14px;box-shadow:0 0 0 2px #000,3px 3px 0 2px var(--orange)}
+.tm-id .tlogo.blank.pv-lg{display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:36px;color:#000}
+.tm-name{font-family:var(--display);font-weight:900;font-size:clamp(28px,7vw,40px);line-height:1;letter-spacing:.03em;text-transform:uppercase;color:#fff;display:block}
+.tm-hero h3{margin-top:8px!important;font-family:var(--label);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-ink)}
+.modal.tm>h3{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:19px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-ink)}
+.modal.tm>h3::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}
+.modal.tm .pl-bar{background:#16120E;border-color:var(--line)}
+.modal.tm .pl-bar:not(.rk){margin-top:16px;border:2px solid var(--orange);box-shadow:3px 3px 0 var(--orange)}
+.modal.tm .pl-bar:not(.rk)>div:first-child{background:linear-gradient(135deg,#3A2210,#211A14)}
+.modal.tm .pl-bar:not(.rk) b{font-weight:900}
+.modal.tm .pl-bar.rk{margin-top:10px;border-color:#5A4A1A;background:linear-gradient(90deg,#1E1808,#16120E)}
+.modal.tm .sm-row{margin-top:12px}.modal.tm .sm-row .watch-btn{font-family:var(--display);font-weight:900;letter-spacing:.05em;text-transform:uppercase;font-size:14px;padding:7px 12px;border:2px solid #000;box-shadow:2px 2px 0 #000}
+.modal.tm .panel{background:#16120E;border-radius:10px}
+.modal.tm .panel thead th{background:#211A14;font-family:var(--label);font-weight:700;letter-spacing:.08em;color:var(--orange-ink);border-bottom:2px solid var(--orange)}
+.modal.tm .panel tbody tr:nth-child(even){background:rgba(255,255,255,.025)}
+@media (max-width:520px){.modal.tm .panel th,.modal.tm .panel td{padding-left:5px;padding-right:5px}.modal.tm .panel td{font-size:14px}.modal.tm .panel .tlogo.sm{width:22px;height:22px}.tm-hero{margin:0 -12px 4px;padding:12px 12px 16px}.tm-id .tlogo.pv-lg{width:62px;height:62px}}
+/* end team card */
 </style></head><body>
 <style>
 #bg-announce{overflow:hidden;background:#F26B1D;color:#0B0907;font-weight:700;font-size:15px;line-height:1.35}
@@ -979,7 +1002,7 @@ function showRVCTeam(name){
   var url=safeUrl(D.url);
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   var o=document.createElement('div');o.className='ovl';
-  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="rt-h"><div class="modal-h"><div style="display:flex;gap:12px;align-items:center"><div><h2 id="rt-h" style="font-size:clamp(30px,8vw,44px);color:var(--orange-ink);line-height:1;display:flex;align-items:center;gap:.3em">'+logo(name,'rth')+'<span>'+esc(name)+'</span></h2>'+((clTag(name)+enrTag(name))?'<h3 style="margin-top:8px">'+(clTag(name)+enrTag(name)).replace(/^ · /,'')+'</h3>':'')+'</div></div><button class="btn" id="rt-close">Close</button></div>'+
+  o.innerHTML='<div class="modal tm" role="dialog" aria-modal="true" aria-labelledby="rt-h"><div class="tm-hero"><div class="pv-top"><span class="pv-eye">'+(isBch(name)?'Bobcats':'Scouting report')+'</span><button class="pv-x" id="rt-close" aria-label="Close">✕</button></div><div class="tm-id">'+logo(name,'pv-lg')+'<div><h2 id="rt-h" class="tm-name"><span>'+esc(name)+'</span></h2>'+((clTag(name)+enrTag(name))?'<h3 style="margin-top:8px">'+(clTag(name)+enrTag(name)).replace(/^ · /,'')+'</h3>':'')+'</div></div></div>'+
     tiles+mpTag(name)+smTag(name)+'<h3 style="margin:16px 0 8px">Game log</h3>'+(gs.length?'<div class="panel tscroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th></tr></thead><tbody>'+body+'</tbody></table></div>':'<div class="panel empty"><p class="note">No games on file yet.</p></div>')+
     stats+'<p class="note" style="margin-top:8px;font-size:12.5px">'+src+(url?' <a href="'+esc(url)+'" target="_blank" rel="noopener" style="color:var(--orange-ink)">Open on MaxPreps ↗</a>':'')+'</p></div>';
   document.body.appendChild(o);
