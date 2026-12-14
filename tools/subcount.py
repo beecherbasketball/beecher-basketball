@@ -12,7 +12,7 @@ def est(filters=None):
 tag = lambda t: [{"field": "tag", "key": t, "relation": "=", "value": "1"}]
 now = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=6)
 row = {"date": now.date().isoformat(), "time": now.strftime("%H:%M CT"), "total": est(), "girls": est(tag("girls")), "boys": est(tag("boys"))}
-p = "stats/subscribers.json"
+p = "stats/subscribers.json"; os.makedirs("stats", exist_ok=True)
 hist = json.load(open(p)) if os.path.exists(p) else []
 hist = [h for h in hist if h["date"] != row["date"]] + [row]
 json.dump(hist[-120:], open(p, "w"), indent=1)
