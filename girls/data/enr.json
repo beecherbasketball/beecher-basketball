@@ -63,6 +63,10 @@
   "Hoopeston": 318,
   "Southland College Prep": 568,
   "Crane Medical": 307,
-  "Tri-Valley": 355
- }
+  "Tri-Valley": 355,
+  "GSW/Tri-Point": 216,
+  "Donovan/St. Anne": 276,
+  "Somonauk/Leland": 334
+ },
+ "note": "Co-ops = sum of member schools' IHSA enrollments"
 }
