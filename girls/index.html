@@ -876,8 +876,8 @@ fetch('data/rvcteams.json',{cache:'no-cache'}).then(function(r){return r.ok?r.js
 fetch('data/areateams.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j||!j.teams)return;RT.teams=Object.assign({},j.teams,RT.teams||{});if(typeof TAB!=='undefined'&&TAB==='area'&&typeof render==='function'&&!document.querySelector('.ovl'))render();}).catch(function(){});
 function rtKey(s){return norm(s).replace(/ /g,'');}
 var MR={};fetch('data/mprank.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams){MR=j.teams;if(typeof render==='function'&&!document.querySelector('.ovl'))render();}}).catch(function(){});
-/* MaxPreps class rank tag, top 20 in class only (data/mprank.json, refreshed Mon/Fri 9 AM) */
-function nrTag(name){if(!name||!MR)return '';var m=MR[name];if(!m){var k=rtKey(name),D=(typeof rtFind==='function')?rtFind(name):null;for(var y in MR){if(rtKey(y)===k||(D&&rtFind(y)===D)){m=MR[y];break;}}}return (m&&m.rank&&m.rank<=20)?'<span class="nr" title="MaxPreps rank: No. '+m.rank+' in Class '+esc(m.cls)+'">#'+m.rank+'</span>':'';}
+/* MaxPreps class rank tag, top 25 in class only (data/mprank.json, refreshed Sun/Thu 11 PM) */
+function nrTag(name){if(!name||!MR)return '';var m=MR[name];if(!m){var k=rtKey(name),D=(typeof rtFind==='function')?rtFind(name):null;for(var y in MR){if(rtKey(y)===k||(D&&rtFind(y)===D)){m=MR[y];break;}}}return (m&&m.rank&&m.rank<=25)?'<span class="nr" title="MaxPreps rank: No. '+m.rank+' in Class '+esc(m.cls)+'">#'+m.rank+'</span>':'';}
 var CL={};fetch('data/classes.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.classes)CL=j.classes;}).catch(function(){});
 function clTag(name){var c=CL[name];if(!c){var k=rtKey(name),D=rtFind(name);for(var x in CL){if(rtKey(x)===k||(D&&rtFind(x)===D)){c=CL[x];break;}}}return c?' · IHSA Class '+esc(c):'';}
 var EN={};fetch('data/enr.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams)EN=j.teams;}).catch(function(){});
