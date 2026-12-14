@@ -366,6 +366,7 @@ th.sort[aria-sort="ascending"]::after{content:" ▴"}
 .gl-r .ot{font-family:var(--label);font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.06em}
 .gl-a{display:flex;align-items:center;gap:8px;justify-content:flex-end;min-width:118px}
 .watch-btn.sm{padding:5px 9px;font-size:12.5px}
+.sm-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.sm-row .watch-btn{display:inline-flex}
 .gl-a .box-btn{font-size:13px;padding:5px 2px}
 .month+.month{margin-top:18px}
 .month-h{margin-bottom:8px}
@@ -945,6 +946,10 @@ function rtFind(name){var T=RT.teams||{},k=rtKey(name),c=rtCan(name),x;if(!name)
 function rvCanon(x){var D=rtFind(x),T=RV.teams||[];for(var i=0;i<T.length;i++){if(rtKey(T[i].name)===rtKey(x)||(D&&rtFind(T[i].name)===D))return T[i].name;}return x;}
 function bgTeam(){var gs=G.map(function(g){return {d:g.date,opp:g.opp,ha:g.ha,s:g.bs,os:g.os,ot:g.ot,time:g.time};});var P={};G.forEach(function(g){if(!isFinal(g)||!g.box)return;(g.box.b||[]).forEach(function(p){var k=norm(p.n),q=P[k]||(P[k]={no:p.no,n:p.n,gp:0,pts:0,p3:0,ftm:0,fta:0,reb:0,ast:0,stl:0});q.gp++;['pts','p3','ftm','fta','reb','ast','stl'].forEach(function(c){q[c]+=n(p[c]);});});});var ps=Object.keys(P).map(function(k){var q=P[k];return {no:q.no,n:q.n,gp:q.gp,pts:q.pts,ppg:one(q.pts/q.gp),p3:q.p3,ft:q.ftm+'-'+q.fta,reb:q.reb,ast:q.ast,stl:q.stl};});return {games:gs,stats:{players:ps},url:''};}
 function isBch(x){return /^beecher$/i.test(String(x||'').trim());}
+/* Team card watch links: data/streams.json (team live-stream page on Hudl, NFHS or YouTube; only teams with recent live game streams, Nathan 12/14). */
+var SM={};fetch('data/streams.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams)SM=j.teams;}).catch(function(){});
+function smGet(name){if(SM[name])return SM[name];var k=rtKey(name),D=rtFind(name);for(var y in SM){if(rtKey(y)===k||(D&&rtFind(y)===D))return SM[y];}return null;}
+function smTag(name){var L=smGet(name);if(!L)return '';var h=[].concat(L).map(function(x){var u=safeUrl(x&&x.u);if(!u)return '';var w=/nfhsnetwork/i.test(u)?'NFHS':/youtu/i.test(u)?'YouTube':'Hudl';return '<a class="watch-btn sm" href="'+esc(u)+'" target="_blank" rel="noopener">'+(x.l?esc(x.l)+' games on ':'Live games on ')+w+'</a>';}).join('');return h?'<div class="sm-row">'+h+'</div>':'';}
 function showRVCTeam(name){
   var BC=isBch(name),D=BC?bgTeam():(rtFind(name)||{}),gs=(D.games||[]).slice(),k=rtKey(name),fromMP=gs.length>0;
   if(!gs.length)(RV.games||[]).forEach(function(g){var a=rtKey(g.a),b=rtKey(g.b);if(a!==k&&b!==k)return;var me=a===k;gs.push({d:g.date,opp:me?g.b:g.a,ha:'',s:me?g.as:g.bs,os:me?g.bs:g.as,ot:g.ot,ev:g.ev});});
@@ -965,7 +970,7 @@ function showRVCTeam(name){
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   var o=document.createElement('div');o.className='ovl';
   o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="rt-h"><div class="modal-h"><div style="display:flex;gap:12px;align-items:center"><div><h2 id="rt-h" style="font-size:clamp(30px,8vw,44px);color:var(--orange-ink);line-height:1;display:flex;align-items:center;gap:.3em">'+logo(name,'rth')+'<span>'+(nrGet(name)?'<span style="font-size:.45em;vertical-align:.9em;margin-right:.15em;color:var(--orange-ink)">#'+nrGet(name).r+'</span>':'')+esc(name)+'</span></h2>'+((clTag(name)+enrTag(name)+nrHead(name))?'<h3 style="margin-top:8px">'+(clTag(name)+enrTag(name)+nrHead(name)).replace(/^ · /,'')+'</h3>':'')+'</div></div><button class="btn" id="rt-close">Close</button></div>'+
-    tiles+mpTag(name)+'<h3 style="margin:16px 0 8px">Game log</h3>'+(gs.length?'<div class="panel tscroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th></tr></thead><tbody>'+body+'</tbody></table></div>':'<div class="panel empty"><p class="note">No games on file yet.</p></div>')+
+    tiles+mpTag(name)+smTag(name)+'<h3 style="margin:16px 0 8px">Game log</h3>'+(gs.length?'<div class="panel tscroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th></tr></thead><tbody>'+body+'</tbody></table></div>':'<div class="panel empty"><p class="note">No games on file yet.</p></div>')+
     stats+(ps.length?oppTeamBlock(D,gs):'')+'<p class="note" style="margin-top:8px;font-size:12.5px">'+src+(url?' <a href="'+esc(url)+'" target="_blank" rel="noopener" style="color:var(--orange-ink)">Open on MaxPreps ↗</a>':'')+'</p></div>';
   document.body.appendChild(o);
   function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(e.key==='Escape')close();}
