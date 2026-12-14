@@ -26,7 +26,7 @@ Never push app-only edits that are not on claude.ai first.
 ## Fan alerts (OneSignal push)
 - Automatic. When a pushed sync gives a game its final score (bs/os in bg-state), GitHub sends a "Final: Winner X, Loser Y" alert
   (body = first sentence of the recap). So push the score update promptly at the final. Don't push test or placeholder scores.
-- A "Game day" alert goes out automatically at 8 AM Central for each game that day, using the first sentence of the preview intro.
-  So make sure the preview is in the synced site before 8 AM.
+- A "Game day" alert goes out automatically between 7:30 and 8:30 AM Central (GitHub starts scheduled jobs late, so it retries; never sends twice) for each game that day, using the first sentence of the preview intro.
+  So make sure the preview is in the synced site by 7:30 AM.
 - Manual one-off: add a line to the commit message: notify girls|boys|both: Title | Body
 - The "Alerts" button and the swipe-back gesture (app only) are added by tools/pwa_build.py (needs onesignal_app_id.txt). Always run the build after copying index.html.
