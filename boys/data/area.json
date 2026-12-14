@@ -1,1 +1,283 @@
-{"week": "2026-12-07", "updated": "2026-12-13T09:15:00-06:00", "src": "MaxPreps", "days": [{"date": "2026-12-07", "games": [{"a": "Milford", "as": 61, "b": "Georgetown-Ridge Farm", "bs": 55, "ot": false, "home": "Georgetown-Ridge Farm"}]}, {"date": "2026-12-08", "games": [{"a": "Paxton-Buckley-Loda", "as": 67, "b": "Watseka", "bs": 39, "ot": false, "home": "Watseka"}, {"a": "Thornton", "as": 64, "b": "Kankakee", "bs": 60, "ot": false, "home": "Kankakee"}, {"a": "St. Anne", "as": 62, "b": "Momence", "bs": 36, "ot": false, "home": "Momence"}, {"a": "Reed-Custer", "as": 63, "b": "Herscher", "bs": 42, "ot": false, "home": "Reed-Custer"}, {"a": "Coal City", "as": 58, "b": "Wilmington", "bs": 41, "ot": false, "home": "Wilmington"}, {"a": "Nazareth Academy", "as": 58, "b": "IC Catholic Prep", "bs": 54, "ot": false, "home": "IC Catholic Prep"}, {"a": "Westville", "as": 60, "b": "Milford", "bs": 36, "ot": false, "home": "Milford"}, {"a": "Chicago Hope Academy", "as": 78, "b": "Bishop McNamara", "bs": 61, "ot": false, "home": "Chicago Hope Academy"}, {"a": "Dakota", "as": 53, "b": "Forreston", "bs": 47, "ot": false, "home": "Forreston"}, {"a": "Manteno", "as": 51, "b": "Peotone", "bs": 46, "ot": false, "home": "Manteno"}, {"a": "Clifton Central", "as": 56, "b": "Grant Park", "bs": 30, "ot": false, "home": "Grant Park"}, {"a": "BHRA (CO-OP)", "as": 40, "b": "Cissna Park", "bs": 35, "ot": false, "home": "BHRA (CO-OP)"}]}, {"date": "2026-12-09", "games": [{"a": "Tri-Point", "as": 58, "b": "Blue Ridge", "bs": 46, "ot": false, "home": "Blue Ridge"}, {"a": "Dwight", "as": 63, "b": "Newark", "bs": 50, "ot": false, "home": "Dwight"}, {"a": "Gardner-South Wilmington", "as": 50, "b": "Herscher", "bs": 36, "ot": false, "home": "Herscher"}]}, {"date": "2026-12-11", "games": [{"a": "Watseka", "as": 54, "b": "Iroquois West", "bs": 50, "ot": false, "home": "Watseka"}, {"a": "Bishop McNamara", "as": 71, "b": "Schlarman", "bs": 48, "ot": false, "home": "Bishop McNamara"}, {"a": "Bradley-Bourbonnais", "as": 67, "b": "Stagg", "bs": 44, "ot": false, "home": "Stagg"}, {"a": "Herscher", "as": 57, "b": "Coal City", "bs": 50, "ot": false, "home": "Herscher"}, {"a": "Urbana University", "as": 29, "b": "Momence", "bs": 25, "ot": false, "home": "Momence"}, {"a": "DePaul College Prep", "as": 68, "b": "IC Catholic Prep", "bs": 38, "ot": false, "home": "IC Catholic Prep"}, {"a": "Reed-Custer", "as": 55, "b": "Peotone", "bs": 54, "ot": false, "home": "Reed-Custer"}, {"a": "Dakota", "as": 70, "b": "Durand", "bs": 32, "ot": false, "home": "Durand"}, {"a": "Dwight", "as": 60, "b": "Putnam County", "bs": 57, "ot": false, "home": "Putnam County"}, {"a": "Gardner-South Wilmington", "as": 77, "b": "Illinois Lutheran", "bs": 27, "ot": false, "home": "Gardner-South Wilmington"}, {"a": "Streator", "as": 47, "b": "Manteno", "bs": 32, "ot": false, "home": "Streator"}, {"a": "El Paso-Gridley", "as": 54, "b": "Prairie Central", "bs": 45, "ot": false, "home": "Prairie Central"}]}, {"date": "2026-12-12", "games": [{"a": "IC Catholic Prep", "as": 54, "b": "Walther Christian Academy", "bs": 42, "ot": false, "home": "IC Catholic Prep"}, {"a": "El Paso-Gridley", "as": 66, "b": "Coal City", "bs": 38, "ot": false, "home": "El Paso-Gridley"}, {"a": "Dakota", "as": 50, "b": "Orangeville", "bs": 32, "ot": false, "home": "Dakota", "neutral": true}, {"a": "Milford", "as": 53, "b": "Lowpoint-Washburn", "bs": 37, "ot": false, "home": "Milford", "neutral": true}, {"a": "Lisle", "as": 70, "b": "CAHF", "bs": 32, "ot": false, "home": "Lisle"}]}], "sched": [{"date": "2026-12-07", "games": []}, {"date": "2026-12-08", "games": [{"a": "Bradley-Bourbonnais", "b": "Metea Valley", "time": "7:00 PM"}, {"a": "Seneca", "b": "Serena", "time": "7:00 PM"}, {"a": "Lisle", "b": "Streator", "time": "7:00 PM"}, {"a": "Donovan", "b": "Illinois Lutheran", "time": "7:00 PM"}, {"a": "Prairie Central", "b": "Bloomington", "time": "7:00 PM"}]}, {"date": "2026-12-09", "games": [{"a": "Streator", "b": "Morris", "time": "7:00 PM"}]}, {"date": "2026-12-10", "games": []}, {"date": "2026-12-11", "games": [{"a": "Wilmington", "b": "Lisle", "time": "6:45 PM"}, {"a": "Tri-Point", "b": "St. Anne", "time": "7:00 PM"}, {"a": "Morris", "b": "Rochelle", "time": "7:00 PM"}]}, {"date": "2026-12-12", "games": [{"a": "Milford", "b": "Stark County", "time": "1:30 PM"}, {"a": "Prairie Central", "b": "Bismarck-Henning", "time": "3:30 PM"}, {"a": "Herscher", "b": "Seneca", "time": "5:30 PM"}]}, {"date": "2026-12-13", "games": []}], "upcoming": {"date": "2026-12-13", "games": []}}
+{
+ "week": "2026-12-14",
+ "updated": "2026-12-14T09:20:00-06:00",
+ "src": "MaxPreps",
+ "days": [],
+ "sched": [
+  {
+   "date": "2026-12-14",
+   "games": [
+    {
+     "a": "Momence",
+     "b": "Hope Christian Academy",
+     "time": "5:30 PM"
+    },
+    {
+     "a": "Dakota",
+     "b": "Forreston",
+     "time": "6:00 PM"
+    },
+    {
+     "a": "Ridgeview",
+     "b": "Gardner-South Wilmington",
+     "time": "6:45 PM"
+    },
+    {
+     "a": "Georgetown-Ridge Farm",
+     "b": "Cissna Park",
+     "time": "6:55 PM"
+    },
+    {
+     "a": "Fieldcrest",
+     "b": "Dwight",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Donovan",
+     "b": "Hoopeston",
+     "time": "7:00 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "games": [
+    {
+     "a": "Donovan",
+     "b": "Cissna Park",
+     "time": "5:25 PM"
+    },
+    {
+     "a": "Watseka",
+     "b": "Oakwood",
+     "time": "5:30 PM"
+    },
+    {
+     "a": "Bradley-Bourbonnais",
+     "b": "Lincoln-Way West",
+     "time": "6:30 PM"
+    },
+    {
+     "a": "Grant Park",
+     "b": "Gardner-South Wilmington",
+     "time": "6:45 PM"
+    },
+    {
+     "a": "Clifton Central",
+     "b": "Momence",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Peotone",
+     "b": "Coal City",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Streator",
+     "b": "Reed-Custer",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Wilmington",
+     "b": "Herscher",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Schlarman",
+     "b": "Iroquois West",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Normal University",
+     "b": "Prairie Central",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Lisle",
+     "b": "Manteno",
+     "time": "7:00 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "games": [
+    {
+     "a": "Momence",
+     "b": "Wilmington",
+     "time": "7:00 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "games": [
+    {
+     "a": "Cissna Park",
+     "b": "Bishop McNamara",
+     "time": "4:30 PM"
+    },
+    {
+     "a": "Iroquois West",
+     "b": "St. Thomas More",
+     "time": "5:45 PM"
+    },
+    {
+     "a": "Donovan",
+     "b": "Herscher",
+     "time": "5:45 PM"
+    },
+    {
+     "a": "La Salette Academy",
+     "b": "Clifton Central",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "St. Anne",
+     "b": "Bishop McNamara",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Donovan",
+     "b": "Milford",
+     "time": "8:15 PM"
+    },
+    {
+     "a": "Watseka",
+     "b": "St. Thomas More",
+     "time": "8:15 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "games": [
+    {
+     "a": "Cissna Park",
+     "b": "St. Anne",
+     "time": "4:30 PM"
+    },
+    {
+     "a": "Iroquois West",
+     "b": "Chrisman",
+     "time": "5:30 PM"
+    },
+    {
+     "a": "Midland",
+     "b": "Dwight",
+     "time": "5:30 PM"
+    },
+    {
+     "a": "Clifton Central",
+     "b": "Hoopeston",
+     "time": "5:45 PM"
+    },
+    {
+     "a": "Tri-Point",
+     "b": "Westville",
+     "time": "6:30 PM"
+    },
+    {
+     "a": "ICSDC",
+     "b": "Kankakee",
+     "time": "6:30 PM"
+    },
+    {
+     "a": "Streator",
+     "b": "Coal City",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "IC Catholic Prep",
+     "b": "Niles Notre Dame",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Wilmington",
+     "b": "Peotone",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Prairie Central",
+     "b": "Pontiac",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Homewood-Flossmoor",
+     "b": "Bradley-Bourbonnais",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Iroquois West",
+     "b": "Watseka",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Reed-Custer",
+     "b": "Manteno",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Seneca",
+     "b": "Putnam County",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Milford",
+     "b": "Herscher",
+     "time": "8:15 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "games": [
+    {
+     "a": "Williamsville",
+     "b": "Manteno",
+     "time": "5:00 PM"
+    },
+    {
+     "a": "Clinton",
+     "b": "Seneca",
+     "time": "6:30 PM"
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "date": "2026-12-14",
+  "games": [
+   {
+    "a": "Momence",
+    "b": "Hope Christian Academy",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Dakota",
+    "b": "Forreston",
+    "time": "6:00 PM"
+   },
+   {
+    "a": "Ridgeview",
+    "b": "Gardner-South Wilmington",
+    "time": "6:45 PM"
+   },
+   {
+    "a": "Georgetown-Ridge Farm",
+    "b": "Cissna Park",
+    "time": "6:55 PM"
+   },
+   {
+    "a": "Fieldcrest",
+    "b": "Dwight",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Donovan",
+    "b": "Hoopeston",
+    "time": "7:00 PM"
+   }
+  ]
+ }
+}

@@ -1,1 +1,47 @@
-{"label": "Flapjacks Out of Town Scoreboard", "src": "MaxPreps", "updated": "2026-12-13T09:15:00-06:00", "days": [{"date": "2026-12-12", "games": [{"a": "IC Catholic Prep", "as": 54, "b": "Walther Christian Academy", "bs": 42, "ot": false}, {"a": "El Paso-Gridley", "as": 66, "b": "Coal City", "bs": 38, "ot": false}, {"a": "Dakota", "as": 50, "b": "Orangeville", "bs": 32, "ot": false}, {"a": "Milford", "as": 53, "b": "Lowpoint-Washburn", "bs": 37, "ot": false}, {"a": "Lisle", "as": 70, "b": "CAHF", "bs": 32, "ot": false}]}], "upcoming": {"date": "2026-12-13", "games": []}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-14T09:20:00-06:00",
+ "days": [],
+ "upcoming": {
+  "date": "2026-12-14",
+  "games": [
+   {
+    "a": "Momence",
+    "b": "Hope Christian Academy",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Dakota",
+    "b": "Forreston",
+    "time": "6:00 PM"
+   },
+   {
+    "a": "Ridgeview",
+    "b": "Gardner-South Wilmington",
+    "time": "6:45 PM"
+   },
+   {
+    "a": "Georgetown-Ridge Farm",
+    "b": "Cissna Park",
+    "time": "6:55 PM"
+   },
+   {
+    "a": "Fieldcrest",
+    "b": "Dwight",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Donovan",
+    "b": "Hoopeston",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Beecher Girls",
+    "b": "Momence",
+    "time": "7:00 PM",
+    "xb": true
+   }
+  ]
+ }
+}

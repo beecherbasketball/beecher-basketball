@@ -1,1 +1,81 @@
-{"label": "Flapjacks Out of Town Scoreboard", "src": "MaxPreps", "updated": "2026-12-13T09:15:00-06:00", "days": [{"date": "2026-12-12", "games": [{"a": "Iroquois West", "as": 43, "b": "Herscher", "bs": 24, "ot": false}, {"a": "Clifton Central", "as": 39, "b": "Gardner-South Wilmington", "bs": 35, "ot": false}, {"a": "Peotone", "as": 46, "b": "South Newton", "bs": 24, "ot": false}, {"a": "St. Anne/Donovan", "as": 56, "b": "Hope Christian Academy", "bs": 16, "ot": false}, {"a": "Prairie Central", "as": 77, "b": "Reed-Custer", "bs": 42, "ot": false}, {"a": "Crane Medical", "as": 50, "b": "Kankakee", "bs": 31, "ot": false}, {"a": "Tolono Unity", "as": 49, "b": "Watseka", "bs": 28, "ot": false}, {"a": "Iroquois West", "as": 59, "b": "South Newton", "bs": 38, "ot": false}, {"a": "Clifton Central", "as": 52, "b": "Hoopeston", "bs": 31, "ot": false}, {"a": "Peotone", "as": 48, "b": "Herscher", "bs": 31, "ot": false}, {"a": "Tri-Valley", "as": 64, "b": "Cissna Park", "bs": 29, "ot": false}]}], "upcoming": {"date": "2026-12-13", "games": []}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-14T09:20:00-06:00",
+ "days": [],
+ "upcoming": {
+  "date": "2026-12-14",
+  "games": [
+   {
+    "a": "Illinois Lutheran",
+    "b": "Heritage Christian",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Georgetown-Ridge Farm",
+    "b": "Cissna Park",
+    "time": "5:25 PM"
+   },
+   {
+    "a": "Gardner-South Wilmington",
+    "b": "Hoopeston",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "St. Anne/Donovan",
+    "b": "Grace Christian Academy",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "South Newton",
+    "b": "Herscher",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Kankakee",
+    "b": "Bloom",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Seneca",
+    "time": "6:45 PM"
+   },
+   {
+    "a": "Shepard",
+    "b": "Bradley-Bourbonnais",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Clifton Central",
+    "b": "Wilmington",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Reed-Custer",
+    "b": "Manteno",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Streator",
+    "b": "Coal City",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Peotone",
+    "b": "Iroquois West",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Dwight",
+    "b": "Serena",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Bishop McNamara",
+    "b": "St. Edward",
+    "time": "7:00 PM"
+   }
+  ]
+ }
+}
