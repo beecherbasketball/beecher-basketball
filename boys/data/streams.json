@@ -4,157 +4,246 @@
  "teams": {
   "Beecher": [
    {
-    "u": "https://fan.hudl.com/usa/il/beecher/organization/129609/beecher-high-school"
+    "u": "https://fan.hudl.com/usa/il/beecher/organization/129609/beecher-high-school",
+    "n": "Beecher",
+    "bg": "#E8601C",
+    "fg": "#111111"
    }
   ],
   "Clifton Central": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/central-high-school-clifton-clifton-il"
+    "u": "https://www.nfhsnetwork.com/schools/central-high-school-clifton-clifton-il",
+    "n": "Clifton Central",
+    "bg": "#0A2A9E",
+    "fg": "#FFFFFF"
    }
   ],
   "Coal City": [
    {
-    "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school"
+    "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school",
+    "n": "Coal City",
+    "bg": "#1F3F1F",
+    "fg": "#E0A040"
    }
   ],
   "Donovan": [
    {
-    "u": "https://www.youtube.com/@DonovanHS/streams"
+    "u": "https://www.youtube.com/@DonovanHS/streams",
+    "n": "Donovan",
+    "bg": "#E8A33C",
+    "fg": "#111111"
    }
   ],
   "Gardner-South Wilmington": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/gardnersouth-wilmington-high-school-gardner-il"
+    "u": "https://www.nfhsnetwork.com/schools/gardnersouth-wilmington-high-school-gardner-il",
+    "n": "GSW",
+    "bg": "#D8602F",
+    "fg": "#FFFFFF"
    }
   ],
   "Grace Christian": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/grace-baptist-academy-kankakee-il"
+    "u": "https://www.nfhsnetwork.com/schools/grace-baptist-academy-kankakee-il",
+    "n": "Grace Christian",
+    "bg": "#0A1E3A",
+    "fg": "#9DB6E0"
    }
   ],
   "Grant Park": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/grant-park-high-school-grant-park-il"
+    "u": "https://www.nfhsnetwork.com/schools/grant-park-high-school-grant-park-il",
+    "n": "Grant Park",
+    "bg": "#2F6B49",
+    "fg": "#FFFFFF"
    }
   ],
   "Herscher": [
    {
-    "u": "https://fan.hudl.com/usa/il/herscher/organization/4146/herscher-high-school"
+    "u": "https://fan.hudl.com/usa/il/herscher/organization/4146/herscher-high-school",
+    "n": "Herscher",
+    "bg": "#111111",
+    "fg": "#F58025"
    }
   ],
   "Illinois Lutheran": [
    {
-    "u": "https://www.youtube.com/@ilstv9992/streams"
+    "u": "https://www.youtube.com/@ilstv9992/streams",
+    "n": "Illinois Lutheran",
+    "bg": "#1E2F5E",
+    "fg": "#9FC6DC"
    }
   ],
   "Lisle": [
    {
-    "u": "https://fan.hudl.com/usa/il/lisle/organization/5082/lisle-high-school"
+    "u": "https://fan.hudl.com/usa/il/lisle/organization/5082/lisle-high-school",
+    "n": "Lisle",
+    "bg": "#003A63",
+    "fg": "#FFFFFF"
    }
   ],
   "Manteno": [
    {
-    "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school"
+    "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school",
+    "n": "Manteno",
+    "bg": "#3A0A6E",
+    "fg": "#FFFFFF"
    }
   ],
   "Momence": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/momence-high-school-momence-il"
+    "u": "https://www.nfhsnetwork.com/schools/momence-high-school-momence-il",
+    "n": "Momence",
+    "bg": "#A81818",
+    "fg": "#FFFFFF"
    }
   ],
   "Orion": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/orion-high-school-orion-il"
+    "u": "https://www.nfhsnetwork.com/schools/orion-high-school-orion-il",
+    "n": "Orion",
+    "bg": "#8B0000",
+    "fg": "#FFFFFF"
    }
   ],
   "Peotone": [
    {
-    "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school"
+    "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school",
+    "n": "Peotone",
+    "bg": "#0033A0",
+    "fg": "#FFFFFF"
    }
   ],
   "Prairie Central": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/prairie-central-high-school-fairbury-il"
+    "u": "https://www.nfhsnetwork.com/schools/prairie-central-high-school-fairbury-il",
+    "n": "Prairie Central",
+    "bg": "#17304B",
+    "fg": "#FFFFFF"
    }
   ],
   "Reed-Custer": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/reedcuster-high-school-braidwood-il"
+    "u": "https://www.nfhsnetwork.com/schools/reedcuster-high-school-braidwood-il",
+    "n": "Reed-Custer",
+    "bg": "#5A3E1B",
+    "fg": "#F0C048"
    }
   ],
   "Seneca": [
    {
-    "u": "https://fan.hudl.com/usa/il/seneca/organization/5031/seneca-high-school"
+    "u": "https://fan.hudl.com/usa/il/seneca/organization/5031/seneca-high-school",
+    "n": "Seneca",
+    "bg": "#0A8A0A",
+    "fg": "#FFFFFF"
    }
   ],
   "St. Anne": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/st-anne-community-high-school-st-anne-il"
+    "u": "https://www.nfhsnetwork.com/schools/st-anne-community-high-school-st-anne-il",
+    "n": "St. Anne",
+    "bg": "#C03030",
+    "fg": "#FFFFFF"
    }
   ],
   "Tri-Point": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/tripoint-high-school-cullom-il"
+    "u": "https://www.nfhsnetwork.com/schools/tripoint-high-school-cullom-il",
+    "n": "Tri-Point",
+    "bg": "#C03030",
+    "fg": "#FFFFFF"
    }
   ],
   "Kankakee": [
    {
-    "u": "https://fan.hudl.com/usa/il/kankakee/organization/4145/kankakee-high-school"
+    "u": "https://fan.hudl.com/usa/il/kankakee/organization/4145/kankakee-high-school",
+    "n": "Kankakee",
+    "bg": "#5A1A33",
+    "fg": "#9DB6E0"
    }
   ],
   "Bishop McNamara": [
    {
-    "u": "https://fan.hudl.com/usa/il/kankakee/organization/8053/bishop-mcnamara-high-school"
+    "u": "https://fan.hudl.com/usa/il/kankakee/organization/8053/bishop-mcnamara-high-school",
+    "n": "Bishop McNamara",
+    "bg": "#B8963F",
+    "fg": "#111111"
    }
   ],
   "Dwight": [
    {
-    "u": "https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school"
+    "u": "https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school",
+    "n": "Dwight",
+    "bg": "#006030",
+    "fg": "#FFFFFF"
    }
   ],
   "Watseka": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/watseka-high-school-watseka-il"
+    "u": "https://www.nfhsnetwork.com/schools/watseka-high-school-watseka-il",
+    "n": "Watseka",
+    "bg": "#5A1F1F",
+    "fg": "#FFFFFF"
    }
   ],
   "Iroquois West": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/iroquois-west-high-school-gilman-il"
+    "u": "https://www.nfhsnetwork.com/schools/iroquois-west-high-school-gilman-il",
+    "n": "Iroquois West",
+    "bg": "#2A3FB8",
+    "fg": "#FFFFFF"
    }
   ],
   "Oak Forest": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/oak-forest-high-school-oak-forest-il"
+    "u": "https://www.nfhsnetwork.com/schools/oak-forest-high-school-oak-forest-il",
+    "n": "Oak Forest",
+    "bg": "#D89A3C",
+    "fg": "#111111"
    }
   ],
   "Crete-Monee": [
    {
-    "u": "https://fan.hudl.com/usa/il/crete/organization/17906/chs-high-school"
+    "u": "https://fan.hudl.com/usa/il/crete/organization/17906/chs-high-school",
+    "n": "Crete-Monee",
+    "bg": "#D8C030",
+    "fg": "#111111"
    }
   ],
   "Donovan/St. Anne": [
    {
     "u": "https://www.nfhsnetwork.com/schools/st-anne-community-high-school-st-anne-il",
-    "l": "St. Anne"
+    "n": "St. Anne",
+    "bg": "#C03030",
+    "fg": "#FFFFFF"
    },
    {
     "u": "https://www.youtube.com/@DonovanHS/streams",
-    "l": "Donovan"
+    "n": "Donovan",
+    "bg": "#E8A33C",
+    "fg": "#111111"
    }
   ],
   "GSW/Tri-Point": [
    {
     "u": "https://www.nfhsnetwork.com/schools/gardnersouth-wilmington-high-school-gardner-il",
-    "l": "GSW"
+    "n": "GSW",
+    "bg": "#D8602F",
+    "fg": "#FFFFFF"
    },
    {
     "u": "https://www.nfhsnetwork.com/schools/tripoint-high-school-cullom-il",
-    "l": "Tri-Point"
+    "n": "Tri-Point",
+    "bg": "#C03030",
+    "fg": "#FFFFFF"
    }
   ],
   "Grace Christian Academy": [
    {
-    "u": "https://www.nfhsnetwork.com/schools/grace-baptist-academy-kankakee-il"
+    "u": "https://www.nfhsnetwork.com/schools/grace-baptist-academy-kankakee-il",
+    "n": "Grace Christian",
+    "bg": "#0A1E3A",
+    "fg": "#9DB6E0"
    }
   ]
  }
