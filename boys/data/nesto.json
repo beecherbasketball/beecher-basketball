@@ -130,6 +130,58 @@
   "Rich Township": {
    "r": 21,
    "c": "4A"
+  },
+  "Chicago Marshall": {
+   "r": 1,
+   "c": "1A"
+  },
+  "Ridgeview": {
+   "r": 6,
+   "c": "1A"
+  },
+  "East Dubuque": {
+   "r": 7,
+   "c": "1A"
+  },
+  "Orion": {
+   "r": 13,
+   "c": "1A"
+  },
+  "Tuscola": {
+   "r": 14,
+   "c": "1A"
+  },
+  "Marian Central Catholic": {
+   "r": 16,
+   "c": "1A"
+  },
+  "St. Francis de Sales": {
+   "r": 17,
+   "c": "1A"
+  },
+  "Galena": {
+   "r": 18,
+   "c": "1A"
+  },
+  "Newman": {
+   "r": 19,
+   "c": "1A"
+  },
+  "LeRoy": {
+   "r": 20,
+   "c": "1A"
+  },
+  "Pecatonica": {
+   "r": 21,
+   "c": "1A"
+  },
+  "Wells": {
+   "r": 24,
+   "c": "1A"
+  },
+  "St. Thomas More": {
+   "r": 25,
+   "c": "1A"
   }
  }
 }
