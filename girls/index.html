@@ -337,7 +337,7 @@ th.sort[aria-sort="ascending"]::after{content:" ▴"}
 .gl-r .ot{font-family:var(--label);font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.06em}
 .gl-a{display:flex;align-items:center;gap:8px;justify-content:flex-end;min-width:118px}
 .watch-btn.sm{padding:5px 9px;font-size:12.5px}
-.sm-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.sm-row .watch-btn{display:inline-flex}
+.sm-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.sm-row .watch-btn{display:inline-flex;border:1px solid rgba(255,255,255,.22)}
 .gl-a .box-btn{font-size:13px;padding:5px 2px}
 .month+.month{margin-top:18px}
 .month-h{margin-bottom:8px}
@@ -890,7 +890,7 @@ function isBch(x){return /^beecher$/i.test(String(x||'').trim());}
 /* Team card watch links: data/streams.json (team live-stream page on Hudl, NFHS or YouTube; only teams with recent live game streams, Nathan 12/14). */
 var SM={};fetch('data/streams.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams)SM=j.teams;}).catch(function(){});
 function smGet(name){if(SM[name])return SM[name];var k=rtKey(name),D=rtFind(name);for(var y in SM){if(rtKey(y)===k||(D&&rtFind(y)===D))return SM[y];}return null;}
-function smTag(name){var L=smGet(name);if(!L)return '';var h=[].concat(L).map(function(x){var u=safeUrl(x&&x.u);if(!u)return '';var w=/nfhsnetwork/i.test(u)?'NFHS':/youtu/i.test(u)?'YouTube':'Hudl';return '<a class="watch-btn sm" href="'+esc(u)+'" target="_blank" rel="noopener">'+(x.l?esc(x.l)+' games on ':'Live games on ')+w+'</a>';}).join('');return h?'<div class="sm-row">'+h+'</div>':'';}
+function smTag(name){var L=smGet(name);if(!L)return '';var h=[].concat(L).map(function(x){var u=safeUrl(x&&x.u);if(!u)return '';var w=/nfhsnetwork/i.test(u)?'NFHS':/youtu/i.test(u)?'YouTube':'Hudl';var c=/^#[0-9a-f]{3,8}$/i,st=(c.test(x.bg||'')?'background:'+x.bg+';':'')+(c.test(x.fg||'')?'color:'+x.fg+';':'');return '<a class="watch-btn sm" href="'+esc(u)+'" target="_blank" rel="noopener"'+(st?' style="'+st+'"':'')+'>'+esc(x.n||name)+' on '+w+'</a>';}).join('');return h?'<div class="sm-row">'+h+'</div>':'';}
 function showRVCTeam(name){
   var BC=isBch(name),D=BC?bgTeam():(rtFind(name)||{}),gs=(D.games||[]).slice(),k=rtKey(name),fromMP=gs.length>0;
   if(!gs.length)(RV.games||[]).forEach(function(g){var a=rtKey(g.a),b=rtKey(g.b);if(a!==k&&b!==k)return;var me=a===k;gs.push({d:g.date,opp:me?g.b:g.a,ha:'',s:me?g.as:g.bs,os:me?g.bs:g.as,ot:g.ot,ev:g.ev});});
