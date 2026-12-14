@@ -84,6 +84,7 @@ html.splash-on body{overflow:hidden}
 #splash .wr-t .wr-rec{font-family:"Barlow",system-ui,sans-serif;font-weight:500;font-size:15px;letter-spacing:0;text-transform:none;vertical-align:1px}
 #splash .wr-t .wr-nm{display:inline-block;background:#F27A2C;color:#000;padding:2px 9px;border-radius:5px;border:2px solid #000;box-shadow:2px 2px 0 #000;margin-right:4px}
 @media (prefers-reduced-motion:reduce){#splash{transition:none}}
+.rp-link{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}.rp-link:hover{text-decoration-style:solid}
 </style>
 <script>
 (function(){
@@ -950,14 +951,21 @@ function isBch(x){return /^beecher$/i.test(String(x||'').trim());}
 var SM={};fetch('data/streams.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams)SM=j.teams;}).catch(function(){});
 function smGet(name){if(SM[name])return SM[name];var k=rtKey(name),D=rtFind(name);for(var y in SM){if(rtKey(y)===k||(D&&rtFind(y)===D))return SM[y];}return null;}
 function smTag(name){var L=smGet(name);if(!L)return '';var h=[].concat(L).map(function(x){var u=safeUrl(x&&x.u);if(!u)return '';var w=/nfhsnetwork/i.test(u)?'NFHS':/youtu/i.test(u)?'YouTube':'Hudl';var c=/^#[0-9a-f]{3,8}$/i,st=(c.test(x.bg||'')?'background:'+x.bg+';':'')+(c.test(x.fg||'')?'color:'+x.fg+';':'');return '<a class="watch-btn sm" href="'+esc(u)+'" target="_blank" rel="noopener"'+(st?' style="'+st+'"':'')+'>'+esc(x.n||name)+' on '+w+'</a>';}).join('');return h?'<div class="sm-row">'+h+'</div>':'';}
+/* Game-log watch links: data/replays.json (one stream link per game, matched from Hudl, NFHS Network and YouTube; Nathan 12/14). Finals: the score opens the replay. Upcoming: the time opens the game's event page, or else the home team's stream page (data/streams.json). Not used for Beecher's own games. */
+var RP=[];fetch('data/replays.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.games)RP=j.games;}).catch(function(){});
+function rpSame(a,b){if(rtKey(a)===rtKey(b))return true;var A=rtFind(a);return !!A&&A===rtFind(b);}
+function rpUrl(team,x){if(!x||isBch(team))return '';for(var i=0;i<RP.length;i++){var r=RP[i];if(r.d!==x.d)continue;if((rpSame(r.a,team)&&rpSame(r.b,x.opp))||(rpSame(r.b,team)&&rpSame(r.a,x.opp)))return safeUrl(r.u)||'';}
+  if(x.s!=null&&x.s!=='')return '';var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Chicago'});if(String(x.d)<today)return '';
+  var home=x.ha==='H'?team:x.ha==='A'?x.opp:null;if(!home||isBch(home))return '';var L=smGet(home);L=L&&[].concat(L)[0];return (L&&safeUrl(L.u))||'';}
+function rpWrap(h,u){return u?'<a class="rp-link" href="'+esc(u)+'" target="_blank" rel="noopener" title="Watch">'+h+'</a>':h;}
 function showRVCTeam(name){
   var BC=isBch(name),D=BC?bgTeam():(rtFind(name)||{}),gs=(D.games||[]).slice(),k=rtKey(name),fromMP=gs.length>0;
   if(!gs.length)(RV.games||[]).forEach(function(g){var a=rtKey(g.a),b=rtKey(g.b);if(a!==k&&b!==k)return;var me=a===k;gs.push({d:g.date,opp:me?g.b:g.a,ha:'',s:me?g.as:g.bs,os:me?g.bs:g.as,ot:g.ot,ev:g.ev});});
   gs.sort(function(a,b){return String(a.d).localeCompare(String(b.d));});
   var w=0,l=0,pf=0,pa=0,np=0;
   var body=gs.map(function(g){var p=String(g.d||'').split('-').map(Number),fin=g.s!=null&&g.os!=null&&g.s!==''&&g.os!=='';var res;
-    if(fin){var won=n(g.s)>n(g.os);if(won)w++;else l++;pf+=n(g.s);pa+=n(g.os);np++;res='<span class="pill '+(won?'win':'loss')+'" style="padding:1px 6px">'+(won?'W':'L')+'</span> '+Math.max(n(g.s),n(g.os))+'–'+Math.min(n(g.s),n(g.os))+(g.ot?' OT':'');}
-    else res='<span class="note">'+esc(g.time||'')+'</span>';
+    if(fin){var won=n(g.s)>n(g.os);if(won)w++;else l++;pf+=n(g.s);pa+=n(g.os);np++;res='<span class="pill '+(won?'win':'loss')+'" style="padding:1px 6px">'+(won?'W':'L')+'</span> '+rpWrap(Math.max(n(g.s),n(g.os))+'–'+Math.min(n(g.s),n(g.os))+(g.ot?' OT':''),BC?'':rpUrl(name,g));}
+    else{var ru=BC?'':rpUrl(name,g);res=ru?rpWrap('<span class="note">'+esc(g.time||'Watch')+'</span>',ru):'<span class="note">'+esc(g.time||'')+'</span>';}
     return '<tr><td class="l">'+(p[1]?MON[p[1]-1]+' '+p[2]:'')+'</td><td class="l team"><span class="tcell">'+logo(g.opp,'sm')+'<span>'+(g.ha==='A'?'at ':g.ha==='H'?'vs ':'')+((isBch(g.opp)&&!BC)||(!/beecher/i.test(g.opp)&&rtFind(g.opp)&&rtFind(g.opp)!==D)?'<button class="plink" data-rvcteam="'+esc(g.opp)+'">'+esc(g.opp)+'</button>':esc(g.opp))+nrTag(g.opp)+'</span></span>'+(g.ev?' <span class="note">'+esc({C:'Conf.',T:'Tourney',P:'Playoff'}[g.ev]||g.ev)+'</span>':'')+'</td><td class="l">'+res+'</td></tr>';}).join('');
   var st=D.stats||{},ps=(st.players||[]).filter(function(p){return n(p.pts)>0;}).sort(function(a,b){return n(b.pts)-n(a.pts);});
   var C=[['gp','GP'],['pts','PTS'],['ppg','PPG'],['p3','3PM'],['ft','FT'],['reb','REB'],['ast','AST'],['stl','STL']].filter(function(c){return ps.some(function(p){return p[c[0]]!=null&&p[c[0]]!=='';});});
@@ -1241,8 +1249,8 @@ function wkLog(t){var rows;
   function dt(d){var q=d.split('-').map(Number);return MON[q[1]-1]+' '+q[2];}
   function pre(h){return h==='A'?'at ':h==='N'?'vs. ':'vs. ';}
   return '<div class="tscroll"><table class="tcx wk-log"><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th>Result</th></tr></thead><tbody>'+
-    rows.map(function(x){var w=n(x.s)>n(x.os);return '<tr><td class="l">'+dt(x.d)+'</td><td class="l">'+pre(x.ha)+esc(x.opp)+(x.ev==='C'?' <span class="note">(conf.)</span>':x.ev==='T'?' <span class="note">(tourn.)</span>':'')+'</td><td>'+(w?'<b class="wk-w">W</b> '+x.s+'–'+x.os:'L '+x.os+'–'+x.s)+'</td></tr>';}).join('')+
-    up.map(function(x){return '<tr class="wk-up"><td class="l">'+dt(x.d)+'</td><td class="l">'+pre(x.ha)+esc(x.opp)+'</td><td class="note">Upcoming</td></tr>';}).join('')+
+    rows.map(function(x){var w=n(x.s)>n(x.os);return '<tr><td class="l">'+dt(x.d)+'</td><td class="l">'+pre(x.ha)+esc(x.opp)+(x.ev==='C'?' <span class="note">(conf.)</span>':x.ev==='T'?' <span class="note">(tourn.)</span>':'')+'</td><td>'+(w?'<b class="wk-w">W</b> '+rpWrap(x.s+'–'+x.os,t.me?'':rpUrl(t.name,x)):'L '+rpWrap(x.os+'–'+x.s,t.me?'':rpUrl(t.name,x)))+'</td></tr>';}).join('')+
+    up.map(function(x){return '<tr class="wk-up"><td class="l">'+dt(x.d)+'</td><td class="l">'+pre(x.ha)+esc(x.opp)+'</td><td class="note">'+rpWrap(esc(x.time||'Upcoming'),t.me?'':rpUrl(t.name,x))+'</td></tr>';}).join('')+
     '</tbody></table></div>';}
 function viewWarkins(){var W=WK,h='<style>.wk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.wk-card{padding:14px 16px}.wk-card h4{margin:0;font-size:18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.wk-card .wk-rec{font-weight:600;color:var(--muted,#666);font-size:15px}.wk-card.me{outline:2px solid var(--orange,#e87722)}.wk-card p{margin:8px 0;font-size:14.5px;line-height:1.45}.wk-card ul{margin:6px 0 8px;padding-left:18px;font-size:14px}.wk-card summary{cursor:pointer;font-weight:600;font-size:14px;margin-top:4px}.wk-log td,.wk-log th{font-size:13.5px;padding:4px 6px}.wk-up td{opacity:.75}.wk-w{color:var(--win,#1a7f37)}.wk-day{margin:0 0 12px}.wk-day table td{padding:5px 8px;font-size:14px}.wk-b{font-weight:700}.wk-tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--orange,#e87722);color:#fff;border-radius:4px;padding:2px 6px}</style>';
   h+='<div class="stack"><div><div class="sechead" id="wk-top" style="scroll-margin-top:8px"><h2>'+esc(W.title)+'</h2><p class="note">'+esc(W.host)+' · '+esc(W.dates)+'</p></div>';
