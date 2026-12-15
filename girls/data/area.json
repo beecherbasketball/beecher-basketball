@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-14T20:33:00-06:00",
+ "updated": "2026-12-14T21:33:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -15,6 +15,30 @@
      "home": "Cissna Park"
     },
     {
+     "a": "Herscher",
+     "as": 56,
+     "b": "South Newton",
+     "bs": 24,
+     "ot": false,
+     "home": "Herscher"
+    },
+    {
+     "a": "Donovan",
+     "as": 37,
+     "b": "Grace Christian Academy",
+     "bs": 27,
+     "ot": false,
+     "home": "Grace Christian Academy"
+    },
+    {
+     "a": "St. Edward",
+     "as": 59,
+     "b": "Bishop McNamara",
+     "bs": 46,
+     "ot": false,
+     "home": "St. Edward"
+    },
+    {
      "a": "Manteno",
      "as": 65,
      "b": "Reed-Custer",
@@ -23,12 +47,12 @@
      "home": "Manteno"
     },
     {
-     "a": "Donovan",
-     "as": 35,
-     "b": "Grace Christian Academy",
-     "bs": 27,
+     "a": "Iroquois West",
+     "as": 57,
+     "b": "Peotone",
+     "bs": 33,
      "ot": false,
-     "home": "Grace Christian Academy"
+     "home": "Iroquois West"
     }
    ]
   }
@@ -45,11 +69,6 @@
     {
      "a": "Gardner-South Wilmington",
      "b": "Hoopeston",
-     "time": "5:30 PM"
-    },
-    {
-     "a": "South Newton",
-     "b": "Herscher",
      "time": "5:30 PM"
     },
     {
@@ -78,18 +97,8 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Peotone",
-     "b": "Iroquois West",
-     "time": "7:00 PM"
-    },
-    {
      "a": "Dwight",
      "b": "Serena",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Bishop McNamara",
-     "b": "St. Edward",
      "time": "7:00 PM"
     }
    ]
@@ -234,11 +243,6 @@
     "time": "5:30 PM"
    },
    {
-    "a": "South Newton",
-    "b": "Herscher",
-    "time": "5:30 PM"
-   },
-   {
     "a": "Kankakee",
     "b": "Bloom",
     "time": "6:30 PM"
@@ -264,18 +268,8 @@
     "time": "7:00 PM"
    },
    {
-    "a": "Peotone",
-    "b": "Iroquois West",
-    "time": "7:00 PM"
-   },
-   {
     "a": "Dwight",
     "b": "Serena",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Bishop McNamara",
-    "b": "St. Edward",
     "time": "7:00 PM"
    }
   ]

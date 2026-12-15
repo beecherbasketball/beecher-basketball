@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-14T20:33:00-06:00",
+ "updated": "2026-12-14T21:33:00-06:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -12,6 +12,20 @@
      "b": "Momence",
      "bs": 2,
      "xb": true,
+     "ot": false
+    },
+    {
+     "a": "Hope Christian Academy",
+     "as": 71,
+     "b": "Momence",
+     "bs": 51,
+     "ot": false
+    },
+    {
+     "a": "Dwight",
+     "as": 57,
+     "b": "Fieldcrest",
+     "bs": 53,
      "ot": false
     },
     {
@@ -26,32 +40,6 @@
  ],
  "upcoming": {
   "date": "2026-12-14",
-  "games": [
-   {
-    "a": "Momence",
-    "b": "Hope Christian Academy",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "Dakota",
-    "b": "Forreston",
-    "time": "6:00 PM"
-   },
-   {
-    "a": "Ridgeview",
-    "b": "Gardner-South Wilmington",
-    "time": "6:45 PM"
-   },
-   {
-    "a": "Georgetown-Ridge Farm",
-    "b": "Cissna Park",
-    "time": "6:55 PM"
-   },
-   {
-    "a": "Fieldcrest",
-    "b": "Dwight",
-    "time": "7:00 PM"
-   }
-  ]
+  "games": []
  }
 }

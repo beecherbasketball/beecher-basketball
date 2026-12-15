@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-14T20:33:00-06:00",
+ "updated": "2026-12-14T21:33:00-06:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -14,6 +14,27 @@
      "ot": false
     },
     {
+     "a": "Herscher",
+     "as": 56,
+     "b": "South Newton",
+     "bs": 24,
+     "ot": false
+    },
+    {
+     "a": "Donovan",
+     "as": 37,
+     "b": "Grace Christian Academy",
+     "bs": 27,
+     "ot": false
+    },
+    {
+     "a": "St. Edward",
+     "as": 59,
+     "b": "Bishop McNamara",
+     "bs": 46,
+     "ot": false
+    },
+    {
      "a": "Manteno",
      "as": 65,
      "b": "Reed-Custer",
@@ -21,10 +42,10 @@
      "ot": false
     },
     {
-     "a": "Donovan",
-     "as": 35,
-     "b": "Grace Christian Academy",
-     "bs": 27,
+     "a": "Iroquois West",
+     "as": 57,
+     "b": "Peotone",
+     "bs": 33,
      "ot": false
     }
    ]
@@ -32,62 +53,6 @@
  ],
  "upcoming": {
   "date": "2026-12-14",
-  "games": [
-   {
-    "a": "Illinois Lutheran",
-    "b": "Heritage Christian",
-    "time": "4:30 PM"
-   },
-   {
-    "a": "Gardner-South Wilmington",
-    "b": "Hoopeston",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "South Newton",
-    "b": "Herscher",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "Kankakee",
-    "b": "Bloom",
-    "time": "6:30 PM"
-   },
-   {
-    "a": "Prairie Central",
-    "b": "Seneca",
-    "time": "6:45 PM"
-   },
-   {
-    "a": "Shepard",
-    "b": "Bradley-Bourbonnais",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Clifton Central",
-    "b": "Wilmington",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Streator",
-    "b": "Coal City",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Peotone",
-    "b": "Iroquois West",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Dwight",
-    "b": "Serena",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Bishop McNamara",
-    "b": "St. Edward",
-    "time": "7:00 PM"
-   }
-  ]
+  "games": []
  }
 }
