@@ -1,8 +1,35 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-14T09:20:00-06:00",
- "days": [],
+ "updated": "2026-12-14T20:33:00-06:00",
+ "days": [
+  {
+   "date": "2026-12-14",
+   "games": [
+    {
+     "a": "Cissna Park",
+     "as": 65,
+     "b": "Georgetown-Ridge Farm",
+     "bs": 11,
+     "ot": false
+    },
+    {
+     "a": "Manteno",
+     "as": 65,
+     "b": "Reed-Custer",
+     "bs": 64,
+     "ot": false
+    },
+    {
+     "a": "Donovan",
+     "as": 35,
+     "b": "Grace Christian Academy",
+     "bs": 27,
+     "ot": false
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-14",
   "games": [
@@ -12,18 +39,8 @@
     "time": "4:30 PM"
    },
    {
-    "a": "Georgetown-Ridge Farm",
-    "b": "Cissna Park",
-    "time": "5:25 PM"
-   },
-   {
     "a": "Gardner-South Wilmington",
     "b": "Hoopeston",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "St. Anne/Donovan",
-    "b": "Grace Christian Academy",
     "time": "5:30 PM"
    },
    {
@@ -49,11 +66,6 @@
    {
     "a": "Clifton Central",
     "b": "Wilmington",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Reed-Custer",
-    "b": "Manteno",
     "time": "7:00 PM"
    },
    {

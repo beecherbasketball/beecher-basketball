@@ -1,8 +1,22 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-14T09:20:00-06:00",
+ "updated": "2026-12-14T20:33:00-06:00",
  "src": "MaxPreps",
- "days": [],
+ "days": [
+  {
+   "date": "2026-12-14",
+   "games": [
+    {
+     "a": "Hoopeston",
+     "as": 76,
+     "b": "Donovan",
+     "bs": 50,
+     "ot": false,
+     "home": "Hoopeston"
+    }
+   ]
+  }
+ ],
  "sched": [
   {
    "date": "2026-12-14",
@@ -30,11 +44,6 @@
     {
      "a": "Fieldcrest",
      "b": "Dwight",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Donovan",
-     "b": "Hoopeston",
      "time": "7:00 PM"
     }
    ]
@@ -271,11 +280,6 @@
    {
     "a": "Fieldcrest",
     "b": "Dwight",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Donovan",
-    "b": "Hoopeston",
     "time": "7:00 PM"
    }
   ]

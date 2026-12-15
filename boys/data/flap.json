@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-14T20:09:00-06:00",
+ "updated": "2026-12-14T20:33:00-06:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -12,6 +12,13 @@
      "b": "Momence",
      "bs": 2,
      "xb": true,
+     "ot": false
+    },
+    {
+     "a": "Hoopeston",
+     "as": 76,
+     "b": "Donovan",
+     "bs": 50,
      "ot": false
     }
    ]
@@ -43,11 +50,6 @@
    {
     "a": "Fieldcrest",
     "b": "Dwight",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Donovan",
-    "b": "Hoopeston",
     "time": "7:00 PM"
    }
   ]

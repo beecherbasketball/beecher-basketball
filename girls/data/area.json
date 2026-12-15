@@ -1,8 +1,38 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-14T09:20:00-06:00",
+ "updated": "2026-12-14T20:33:00-06:00",
  "src": "MaxPreps",
- "days": [],
+ "days": [
+  {
+   "date": "2026-12-14",
+   "games": [
+    {
+     "a": "Cissna Park",
+     "as": 65,
+     "b": "Georgetown-Ridge Farm",
+     "bs": 11,
+     "ot": false,
+     "home": "Cissna Park"
+    },
+    {
+     "a": "Manteno",
+     "as": 65,
+     "b": "Reed-Custer",
+     "bs": 64,
+     "ot": false,
+     "home": "Manteno"
+    },
+    {
+     "a": "Donovan",
+     "as": 35,
+     "b": "Grace Christian Academy",
+     "bs": 27,
+     "ot": false,
+     "home": "Grace Christian Academy"
+    }
+   ]
+  }
+ ],
  "sched": [
   {
    "date": "2026-12-14",
@@ -13,18 +43,8 @@
      "time": "4:30 PM"
     },
     {
-     "a": "Georgetown-Ridge Farm",
-     "b": "Cissna Park",
-     "time": "5:25 PM"
-    },
-    {
      "a": "Gardner-South Wilmington",
      "b": "Hoopeston",
-     "time": "5:30 PM"
-    },
-    {
-     "a": "St. Anne/Donovan",
-     "b": "Grace Christian Academy",
      "time": "5:30 PM"
     },
     {
@@ -50,11 +70,6 @@
     {
      "a": "Clifton Central",
      "b": "Wilmington",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Reed-Custer",
-     "b": "Manteno",
      "time": "7:00 PM"
     },
     {
@@ -214,18 +229,8 @@
     "time": "4:30 PM"
    },
    {
-    "a": "Georgetown-Ridge Farm",
-    "b": "Cissna Park",
-    "time": "5:25 PM"
-   },
-   {
     "a": "Gardner-South Wilmington",
     "b": "Hoopeston",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "St. Anne/Donovan",
-    "b": "Grace Christian Academy",
     "time": "5:30 PM"
    },
    {
@@ -251,11 +256,6 @@
    {
     "a": "Clifton Central",
     "b": "Wilmington",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Reed-Custer",
-    "b": "Manteno",
     "time": "7:00 PM"
    },
    {
