@@ -355,6 +355,7 @@ th.sort[aria-sort="ascending"]::after{content:" ▴"}
 @keyframes lvp{0%,100%{opacity:1}50%{opacity:.2}}
 .next.is-live{border-color:var(--bad);box-shadow:5px 5px 0 var(--bad)}
 @media (prefers-reduced-motion:reduce){.tk-live::before,.pill.live::before{animation:none}}
+.pill.live,.tk-live{background:#E0161E;color:#fff}.game.is-live,.next.is-live{border-color:#E0161E}.next.is-live{box-shadow:5px 5px 0 #E0161E}
 .gl-d{display:grid;justify-items:center;line-height:1}
 .gl-d b{font-family:var(--display);font-weight:800;font-size:24px}
 .gl-d span{font-family:var(--label);font-weight:600;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:2px}
@@ -687,8 +688,8 @@ function matchup(g,big){
 function nextCard(){
   var b=boardGame();if(!b)return '';var g=b.g,L=liveOf(g),fin=isFinal(g),u=streamFor(g);
   var gdT=/(\d+):?\d*\s*(AM|PM)/i.exec(String(g.time||'')),gdN=gdT&&/PM/i.test(gdT[2])&&+gdT[1]>=5&&+gdT[1]<12;
-  var head=b.k==='today'?'<span class="gd-pill">Game day</span><span class="gd-when">'+(gdN?'Tonight':'Today')+(g.time?' · '+esc(g.time):'')+'</span>':b.k==='live'?'<span class="pill live">Live now</span>':b.k==='last'?'Latest result':'Next up';
-  var status=fin?'<span class="pill final">'+finalLabel(g)+'</span> · ':L?'<span class="pill live">Live'+(L.clock?' · '+esc(L.clock):'')+'</span> · ':b.k==='today'?'':'<b>'+esc(g.time)+'</b> · ';
+  var head=b.k==='today'?'<span class="gd-pill">Game day</span><span class="gd-when">'+(gdN?'Tonight':'Today')+(g.time?' · '+esc(g.time):'')+'</span>':b.k==='live'?'<span class="pill live">Live'+(L&&L.clock?' · '+esc(L.clock):'')+'</span>':b.k==='last'?'Latest result':'Next up';
+  var status=fin?'<span class="pill final">'+finalLabel(g)+'</span> · ':L?'':b.k==='today'?'':'<b>'+esc(g.time)+'</b> · ';
   var acts='';
   if(fin){acts='<div class="next-acts">'+((g.box&&(g.box.b||[]).length)?'<button class="btn next-boxbtn" data-box="'+esc(g.id)+'">Box score</button>':'')+'<a class="watch-btn replay" href="'+esc(u||HUDL)+'" target="_blank" rel="noopener">Watch replay</a></div>';}
   else if(u||(previewLive(g)&&!L))acts='<div class="next-acts">'+(previewLive(g)&&!L?'<button class="btn next-boxbtn" data-preview="'+esc(g.id)+'">Preview</button>':'')+(u?'<a class="watch-btn" href="'+esc(u)+'" target="_blank" rel="noopener">Watch live on '+(/youtube\.com/i.test(u)?'YouTube':'Hudl')+'</a>':'')+'</div>';
