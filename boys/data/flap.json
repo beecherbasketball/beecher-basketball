@@ -1,59 +1,66 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T06:10:00-06:00",
- "days": [
-  {
-   "date": "2026-12-14",
-   "games": [
-    {
-     "a": "Beecher Girls",
-     "as": 65,
-     "b": "Momence",
-     "bs": 2,
-     "xb": true,
-     "ot": false
-    },
-    {
-     "a": "Hope Christian Academy",
-     "as": 71,
-     "b": "Momence",
-     "bs": 51,
-     "ot": false
-    },
-    {
-     "a": "Dakota",
-     "as": 57,
-     "b": "Forreston",
-     "bs": 54,
-     "ot": false
-    },
-    {
-     "a": "Cissna Park",
-     "as": 69,
-     "b": "Georgetown-Ridge Farm",
-     "bs": 33,
-     "ot": false
-    },
-    {
-     "a": "Dwight",
-     "as": 57,
-     "b": "Fieldcrest",
-     "bs": 53,
-     "ot": false
-    },
-    {
-     "a": "Hoopeston",
-     "as": 76,
-     "b": "Donovan",
-     "bs": 50,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-15T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-14",
-  "games": []
+  "date": "2026-12-15",
+  "games": [
+   {
+    "a": "Donovan",
+    "b": "Cissna Park",
+    "time": "5:25 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "Oakwood",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Bradley-Bourbonnais",
+    "b": "Lincoln-Way West",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Grant Park",
+    "b": "Gardner-South Wilmington",
+    "time": "6:45 PM"
+   },
+   {
+    "a": "Peotone",
+    "b": "Coal City",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Streator",
+    "b": "Reed-Custer",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Clifton Central",
+    "b": "Momence",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Wilmington",
+    "b": "Herscher",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Schlarman",
+    "b": "Iroquois West",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Normal University",
+    "b": "Prairie Central",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Lisle",
+    "b": "Manteno",
+    "time": "7:00 PM"
+   }
+  ]
  }
 }

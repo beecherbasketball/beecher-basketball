@@ -1,80 +1,37 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T06:10:00-06:00",
- "days": [
-  {
-   "date": "2026-12-14",
-   "games": [
-    {
-     "a": "Cissna Park",
-     "as": 65,
-     "b": "Georgetown-Ridge Farm",
-     "bs": 11,
-     "ot": false
-    },
-    {
-     "a": "Herscher",
-     "as": 56,
-     "b": "South Newton",
-     "bs": 24,
-     "ot": false
-    },
-    {
-     "a": "Bloom",
-     "as": 65,
-     "b": "Kankakee",
-     "bs": 32,
-     "ot": false
-    },
-    {
-     "a": "Prairie Central",
-     "as": 42,
-     "b": "Seneca",
-     "bs": 41,
-     "ot": false
-    },
-    {
-     "a": "St. Anne/Donovan",
-     "as": 37,
-     "b": "Grace Christian Academy",
-     "bs": 27,
-     "ot": false
-    },
-    {
-     "a": "Manteno",
-     "as": 65,
-     "b": "Reed-Custer",
-     "bs": 64,
-     "ot": false
-    },
-    {
-     "a": "Wilmington",
-     "as": 42,
-     "b": "Clifton Central",
-     "bs": 30,
-     "ot": false,
-     "neutral": true
-    },
-    {
-     "a": "Iroquois West",
-     "as": 57,
-     "b": "Peotone",
-     "bs": 33,
-     "ot": false
-    },
-    {
-     "a": "St. Edward",
-     "as": 59,
-     "b": "Bishop McNamara",
-     "bs": 46,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-15T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-14",
-  "games": []
+  "date": "2026-12-15",
+  "games": [
+   {
+    "a": "Grace Christian Academy",
+    "b": "Grant Park",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Andrew",
+    "b": "Stagg",
+    "time": "6:00 PM"
+   },
+   {
+    "a": "Lincoln-Way West",
+    "b": "Bradley-Bourbonnais",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Coal City",
+    "b": "Morris",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Illinois Lutheran",
+    "time": "7:00 PM",
+    "xb": true
+   }
+  ]
  }
 }

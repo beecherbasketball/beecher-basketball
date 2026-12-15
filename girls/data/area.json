@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15T06:10:00-06:00",
+ "updated": "2026-12-15T09:15:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -78,41 +78,20 @@
      "bs": 46,
      "ot": false,
      "home": "St. Edward"
+    },
+    {
+     "a": "Hoopeston",
+     "as": 53,
+     "b": "Gardner-South Wilmington",
+     "bs": 44,
+     "ot": false,
+     "neutral": true,
+     "home": "Hoopeston"
     }
    ]
   }
  ],
  "sched": [
-  {
-   "date": "2026-12-14",
-   "games": [
-    {
-     "a": "Illinois Lutheran",
-     "b": "Heritage Christian",
-     "time": "4:30 PM"
-    },
-    {
-     "a": "Gardner-South Wilmington",
-     "b": "Hoopeston",
-     "time": "5:30 PM"
-    },
-    {
-     "a": "Shepard",
-     "b": "Bradley-Bourbonnais",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Streator",
-     "b": "Coal City",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Dwight",
-     "b": "Serena",
-     "time": "7:00 PM"
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "games": [
@@ -127,13 +106,13 @@
      "time": "6:00 PM"
     },
     {
-     "a": "Coal City",
-     "b": "Morris",
+     "a": "Lincoln-Way West",
+     "b": "Bradley-Bourbonnais",
      "time": "7:00 PM"
     },
     {
-     "a": "Lincoln-Way West",
-     "b": "Bradley-Bourbonnais",
+     "a": "Coal City",
+     "b": "Morris",
      "time": "7:00 PM"
     }
    ]
@@ -145,6 +124,16 @@
      "a": "Bradley-Bourbonnais",
      "b": "Homewood-Flossmoor",
      "time": "5:00 PM"
+    },
+    {
+     "a": "South Newton",
+     "b": "Gardner-South Wilmington",
+     "time": "5:30 PM"
+    },
+    {
+     "a": "Peotone",
+     "b": "Clifton Central",
+     "time": "5:30 PM"
     },
     {
      "a": "Hillcrest",
@@ -167,13 +156,13 @@
      "time": "6:00 PM"
     },
     {
-     "a": "Andrew",
-     "b": "Lincoln-Way Central",
+     "a": "St. Anne/Donovan",
+     "b": "Westville",
      "time": "6:30 PM"
     },
     {
-     "a": "St. Anne/Donovan",
-     "b": "Westville",
+     "a": "Andrew",
+     "b": "Lincoln-Way Central",
      "time": "6:30 PM"
     },
     {
@@ -182,8 +171,8 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Watseka",
-     "b": "Oakwood",
+     "a": "Grace Christian Academy",
+     "b": "Clifton Central",
      "time": "7:00 PM"
     },
     {
@@ -192,18 +181,18 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Coal City",
-     "b": "Prairie Central",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Grace Christian Academy",
-     "b": "Clifton Central",
-     "time": "7:00 PM"
-    },
-    {
      "a": "Reed-Custer",
      "b": "Somonauk/Leland",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Watseka",
+     "b": "Oakwood",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Coal City",
+     "b": "Prairie Central",
      "time": "7:00 PM"
     }
    ]
@@ -240,31 +229,26 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "games": [
    {
-    "a": "Illinois Lutheran",
-    "b": "Heritage Christian",
-    "time": "4:30 PM"
-   },
-   {
-    "a": "Gardner-South Wilmington",
-    "b": "Hoopeston",
+    "a": "Grace Christian Academy",
+    "b": "Grant Park",
     "time": "5:30 PM"
    },
    {
-    "a": "Shepard",
+    "a": "Andrew",
+    "b": "Stagg",
+    "time": "6:00 PM"
+   },
+   {
+    "a": "Lincoln-Way West",
     "b": "Bradley-Bourbonnais",
     "time": "7:00 PM"
    },
    {
-    "a": "Streator",
-    "b": "Coal City",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Dwight",
-    "b": "Serena",
+    "a": "Coal City",
+    "b": "Morris",
     "time": "7:00 PM"
    }
   ]

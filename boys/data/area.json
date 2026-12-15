@@ -1,19 +1,11 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15T06:10:00-06:00",
+ "updated": "2026-12-15T09:15:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
    "date": "2026-12-14",
    "games": [
-    {
-     "a": "Hope Christian Academy",
-     "as": 71,
-     "b": "Momence",
-     "bs": 51,
-     "ot": false,
-     "home": "Hope Christian Academy"
-    },
     {
      "a": "Dakota",
      "as": 57,
@@ -45,21 +37,19 @@
      "bs": 50,
      "ot": false,
      "home": "Hoopeston"
+    },
+    {
+     "a": "Hope Christian Academy",
+     "as": 61,
+     "b": "Momence",
+     "bs": 47,
+     "ot": false,
+     "home": "Hope Christian Academy"
     }
    ]
   }
  ],
  "sched": [
-  {
-   "date": "2026-12-14",
-   "games": [
-    {
-     "a": "Ridgeview",
-     "b": "Gardner-South Wilmington",
-     "time": "6:45 PM"
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "games": [
@@ -84,11 +74,6 @@
      "time": "6:45 PM"
     },
     {
-     "a": "Clifton Central",
-     "b": "Momence",
-     "time": "7:00 PM"
-    },
-    {
      "a": "Peotone",
      "b": "Coal City",
      "time": "7:00 PM"
@@ -96,6 +81,11 @@
     {
      "a": "Streator",
      "b": "Reed-Custer",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Clifton Central",
+     "b": "Momence",
      "time": "7:00 PM"
     },
     {
@@ -149,13 +139,18 @@
      "time": "5:45 PM"
     },
     {
-     "a": "La Salette Academy",
-     "b": "Clifton Central",
-     "time": "7:00 PM"
+     "a": "Winnebago",
+     "b": "Dakota",
+     "time": "6:30 PM"
     },
     {
      "a": "St. Anne",
      "b": "Bishop McNamara",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "La Salette Academy",
+     "b": "Clifton Central",
      "time": "7:00 PM"
     },
     {
@@ -204,13 +199,13 @@
      "time": "6:30 PM"
     },
     {
-     "a": "Streator",
-     "b": "Coal City",
+     "a": "IC Catholic Prep",
+     "b": "Niles Notre Dame",
      "time": "7:00 PM"
     },
     {
-     "a": "IC Catholic Prep",
-     "b": "Niles Notre Dame",
+     "a": "Streator",
+     "b": "Coal City",
      "time": "7:00 PM"
     },
     {
@@ -219,8 +214,8 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Prairie Central",
-     "b": "Pontiac",
+     "a": "Iroquois West",
+     "b": "Watseka",
      "time": "7:00 PM"
     },
     {
@@ -229,18 +224,18 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Iroquois West",
-     "b": "Watseka",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Reed-Custer",
-     "b": "Manteno",
+     "a": "Prairie Central",
+     "b": "Pontiac",
      "time": "7:00 PM"
     },
     {
      "a": "Seneca",
      "b": "Putnam County",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Reed-Custer",
+     "b": "Manteno",
      "time": "7:00 PM"
     },
     {
@@ -267,12 +262,62 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "games": [
    {
-    "a": "Ridgeview",
+    "a": "Donovan",
+    "b": "Cissna Park",
+    "time": "5:25 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "Oakwood",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Bradley-Bourbonnais",
+    "b": "Lincoln-Way West",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Grant Park",
     "b": "Gardner-South Wilmington",
     "time": "6:45 PM"
+   },
+   {
+    "a": "Peotone",
+    "b": "Coal City",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Streator",
+    "b": "Reed-Custer",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Clifton Central",
+    "b": "Momence",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Wilmington",
+    "b": "Herscher",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Schlarman",
+    "b": "Iroquois West",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Normal University",
+    "b": "Prairie Central",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Lisle",
+    "b": "Manteno",
+    "time": "7:00 PM"
    }
   ]
  }
