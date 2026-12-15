@@ -68,8 +68,9 @@ def main():
         for l in lines:
             m = re.match(r"\s*notify (girls|boys|both):\s*(.+)", l, re.I)
             if m:
-                title, _, body = m.group(2).partition(" | ")
-                fail |= send(m.group(1).lower(), title.strip(), body.strip())
+                parts = [x.strip() for x in m.group(2).split(" | ")]
+                title, body, link = (parts + ["", ""])[:3]
+                fail |= send(m.group(1).lower(), title, body, link)
     else:
         now = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=6)
         today = now.date().isoformat()
@@ -89,7 +90,7 @@ def main():
                     pv = g.get("preview")
                     has = isinstance(pv, dict) and (pv.get("intro") or pv.get("blocks"))
                     body = "Check out full preview here." if has else "Game info and watch link in the app."
-                    r = send(t, title, body, f"#preview-{g['id']}" if has else ""); fail |= r
+                    r = send(t, title, body, f"?p={g['id']}" if has else ""); fail |= r
                     if not r: done.append(t)
         if done and not os.environ.get("DRY"):
             open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("sent=" + " ".join(sorted(set(done))) + "\n")
