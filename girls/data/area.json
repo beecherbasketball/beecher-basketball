@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-14T21:33:00-06:00",
+ "updated": "2026-12-15T06:10:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -23,20 +23,28 @@
      "home": "Herscher"
     },
     {
-     "a": "Donovan",
+     "a": "Bloom",
+     "as": 65,
+     "b": "Kankakee",
+     "bs": 32,
+     "ot": false,
+     "home": "Bloom"
+    },
+    {
+     "a": "Prairie Central",
+     "as": 42,
+     "b": "Seneca",
+     "bs": 41,
+     "ot": false,
+     "home": "Seneca"
+    },
+    {
+     "a": "St. Anne/Donovan",
      "as": 37,
      "b": "Grace Christian Academy",
      "bs": 27,
      "ot": false,
      "home": "Grace Christian Academy"
-    },
-    {
-     "a": "St. Edward",
-     "as": 59,
-     "b": "Bishop McNamara",
-     "bs": 46,
-     "ot": false,
-     "home": "St. Edward"
     },
     {
      "a": "Manteno",
@@ -47,12 +55,29 @@
      "home": "Manteno"
     },
     {
+     "a": "Wilmington",
+     "as": 42,
+     "b": "Clifton Central",
+     "bs": 30,
+     "ot": false,
+     "neutral": true,
+     "home": "Wilmington"
+    },
+    {
      "a": "Iroquois West",
      "as": 57,
      "b": "Peotone",
      "bs": 33,
      "ot": false,
      "home": "Iroquois West"
+    },
+    {
+     "a": "St. Edward",
+     "as": 59,
+     "b": "Bishop McNamara",
+     "bs": 46,
+     "ot": false,
+     "home": "St. Edward"
     }
    ]
   }
@@ -72,23 +97,8 @@
      "time": "5:30 PM"
     },
     {
-     "a": "Kankakee",
-     "b": "Bloom",
-     "time": "6:30 PM"
-    },
-    {
-     "a": "Prairie Central",
-     "b": "Seneca",
-     "time": "6:45 PM"
-    },
-    {
      "a": "Shepard",
      "b": "Bradley-Bourbonnais",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Clifton Central",
-     "b": "Wilmington",
      "time": "7:00 PM"
     },
     {
@@ -243,23 +253,8 @@
     "time": "5:30 PM"
    },
    {
-    "a": "Kankakee",
-    "b": "Bloom",
-    "time": "6:30 PM"
-   },
-   {
-    "a": "Prairie Central",
-    "b": "Seneca",
-    "time": "6:45 PM"
-   },
-   {
     "a": "Shepard",
     "b": "Bradley-Bourbonnais",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Clifton Central",
-    "b": "Wilmington",
     "time": "7:00 PM"
    },
    {

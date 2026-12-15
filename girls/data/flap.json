@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-14T21:33:00-06:00",
+ "updated": "2026-12-15T06:10:00-06:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -21,17 +21,24 @@
      "ot": false
     },
     {
-     "a": "Donovan",
-     "as": 37,
-     "b": "Grace Christian Academy",
-     "bs": 27,
+     "a": "Bloom",
+     "as": 65,
+     "b": "Kankakee",
+     "bs": 32,
      "ot": false
     },
     {
-     "a": "St. Edward",
-     "as": 59,
-     "b": "Bishop McNamara",
-     "bs": 46,
+     "a": "Prairie Central",
+     "as": 42,
+     "b": "Seneca",
+     "bs": 41,
+     "ot": false
+    },
+    {
+     "a": "St. Anne/Donovan",
+     "as": 37,
+     "b": "Grace Christian Academy",
+     "bs": 27,
      "ot": false
     },
     {
@@ -42,10 +49,25 @@
      "ot": false
     },
     {
+     "a": "Wilmington",
+     "as": 42,
+     "b": "Clifton Central",
+     "bs": 30,
+     "ot": false,
+     "neutral": true
+    },
+    {
      "a": "Iroquois West",
      "as": 57,
      "b": "Peotone",
      "bs": 33,
+     "ot": false
+    },
+    {
+     "a": "St. Edward",
+     "as": 59,
+     "b": "Bishop McNamara",
+     "bs": 46,
      "ot": false
     }
    ]

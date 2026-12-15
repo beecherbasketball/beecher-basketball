@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-14T21:33:00-06:00",
+ "updated": "2026-12-15T06:10:00-06:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -19,6 +19,20 @@
      "as": 71,
      "b": "Momence",
      "bs": 51,
+     "ot": false
+    },
+    {
+     "a": "Dakota",
+     "as": 57,
+     "b": "Forreston",
+     "bs": 54,
+     "ot": false
+    },
+    {
+     "a": "Cissna Park",
+     "as": 69,
+     "b": "Georgetown-Ridge Farm",
+     "bs": 33,
      "ot": false
     },
     {

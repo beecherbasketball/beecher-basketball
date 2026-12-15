@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-14T21:33:00-06:00",
+ "updated": "2026-12-15T06:10:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -13,6 +13,22 @@
      "bs": 51,
      "ot": false,
      "home": "Hope Christian Academy"
+    },
+    {
+     "a": "Dakota",
+     "as": 57,
+     "b": "Forreston",
+     "bs": 54,
+     "ot": false,
+     "home": "Forreston"
+    },
+    {
+     "a": "Cissna Park",
+     "as": 69,
+     "b": "Georgetown-Ridge Farm",
+     "bs": 33,
+     "ot": false,
+     "home": "Cissna Park"
     },
     {
      "a": "Dwight",
@@ -38,19 +54,9 @@
    "date": "2026-12-14",
    "games": [
     {
-     "a": "Dakota",
-     "b": "Forreston",
-     "time": "6:00 PM"
-    },
-    {
      "a": "Ridgeview",
      "b": "Gardner-South Wilmington",
      "time": "6:45 PM"
-    },
-    {
-     "a": "Georgetown-Ridge Farm",
-     "b": "Cissna Park",
-     "time": "6:55 PM"
     }
    ]
   },
@@ -264,19 +270,9 @@
   "date": "2026-12-14",
   "games": [
    {
-    "a": "Dakota",
-    "b": "Forreston",
-    "time": "6:00 PM"
-   },
-   {
     "a": "Ridgeview",
     "b": "Gardner-South Wilmington",
     "time": "6:45 PM"
-   },
-   {
-    "a": "Georgetown-Ridge Farm",
-    "b": "Cissna Park",
-    "time": "6:55 PM"
    }
   ]
  }
