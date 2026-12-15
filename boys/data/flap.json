@@ -1,19 +1,18 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-14T20:03:37-06:00",
+ "updated": "2026-12-14T20:09:00-06:00",
  "days": [
   {
    "date": "2026-12-14",
    "games": [
     {
      "a": "Beecher Girls",
-     "as": 61,
+     "as": 65,
      "b": "Momence",
      "bs": 2,
      "xb": true,
-     "live": true,
-     "clock": "Q4 3:55"
+     "ot": false
     }
    ]
   }
