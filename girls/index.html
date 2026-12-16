@@ -1382,7 +1382,7 @@ function viewTDIH(){
       items.push({s:sk,y:g.m>=8?sy:sy+1,g:g});});});
   items.sort(function(a,b){return b.y-a.y||n(b.g.bs)-n(a.g.bs);});
   /* dated career highs (Record Book + coaches' career-highs sheet), past seasons only, Beecher wins only, with the final score */
-  var perfs=[],P=REC.program||{},CATS=['pts','reb','ast','stl','p3'],WT={pts:1,reb:1.5,ast:2,stl:2,p3:4},MIN={pts:10,reb:8,ast:5,stl:5,p3:3};
+  var perfs=[],P=REC.program||{},CATS=['pts','reb','ast','stl','p3'],WT={pts:1,reb:1.5,ast:2,stl:2,p3:4},MIN={pts:10,reb:10,ast:6,stl:6,p3:4};
   function pdate(w){var m=/(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})/.exec(String(w||''));if(!m)return null;var y=+m[3];if(y<100)y+=2000;return {m:+m[1],d:+m[2],y:y};}
   function gameOn(q,opp){var sk=(q.m>=8?q.y:q.y-1)+'-'+String((q.m>=8?q.y+1:q.y)%100).padStart(2,'0'),D=DETAIL[sk];if(!D)return null;
     var x=(D.games||[]).filter(function(g){return g.m===q.m&&g.d===q.d&&g.bs!=null&&g.os!=null&&g.bs!==''&&g.os!=='';});
