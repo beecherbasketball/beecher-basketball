@@ -1103,6 +1103,16 @@ function alumIndex(){if(ALUM||!DETAIL)return ALUM;ALUM={};var tot={};
   ((REC.program||{}).career||[]).forEach(function(c){var k=norm(c.name),rows=tot[k];if(!rows)return;var sum=rows.reduce(function(a,r){return a+n(r.p.pts);},0);if(Math.abs(sum-c.pts)<=3)ALUM[k]={name:c.name,yr:c.yr,rows:rows};});
   return ALUM;}
 function hlink(name){if(rosterP(name))return plink(name);var A=alumIndex(),k=norm(name);return A&&A[k]?'<button class="plink" data-alum="'+esc(A[k].name)+'">'+esc(name)+'</button>':esc(name);}
+function careerHighsHTML(name){var h=(((REC.program||{}).highs||{}).list||[]).filter(function(x){return norm(x.name)===norm(name);})[0];if(!h)return '';
+  var L=[['pts','Points'],['reb','Rebounds'],['ast','Assists'],['stl','Steals'],['p3','3-pointers']],MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+  function when(x){var w=String(x[1]||''),m=/(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})/.exec(w);if(!m)return esc(w.replace(/^(\d+) times$/i,'$1 times').replace(/^two times$/i,'2 times').replace(/^many$/i,'Many times'));
+    var y=+m[3];if(y<100)y+=2000;var mo=+m[1],d=+m[2],opp=w.slice(0,m.index).trim(),t=(x[2]?esc(x[2])+', ':opp?esc(opp)+', ':'')+MO[mo-1]+' '+d+', '+y;
+    if(x[2]){var sk=(mo>=8?y:y-1)+'-'+String((mo>=8?y+1:y)%100).padStart(2,'0'),D=DETAIL&&DETAIL[sk],g=D&&(D.games||[]).filter(function(g){return g.m===mo&&g.d===d&&norm(g.opp)===norm(x[2]);})[0];
+      if(g&&g.bs!=null&&g.os!=null&&g.bs!==''&&g.os!==''){var bw=n(g.bs)>n(g.os);t+=' <span class="note">('+(bw?'W '+g.bs+'–'+g.os:'L '+g.os+'–'+g.bs)+(g.ot?', OT':'')+')</span>';}}
+    return t;}
+  var rows=L.filter(function(c){return h[c[0]]&&h[c[0]][0]!=null;}).map(function(c){var x=h[c[0]];return '<tr><td class="l">'+c[1]+'</td><td><b>'+x[0]+'</b></td><td class="l">'+when(x)+'</td></tr>';}).join('');
+  if(!rows)return '';
+  return '<h3 style="margin:16px 0 8px">Career highs</h3><div class="panel tscroll"><table><thead><tr><th class="l">Stat</th><th>High</th><th class="l">Game</th></tr></thead><tbody>'+rows+'</tbody></table></div>';}
 function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a)return;
   var rows=a.rows.slice().sort(function(x,y){return x.s.localeCompare(y.s);}),T={g:0,pts:0,p3:0,ftm:0,fta:0,fgm:0,fga:0,reb:0,ast:0,stl:0,p3m:0,p3a:0},has={};
   function v(x){return x==null?'—':x;}
@@ -1114,7 +1124,7 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
   var o=document.createElement('div');o.className='ovl';
   o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="al-h"><div class="modal-h"><div style="display:flex;gap:14px;align-items:center">'+(alu&&alu.photo?'<img class="al-ph" src="img/alumni/'+esc(alu.photo)+'" alt="'+esc(alu.name)+'">':'')+'<div><h3>Class of '+esc(a.yr)+(rank<=10?' · #'+rank+' in career points':'')+'</h3><h2 id="al-h" style="margin-top:6px">'+esc(alu?alu.name:a.name)+'</h2>'+(alu?'<div class="note" style="margin-top:4px">'+alu.colleges.map(function(x){return esc(typeof x=='string'?x:x.n);}).join(' · ')+'</div>':'')+'</div></div><button class="btn" id="al-close">Close</button></div>'+
     '<div class="pl-bar">'+bar.map(function(c){return '<div><b class="num">'+c[0]+'</b><span>'+c[1]+'</span></div>';}).join('')+'</div>'+
-    '<h3 style="margin:16px 0 8px">Career stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th><th>GP</th><th>PTS</th><th>PPG</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>REB</th><th>AST</th><th>STL</th></tr></thead><tbody>'+body+
+    careerHighsHTML(a.name)+'<h3 style="margin:16px 0 8px">Career stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th><th>GP</th><th>PTS</th><th>PPG</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>REB</th><th>AST</th><th>STL</th></tr></thead><tbody>'+body+
     '<tr class="tot"><td class="l">Career</td><td>'+T.g+'</td><td>'+T.pts+'</td><td>'+(T.g?one(T.pts/T.g):'—')+'</td><td>'+(has.fga?T.fgm+'-'+T.fga:'—')+'</td><td>'+(T.fga?pct(T.fgm,T.fga):'—')+'</td><td>'+(T.p3a&&T.p3m===T.p3?T.p3+'-'+T.p3a:T.p3)+'</td><td>'+(T.p3a?pct(T.p3m,T.p3a):'—')+'</td><td>'+T.ftm+'-'+T.fta+'</td><td>'+pct(T.ftm,T.fta)+'</td><td>'+(has.reb?T.reb:'—')+'</td><td>'+(has.ast?T.ast:'—')+'</td><td>'+(has.stl?T.stl:'—')+'</td></tr></tbody></table></div>'+
     '<p class="note" style="margin-top:6px;font-size:12.5px">Varsity seasons from the program’s stat sheets. Tap a season to open it. — means that stat wasn’t kept that year.</p></div>';
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});document.body.appendChild(o);
