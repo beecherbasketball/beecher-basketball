@@ -1,8 +1,23 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T09:15:00-06:00",
- "days": [],
+ "updated": "2026-12-15T20:06:40-06:00",
+ "days": [
+  {
+   "date": "2026-12-15",
+   "games": [
+    {
+     "a": "Beecher Boys",
+     "as": 41,
+     "b": "Illinois Lutheran",
+     "bs": 11,
+     "xb": true,
+     "live": true,
+     "clock": "Half"
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-15",
   "games": [
@@ -25,12 +40,6 @@
     "a": "Coal City",
     "b": "Morris",
     "time": "7:00 PM"
-   },
-   {
-    "a": "Beecher Boys",
-    "b": "Illinois Lutheran",
-    "time": "7:00 PM",
-    "xb": true
    }
   ]
  }
