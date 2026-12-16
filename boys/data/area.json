@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15T20:52:00-06:00",
+ "updated": "2026-12-15T21:32:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -52,12 +52,36 @@
    "date": "2026-12-15",
    "games": [
     {
-     "a": "Clifton Central",
-     "as": 71,
-     "b": "Momence",
+     "a": "Cissna Park",
+     "as": 50,
+     "b": "Donovan",
      "bs": 35,
      "ot": false,
-     "home": "Momence"
+     "home": "Cissna Park"
+    },
+    {
+     "a": "Oakwood",
+     "as": 65,
+     "b": "Watseka",
+     "bs": 32,
+     "ot": false,
+     "home": "Oakwood"
+    },
+    {
+     "a": "Bradley-Bourbonnais",
+     "as": 62,
+     "b": "Lincoln-Way West",
+     "bs": 57,
+     "ot": false,
+     "home": "Lincoln-Way West"
+    },
+    {
+     "a": "Gardner-South Wilmington",
+     "as": 72,
+     "b": "Grant Park",
+     "bs": 25,
+     "ot": false,
+     "home": "Gardner-South Wilmington"
     },
     {
      "a": "Reed-Custer",
@@ -68,19 +92,19 @@
      "home": "Reed-Custer"
     },
     {
-     "a": "Prairie Central",
-     "as": 54,
-     "b": "Normal University",
-     "bs": 48,
+     "a": "Clifton Central",
+     "as": 71,
+     "b": "Momence",
+     "bs": 35,
      "ot": false,
-     "home": "Prairie Central"
+     "home": "Momence"
     },
     {
-     "a": "Wilmington",
-     "as": 45,
-     "b": "Herscher",
-     "bs": 49,
-     "live": true,
+     "a": "Herscher",
+     "as": 49,
+     "b": "Wilmington",
+     "bs": 45,
+     "ot": false,
      "home": "Herscher"
     },
     {
@@ -90,6 +114,14 @@
      "bs": 43,
      "ot": false,
      "home": "Coal City"
+    },
+    {
+     "a": "Prairie Central",
+     "as": 54,
+     "b": "Normal University",
+     "bs": 48,
+     "ot": false,
+     "home": "Prairie Central"
     }
    ]
   }
@@ -98,26 +130,6 @@
   {
    "date": "2026-12-15",
    "games": [
-    {
-     "a": "Donovan",
-     "b": "Cissna Park",
-     "time": "5:25 PM"
-    },
-    {
-     "a": "Watseka",
-     "b": "Oakwood",
-     "time": "5:30 PM"
-    },
-    {
-     "a": "Bradley-Bourbonnais",
-     "b": "Lincoln-Way West",
-     "time": "6:30 PM"
-    },
-    {
-     "a": "Grant Park",
-     "b": "Gardner-South Wilmington",
-     "time": "6:45 PM"
-    },
     {
      "a": "Schlarman",
      "b": "Iroquois West",
@@ -309,26 +321,6 @@
  "upcoming": {
   "date": "2026-12-15",
   "games": [
-   {
-    "a": "Donovan",
-    "b": "Cissna Park",
-    "time": "5:25 PM"
-   },
-   {
-    "a": "Watseka",
-    "b": "Oakwood",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "Bradley-Bourbonnais",
-    "b": "Lincoln-Way West",
-    "time": "6:30 PM"
-   },
-   {
-    "a": "Grant Park",
-    "b": "Gardner-South Wilmington",
-    "time": "6:45 PM"
-   },
    {
     "a": "Schlarman",
     "b": "Iroquois West",

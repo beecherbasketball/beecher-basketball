@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15T20:52:00-06:00",
+ "updated": "2026-12-15T21:32:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -109,6 +109,14 @@
      "bs": 21,
      "ot": false,
      "home": "Grant Park"
+    },
+    {
+     "a": "Lincoln-Way West",
+     "as": 56,
+     "b": "Bradley-Bourbonnais",
+     "bs": 31,
+     "ot": false,
+     "home": "Bradley-Bourbonnais"
     }
    ]
   }
@@ -121,11 +129,6 @@
      "a": "Andrew",
      "b": "Stagg",
      "time": "6:00 PM"
-    },
-    {
-     "a": "Lincoln-Way West",
-     "b": "Bradley-Bourbonnais",
-     "time": "7:00 PM"
     },
     {
      "a": "Coal City",
@@ -262,11 +265,6 @@
     "a": "Andrew",
     "b": "Stagg",
     "time": "6:00 PM"
-   },
-   {
-    "a": "Lincoln-Way West",
-    "b": "Bradley-Bourbonnais",
-    "time": "7:00 PM"
    },
    {
     "a": "Coal City",

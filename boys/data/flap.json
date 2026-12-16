@@ -1,16 +1,37 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T20:34:00-06:00",
+ "updated": "2026-12-15T21:32:00-06:00",
  "days": [
   {
    "date": "2026-12-15",
    "games": [
     {
-     "a": "Clifton Central",
-     "as": 71,
-     "b": "Momence",
+     "a": "Cissna Park",
+     "as": 50,
+     "b": "Donovan",
      "bs": 35,
+     "ot": false
+    },
+    {
+     "a": "Oakwood",
+     "as": 65,
+     "b": "Watseka",
+     "bs": 32,
+     "ot": false
+    },
+    {
+     "a": "Bradley-Bourbonnais",
+     "as": 62,
+     "b": "Lincoln-Way West",
+     "bs": 57,
+     "ot": false
+    },
+    {
+     "a": "Gardner-South Wilmington",
+     "as": 72,
+     "b": "Grant Park",
+     "bs": 25,
      "ot": false
     },
     {
@@ -21,18 +42,18 @@
      "ot": false
     },
     {
-     "a": "Prairie Central",
-     "as": 54,
-     "b": "Normal University",
-     "bs": 48,
+     "a": "Clifton Central",
+     "as": 71,
+     "b": "Momence",
+     "bs": 35,
      "ot": false
     },
     {
-     "a": "Wilmington",
-     "as": 45,
-     "b": "Herscher",
-     "bs": 49,
-     "live": true
+     "a": "Herscher",
+     "as": 49,
+     "b": "Wilmington",
+     "bs": 45,
+     "ot": false
     },
     {
      "a": "Coal City",
@@ -40,43 +61,19 @@
      "b": "Peotone",
      "bs": 43,
      "ot": false
+    },
+    {
+     "a": "Prairie Central",
+     "as": 54,
+     "b": "Normal University",
+     "bs": 48,
+     "ot": false
     }
    ]
   }
  ],
  "upcoming": {
   "date": "2026-12-15",
-  "games": [
-   {
-    "a": "Donovan",
-    "b": "Cissna Park",
-    "time": "5:25 PM"
-   },
-   {
-    "a": "Watseka",
-    "b": "Oakwood",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "Bradley-Bourbonnais",
-    "b": "Lincoln-Way West",
-    "time": "6:30 PM"
-   },
-   {
-    "a": "Grant Park",
-    "b": "Gardner-South Wilmington",
-    "time": "6:45 PM"
-   },
-   {
-    "a": "Schlarman",
-    "b": "Iroquois West",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Lisle",
-    "b": "Manteno",
-    "time": "7:00 PM"
-   }
-  ]
+  "games": []
  }
 }
