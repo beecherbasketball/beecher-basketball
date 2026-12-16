@@ -1,93 +1,27 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-16T06:08:00-06:00",
- "days": [
-  {
-   "date": "2026-12-15",
-   "games": [
-    {
-     "a": "Cissna Park",
-     "as": 50,
-     "b": "Donovan",
-     "bs": 35,
-     "ot": false
-    },
-    {
-     "a": "Oakwood",
-     "as": 65,
-     "b": "Watseka",
-     "bs": 32,
-     "ot": false
-    },
-    {
-     "a": "Bradley-Bourbonnais",
-     "as": 62,
-     "b": "Lincoln-Way West",
-     "bs": 57,
-     "ot": false
-    },
-    {
-     "a": "Gardner-South Wilmington",
-     "as": 72,
-     "b": "Grant Park",
-     "bs": 25,
-     "ot": false
-    },
-    {
-     "a": "Reed-Custer",
-     "as": 53,
-     "b": "Streator",
-     "bs": 46,
-     "ot": false
-    },
-    {
-     "a": "Clifton Central",
-     "as": 71,
-     "b": "Momence",
-     "bs": 35,
-     "ot": false
-    },
-    {
-     "a": "Herscher",
-     "as": 49,
-     "b": "Wilmington",
-     "bs": 45,
-     "ot": false
-    },
-    {
-     "a": "Coal City",
-     "as": 54,
-     "b": "Peotone",
-     "bs": 43,
-     "ot": false
-    },
-    {
-     "a": "Prairie Central",
-     "as": 54,
-     "b": "Normal University",
-     "bs": 48,
-     "ot": false
-    },
-    {
-     "a": "Moline",
-     "as": 67,
-     "b": "Orion",
-     "bs": 59,
-     "ot": false
-    },
-    {
-     "a": "Schlarman",
-     "as": 46,
-     "b": "Iroquois West",
-     "bs": 39,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-16T09:20:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-15",
-  "games": []
+  "date": "2026-12-16",
+  "games": [
+   {
+    "a": "Orion",
+    "b": "Erie-Prophetstown",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Momence",
+    "b": "Wilmington",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Manteno",
+    "b": "Beecher Girls",
+    "time": "7:00 PM",
+    "xb": true
+   }
+  ]
  }
 }

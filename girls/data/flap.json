@@ -1,38 +1,41 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T21:32:00-06:00",
- "days": [
-  {
-   "date": "2026-12-15",
-   "games": [
-    {
-     "a": "Beecher Boys",
-     "as": 71,
-     "b": "Illinois Lutheran",
-     "bs": 27,
-     "xb": true,
-     "ot": false
-    },
-    {
-     "a": "Grant Park",
-     "as": 26,
-     "b": "Grace Christian Academy",
-     "bs": 21,
-     "ot": false
-    },
-    {
-     "a": "Lincoln-Way West",
-     "as": 56,
-     "b": "Bradley-Bourbonnais",
-     "bs": 31,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-16T09:20:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-15",
-  "games": []
+  "date": "2026-12-16",
+  "games": [
+   {
+    "a": "Bradley-Bourbonnais",
+    "b": "Homewood-Flossmoor",
+    "time": "5:00 PM"
+   },
+   {
+    "a": "Peotone",
+    "b": "Clifton Central",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "South Newton",
+    "b": "Gardner-South Wilmington",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Hoopeston",
+    "b": "Herscher",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "Wilmington",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Hillcrest",
+    "b": "Bishop McNamara",
+    "time": "7:00 PM"
+   }
+  ]
  }
 }

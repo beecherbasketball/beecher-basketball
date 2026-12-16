@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15T22:58:00-06:00",
+ "updated": "2026-12-16T09:20:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -117,6 +117,14 @@
      "bs": 31,
      "ot": false,
      "home": "Bradley-Bourbonnais"
+    },
+    {
+     "a": "Morris",
+     "as": 44,
+     "b": "Coal City",
+     "bs": 32,
+     "ot": false,
+     "home": "Morris"
     }
    ]
   }
@@ -129,11 +137,6 @@
      "a": "Andrew",
      "b": "Stagg",
      "time": "6:00 PM"
-    },
-    {
-     "a": "Coal City",
-     "b": "Morris",
-     "time": "7:00 PM"
     }
    ]
   },
@@ -146,19 +149,14 @@
      "time": "5:00 PM"
     },
     {
-     "a": "South Newton",
-     "b": "Gardner-South Wilmington",
-     "time": "5:30 PM"
-    },
-    {
      "a": "Peotone",
      "b": "Clifton Central",
      "time": "5:30 PM"
     },
     {
-     "a": "Hillcrest",
-     "b": "Bishop McNamara",
-     "time": "7:00 PM"
+     "a": "South Newton",
+     "b": "Gardner-South Wilmington",
+     "time": "5:30 PM"
     },
     {
      "a": "Hoopeston",
@@ -168,6 +166,11 @@
     {
      "a": "Iroquois West",
      "b": "Wilmington",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Hillcrest",
+     "b": "Bishop McNamara",
      "time": "7:00 PM"
     }
    ]
@@ -186,19 +189,14 @@
      "time": "6:00 PM"
     },
     {
-     "a": "St. Anne/Donovan",
-     "b": "Westville",
-     "time": "6:30 PM"
-    },
-    {
      "a": "Andrew",
      "b": "Lincoln-Way Central",
      "time": "6:30 PM"
     },
     {
-     "a": "Cissna Park",
-     "b": "BHRA (CO-OP)",
-     "time": "7:00 PM"
+     "a": "St. Anne/Donovan",
+     "b": "Westville",
+     "time": "6:30 PM"
     },
     {
      "a": "Grace Christian Academy",
@@ -206,13 +204,8 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Lisle",
-     "b": "Herscher",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Reed-Custer",
-     "b": "Somonauk/Leland",
+     "a": "Cissna Park",
+     "b": "BHRA (CO-OP)",
      "time": "7:00 PM"
     },
     {
@@ -221,8 +214,18 @@
      "time": "7:00 PM"
     },
     {
+     "a": "Lisle",
+     "b": "Herscher",
+     "time": "7:00 PM"
+    },
+    {
      "a": "Coal City",
      "b": "Prairie Central",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Reed-Custer",
+     "b": "Somonauk/Leland",
      "time": "7:00 PM"
     }
    ]
@@ -253,7 +256,7 @@
     {
      "a": "Wilmington",
      "b": "Marquette",
-     "time": "11:00 AM"
+     "time": "12:15 PM"
     },
     {
      "a": "Dwight",
@@ -269,16 +272,36 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "games": [
    {
-    "a": "Andrew",
-    "b": "Stagg",
-    "time": "6:00 PM"
+    "a": "Bradley-Bourbonnais",
+    "b": "Homewood-Flossmoor",
+    "time": "5:00 PM"
    },
    {
-    "a": "Coal City",
-    "b": "Morris",
+    "a": "Peotone",
+    "b": "Clifton Central",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "South Newton",
+    "b": "Gardner-South Wilmington",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Hoopeston",
+    "b": "Herscher",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "Wilmington",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Hillcrest",
+    "b": "Bishop McNamara",
     "time": "7:00 PM"
    }
   ]
