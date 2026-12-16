@@ -1,8 +1,49 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T09:15:00-06:00",
- "days": [],
+ "updated": "2026-12-15T20:34:00-06:00",
+ "days": [
+  {
+   "date": "2026-12-15",
+   "games": [
+    {
+     "a": "Clifton Central",
+     "as": 71,
+     "b": "Momence",
+     "bs": 35,
+     "ot": false
+    },
+    {
+     "a": "Reed-Custer",
+     "as": 53,
+     "b": "Streator",
+     "bs": 46,
+     "ot": false
+    },
+    {
+     "a": "Prairie Central",
+     "as": 54,
+     "b": "Normal University",
+     "bs": 48,
+     "ot": false
+    },
+    {
+     "a": "Wilmington",
+     "as": 45,
+     "b": "Herscher",
+     "bs": 49,
+     "live": true
+    },
+    {
+     "a": "Coal City",
+     "as": 54,
+     "b": "Peotone",
+     "bs": 43,
+     "ot": false
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-15",
   "games": [
@@ -27,33 +68,8 @@
     "time": "6:45 PM"
    },
    {
-    "a": "Peotone",
-    "b": "Coal City",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Streator",
-    "b": "Reed-Custer",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Clifton Central",
-    "b": "Momence",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Wilmington",
-    "b": "Herscher",
-    "time": "7:00 PM"
-   },
-   {
     "a": "Schlarman",
     "b": "Iroquois West",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Normal University",
-    "b": "Prairie Central",
     "time": "7:00 PM"
    },
    {

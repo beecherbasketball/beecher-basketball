@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15T09:15:00-06:00",
+ "updated": "2026-12-15T20:34:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -89,17 +89,25 @@
      "home": "Hoopeston"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "games": [
+    {
+     "a": "Grant Park",
+     "as": 26,
+     "b": "Grace Christian Academy",
+     "bs": 21,
+     "ot": false,
+     "home": "Grant Park"
+    }
+   ]
   }
  ],
  "sched": [
   {
    "date": "2026-12-15",
    "games": [
-    {
-     "a": "Grace Christian Academy",
-     "b": "Grant Park",
-     "time": "5:30 PM"
-    },
     {
      "a": "Andrew",
      "b": "Stagg",
@@ -231,11 +239,6 @@
  "upcoming": {
   "date": "2026-12-15",
   "games": [
-   {
-    "a": "Grace Christian Academy",
-    "b": "Grant Park",
-    "time": "5:30 PM"
-   },
    {
     "a": "Andrew",
     "b": "Stagg",

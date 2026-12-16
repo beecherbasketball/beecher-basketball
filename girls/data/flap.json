@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T20:28:14-06:00",
+ "updated": "2026-12-15T20:34:00-06:00",
  "days": [
   {
    "date": "2026-12-15",
@@ -13,6 +13,13 @@
      "bs": 27,
      "xb": true,
      "ot": false
+    },
+    {
+     "a": "Grant Park",
+     "as": 26,
+     "b": "Grace Christian Academy",
+     "bs": 21,
+     "ot": false
     }
    ]
   }
@@ -20,11 +27,6 @@
  "upcoming": {
   "date": "2026-12-15",
   "games": [
-   {
-    "a": "Grace Christian Academy",
-    "b": "Grant Park",
-    "time": "5:30 PM"
-   },
    {
     "a": "Andrew",
     "b": "Stagg",
