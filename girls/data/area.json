@@ -96,14 +96,6 @@
      "ot": false,
      "home": "Joliet Central",
      "neutral": true
-    },
-    {
-     "a": "Richards",
-     "as": 39,
-     "b": "Hancock",
-     "bs": 23,
-     "ot": false,
-     "home": "Richards"
     }
    ]
   },
@@ -161,11 +153,6 @@
      "time": "5:30 PM"
     },
     {
-     "a": "Reavis",
-     "b": "Niles North",
-     "time": "6:00 PM"
-    },
-    {
      "a": "Hillcrest",
      "b": "Bishop McNamara",
      "time": "7:00 PM"
@@ -175,11 +162,6 @@
   {
    "date": "2026-12-17",
    "games": [
-    {
-     "a": "Richards",
-     "b": "Chicago University",
-     "time": "5:00 PM"
-    },
     {
      "a": "Grant Park",
      "b": "Tri-Point",
@@ -269,11 +251,6 @@
      "a": "Joliet Catholic",
      "b": "Illinois Valley Central",
      "time": "4:30 PM"
-    },
-    {
-     "a": "Reavis",
-     "b": "Sports Leadership & Management",
-     "time": "8:00 PM"
     }
    ]
   }
