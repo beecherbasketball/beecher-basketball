@@ -993,6 +993,9 @@ function viewSeason(){
     (x.p3!=null?'<div class="tile"><span class="k">3-pointers</span><span class="v num">'+x.p3+'</span><span class="s">FT '+x.ftp+'%</span></div>':'')+'</div></div>';
   var PH=(P.photos||{})[SEL]||[];
   if(PH.length)h+='<div class="season-photos">'+PH.map(function(ph){var st=/standings/i.test(ph.cap);return '<figure class="team-photo'+(st?' st':'')+(/yearbook/i.test(ph.cap)&&!ph.wide?' yb':'')+'"><img src="img/seasons/'+esc(ph.f)+'" alt="'+esc(x.s)+' '+esc(ph.cap)+'" loading="lazy"><figcaption>'+esc(x.s)+' · '+esc(ph.cap)+'</figcaption></figure>';}).join('')+'</div>';
+  /* season vids = [{t,u}] Google Drive videos, shown under the team photo in a Videos section (Nathan 12/15) */
+  var VD=(D.vids||[]).filter(function(v){return safeUrl(v.u);});
+  if(VD.length)h+='<div><div class="sechead"><h2>Videos</h2></div><div style="display:flex;flex-wrap:wrap;gap:8px">'+VD.map(function(v){return '<a class="watch-btn replay" href="'+esc(safeUrl(v.u))+'" target="_blank" rel="noopener" style="display:inline-flex">'+esc(v.t)+'</a>';}).join('')+'</div></div>';
   var ps=(D.players||[]).filter(function(p){return p.pts>0;}).sort(function(a,b){return b.pts-a.pts;});
   var hasReb=ps.some(function(p){return p.reb!=null;}),hasAst=ps.some(function(p){return p.ast!=null;}),hasNo=ps.some(function(p){return p.no;});
   var RO=D.roster||[];
