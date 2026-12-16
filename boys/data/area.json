@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15T21:32:00-06:00",
+ "updated": "2026-12-16T06:08:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -122,6 +122,22 @@
      "bs": 48,
      "ot": false,
      "home": "Prairie Central"
+    },
+    {
+     "a": "Moline",
+     "as": 67,
+     "b": "Orion",
+     "bs": 59,
+     "ot": false,
+     "home": "Moline"
+    },
+    {
+     "a": "Schlarman",
+     "as": 46,
+     "b": "Iroquois West",
+     "bs": 39,
+     "ot": false,
+     "home": "Iroquois West"
     }
    ]
   }
@@ -130,11 +146,6 @@
   {
    "date": "2026-12-15",
    "games": [
-    {
-     "a": "Schlarman",
-     "b": "Iroquois West",
-     "time": "7:00 PM"
-    },
     {
      "a": "Lisle",
      "b": "Manteno",

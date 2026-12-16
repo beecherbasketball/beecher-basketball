@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-15T21:32:00-06:00",
+ "updated": "2026-12-16T06:08:00-06:00",
  "days": [
   {
    "date": "2026-12-15",
@@ -67,6 +67,20 @@
      "as": 54,
      "b": "Normal University",
      "bs": 48,
+     "ot": false
+    },
+    {
+     "a": "Moline",
+     "as": 67,
+     "b": "Orion",
+     "bs": 59,
+     "ot": false
+    },
+    {
+     "a": "Schlarman",
+     "as": 46,
+     "b": "Iroquois West",
+     "bs": 39,
      "ot": false
     }
    ]
