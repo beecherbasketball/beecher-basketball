@@ -822,9 +822,9 @@ function oppTeamBlock(D,gs){var fin=gs.filter(function(g){return g.s!=null&&g.os
   return '<h3 style="margin:16px 0 8px">Team stats</h3><div class="panel tscroll"><table class="tcx"><thead><tr><th class="l">Split</th><th>W-L</th><th>PPG</th><th>Opp PPG</th><th>Margin</th></tr></thead><tbody>'+
     sp.map(function(x){var m=x.pf-x.pa;return '<tr><td class="l">'+x.lbl+'</td><td>'+x.w+'–'+x.l+'</td><td>'+one(x.pf)+'</td><td>'+one(x.pa)+'</td><td>'+(m>=0?'+':'')+one(m)+'</td></tr>';}).join('')+'</tbody></table></div>'+
     '<p class="note" style="margin-top:6px">Streak: <b>'+(lw?'W':'L')+st+'</b>'+(T.length?' · Per game from MaxPreps player stats ('+sg+' game'+(sg===1?'':'s')+'): '+T.map(function(x){return '<b>'+one(x[1])+'</b> '+x[0];}).join(' · '):'')+(fgp!=null?' · <b>'+(fgp*100).toFixed(1)+'%</b> FG':'')+(tpg!=null?' · <b>'+one(tpg)+'</b> TO':'')+'.'+(tpg==null?' Turnovers aren’t posted on MaxPreps for this team yet.':'')+'</p>';}
-/* season toggle bar on the Stats tab: current season + past seasons that have player stats in seasons.json (Nathan 12/17) */
+/* season toggle bar on the Stats tab: current season + past seasons; tapping one shows that season's full page (Nathan 12/17) */
 var STATSEA='';
-function statSeasons(){if(!DETAIL)return [];return Object.keys(DETAIL).filter(function(k){return (DETAIL[k].players||[]).some(function(p){return p.pts>0;});}).sort().reverse();}
+function statSeasons(){if(!DETAIL)return [];return Object.keys(DETAIL).filter(function(k){return seasonRow(k);}).sort().reverse();}
 function statBar(){if(!DETAIL)loadDetail(function(){if(TAB==='stats')render();});var L=statSeasons();if(!L.length)return '';
   return '<div class="sbar" role="tablist" aria-label="Season">'+'<button class="btn'+(STATSEA?'':' on')+'" data-statsea="" role="tab" aria-selected="'+(!STATSEA)+'">'+esc(S.season||'This season')+'</button>'+
     L.map(function(k){return '<button class="btn'+(STATSEA===k?' on':'')+'" data-statsea="'+esc(k)+'" role="tab" aria-selected="'+(STATSEA===k)+'">'+esc(k)+'</button>';}).join('')+'</div>';}
@@ -852,7 +852,7 @@ function pastStats(k){var D=(DETAIL||{})[k]||{},gs=(D.games||[]).filter(function
       if(f==='fgp')return '<td>'+pct(tot('fgm'),tot('fga'))+'</td>';if(f==='p3p')return '<td>'+pct(tot('p3'),tot('p3a'))+'</td>';if(f==='ftp')return '<td>'+pct(tot('ftm'),tot('fta'))+'</td>';return '<td>'+tot(f)+'</td>';}).join('')+'</tr></tbody></table></div></div>'+
     '<div><button class="btn" data-season="'+esc(k)+'">Full '+esc(k)+' season page ›</button></div></div>';
   return h;}
-function viewStats(){return statBar()+(STATSEA&&DETAIL&&DETAIL[STATSEA]?pastStats(STATSEA):viewStatsCur());}
+function viewStats(){if(STATSEA&&DETAIL&&DETAIL[STATSEA]&&seasonRow(STATSEA)){SEL=STATSEA;return statBar()+viewSeason();}return statBar()+viewStatsCur();}
 function viewStatsCur(){
   var ps=playerStats().filter(function(p){return p.pts>0;}),b=teamStats('b'),o=teamStats('o');
   if(!b.gp)return '<div class="panel empty"><b>Stats start with the first final</b><p class="note">Team and player stats fill in as box scores are added.</p></div>';
