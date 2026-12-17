@@ -223,6 +223,8 @@ h3{font-family:var(--label);font-weight:600;font-size:15px;letter-spacing:.1em;t
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 16px}
 .grid2>*{min-width:0}
 .tscroll{overflow-x:auto}
+.sbar{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin-bottom:10px;-webkit-overflow-scrolling:touch}.sbar .btn{white-space:nowrap;padding:6px 12px;flex:0 0 auto}.sbar .btn.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
@@ -820,7 +822,38 @@ function oppTeamBlock(D,gs){var fin=gs.filter(function(g){return g.s!=null&&g.os
   return '<h3 style="margin:16px 0 8px">Team stats</h3><div class="panel tscroll"><table class="tcx"><thead><tr><th class="l">Split</th><th>W-L</th><th>PPG</th><th>Opp PPG</th><th>Margin</th></tr></thead><tbody>'+
     sp.map(function(x){var m=x.pf-x.pa;return '<tr><td class="l">'+x.lbl+'</td><td>'+x.w+'–'+x.l+'</td><td>'+one(x.pf)+'</td><td>'+one(x.pa)+'</td><td>'+(m>=0?'+':'')+one(m)+'</td></tr>';}).join('')+'</tbody></table></div>'+
     '<p class="note" style="margin-top:6px">Streak: <b>'+(lw?'W':'L')+st+'</b>'+(T.length?' · Per game from MaxPreps player stats ('+sg+' game'+(sg===1?'':'s')+'): '+T.map(function(x){return '<b>'+one(x[1])+'</b> '+x[0];}).join(' · '):'')+(fgp!=null?' · <b>'+(fgp*100).toFixed(1)+'%</b> FG':'')+(tpg!=null?' · <b>'+one(tpg)+'</b> TO':'')+'.'+(tpg==null?' Turnovers aren’t posted on MaxPreps for this team yet.':'')+'</p>';}
-function viewStats(){
+/* season toggle bar on the Stats tab: current season + past seasons that have player stats in seasons.json (Nathan 12/17) */
+var STATSEA='';
+function statSeasons(){if(!DETAIL)return [];return Object.keys(DETAIL).filter(function(k){return (DETAIL[k].players||[]).some(function(p){return p.pts>0;});}).sort().reverse();}
+function statBar(){if(!DETAIL)loadDetail(function(){if(TAB==='stats')render();});var L=statSeasons();if(!L.length)return '';
+  return '<div class="sbar" role="tablist" aria-label="Season">'+'<button class="btn'+(STATSEA?'':' on')+'" data-statsea="" role="tab" aria-selected="'+(!STATSEA)+'">'+esc(S.season||'This season')+'</button>'+
+    L.map(function(k){return '<button class="btn'+(STATSEA===k?' on':'')+'" data-statsea="'+esc(k)+'" role="tab" aria-selected="'+(STATSEA===k)+'">'+esc(k)+'</button>';}).join('')+'</div>';}
+function pastStats(k){var D=(DETAIL||{})[k]||{},gs=(D.games||[]).filter(function(g){return g.os!=null&&!/forfeit/i.test(g.note||'');}),x=seasonRow(k)||{};
+  var w=x.w!=null?x.w:gs.filter(function(g){return g.bs>g.os;}).length,l=x.l!=null?x.l:gs.filter(function(g){return g.bs<g.os;}).length;
+  var pf=gs.reduce(function(a,g){return a+n(g.bs);},0),pa=gs.reduce(function(a,g){return a+n(g.os);},0);
+  var ps=(D.players||[]).filter(function(p){return p.pts>0;}).map(function(p){return Object.assign({},p,{gp:p.g,ppg:p.g?p.pts/p.g:0,fgp:p.fga?p.fgm/p.fga:-1,p3p:p.p3a?p.p3/p.p3a:-1,ftp:p.fta?p.ftm/p.fta:-1});});
+  function has(f){return ps.some(function(p){return p[f]!=null;});}
+  var cols=[['no','#','l'],['name','Player','l'],['gp','GP'],['pts','Pts'],['ppg','PPG']];
+  if(has('fga'))cols.push(['fgm','FGM'],['fga','FGA'],['fgp','FG%']);cols.push(['p3','3PM']);if(has('p3a'))cols.push(['p3a','3PA'],['p3p','3P%']);
+  cols.push(['ftm','FTM'],['fta','FTA'],['ftp','FT%']);['reb','ast','stl'].forEach(function(f){if(has(f))cols.push([f,{reb:'Reb',ast:'Ast',stl:'Stl'}[f]]);});
+  var hasNo=has('no')&&ps.some(function(p){return p.no;});if(!hasNo)cols.shift();
+  var rows=ps.slice().sort(function(a,c){var q=statSort.key,av=a[q],bv=c[q];if(av===undefined&&bv===undefined)return c.pts-a.pts;if(q==='no'){av=n(av);bv=n(bv);}if(typeof av==='string')return statSort.dir*av.localeCompare(bv);return statSort.dir*(n(av)-n(bv))||c.pts-a.pts;});
+  function cell(p,c){var f=c[0],v=p[f];if(f==='no')return '<td class="l seed">'+esc(v||'')+'</td>';if(f==='name')return '<td class="l team">'+hlink(v)+'</td>';if(f==='pts')return '<td><b>'+v+'</b></td>';if(f==='ppg')return '<td>'+one(v)+'</td>';
+    if(f==='fgp')return '<td>'+pct(p.fgm,p.fga)+'</td>';if(f==='p3p')return '<td>'+pct(p.p3,p.p3a)+'</td>';if(f==='ftp')return '<td>'+pct(p.ftm,p.fta)+'</td>';return '<td>'+(v!=null?v:'—')+'</td>';}
+  var tot=function(f){return ps.reduce(function(a,p){return a+n(p[f]);},0);};
+  var h='<div class="stack"><div><div class="sechead"><h2>'+esc(k)+' Team Stats</h2><p class="note">'+w+'–'+l+' · '+gs.length+' games</p></div>'+
+    '<div class="rec-strip"><div class="tile"><span class="k">Record</span><span class="v num">'+w+'–'+l+'</span></div>'+
+    (gs.length?'<div class="tile"><span class="k">Points</span><span class="v num">'+pf+'</span><span class="s">'+one(pf/gs.length)+' per game</span></div><div class="tile"><span class="k">Allowed</span><span class="v num">'+pa+'</span><span class="s">'+one(pa/gs.length)+' per game</span></div>'+
+    '<div class="tile"><span class="k">Margin</span><span class="v num">'+((pf-pa)>=0?'+':'')+one((pf-pa)/gs.length)+'</span><span class="s">per game</span></div>':'')+'</div></div>';
+  h+='<div><div class="sechead"><h2>Player Stats</h2><p class="note">Players who scored'+(D.statNote?' · '+esc(D.statNote):'')+'. Tap a column to sort.</p></div><div class="panel tscroll"><table><thead><tr>'+
+    cols.map(function(c){return '<th class="sort '+(c[2]||'')+'" data-sort="'+c[0]+'"'+(statSort.key===c[0]?' aria-sort="'+(statSort.dir<0?'descending':'ascending')+'"':'')+'>'+c[1]+'</th>';}).join('')+'</tr></thead><tbody>'+
+    rows.map(function(p){return '<tr>'+cols.map(function(c){return cell(p,c);}).join('')+'</tr>';}).join('')+
+    '<tr class="tot">'+cols.map(function(c){var f=c[0];if(f==='no')return '<td></td>';if(f==='name')return '<td class="l">Team totals</td>';if(f==='gp')return '<td>'+gs.length+'</td>';if(f==='ppg')return '<td>'+(gs.length?one(tot('pts')/gs.length):'—')+'</td>';
+      if(f==='fgp')return '<td>'+pct(tot('fgm'),tot('fga'))+'</td>';if(f==='p3p')return '<td>'+pct(tot('p3'),tot('p3a'))+'</td>';if(f==='ftp')return '<td>'+pct(tot('ftm'),tot('fta'))+'</td>';return '<td>'+tot(f)+'</td>';}).join('')+'</tr></tbody></table></div></div>'+
+    '<div><button class="btn" data-season="'+esc(k)+'">Full '+esc(k)+' season page ›</button></div></div>';
+  return h;}
+function viewStats(){return statBar()+(STATSEA&&DETAIL&&DETAIL[STATSEA]?pastStats(STATSEA):viewStatsCur());}
+function viewStatsCur(){
   var ps=playerStats().filter(function(p){return p.pts>0;}),b=teamStats('b'),o=teamStats('o');
   if(!b.gp)return '<div class="panel empty"><b>Stats start with the first final</b><p class="note">Team and player stats fill in as box scores are added.</p></div>';
   var r=record();
@@ -977,6 +1010,9 @@ function seasonRow(k){return ((REC.program||{}).seasons||[]).filter(function(x){
 /* game v = video link (Google Drive), shown as a Video button in the season Games table (Nathan 12/15) */
 /* past seasons with a page: data/seasons.json (MaxPreps game results; rosters from Snap 2014-15 on, MaxPreps 2008-09; missing games filled from Snap; Nathan 12/15) */
 function detailSeasons(){return (hist().seasons||[]).filter(function(x){return DETAIL&&DETAIL[x.s];});}
+var PASTG={};
+function pastReg(sea,g,i){if(!g||!g.box||!((g.box.b||[]).length||(g.box.o||[]).length||g.tt)||!g.m)return '';var y=Number(String(sea).slice(0,4))+(g.m<8?1:0),id='p'+String(sea).replace(/\D/g,'')+'-'+i;
+  PASTG[id]=Object.assign({},g,{id:id,past:true,date:y+'-'+(g.m<10?'0':'')+g.m+'-'+(g.d<10?'0':'')+g.d,time:'',event:g.t===2?'IHSA Playoffs':''});return id;}
 function viewSeason(){
   var P=REC.program||{},x=seasonRow(SEL);if(!x)return viewRecords();
   if(!DETAIL){if(!DETAIL_REQ){DETAIL_REQ=fetch('data/seasons.json').then(function(r){return r.json();}).then(function(j){DETAIL=j;if(TAB==='season')render();}).catch(function(){DETAIL={};if(TAB==='season')render();});}
@@ -997,20 +1033,20 @@ function viewSeason(){
   var VD=(D.vids||[]).filter(function(v){return safeUrl(v.u);});
   if(VD.length)h+='<div><div class="sechead"><h2>Videos</h2></div><div style="display:flex;flex-wrap:wrap;gap:8px">'+VD.map(function(v){return '<a class="watch-btn replay" href="'+esc(safeUrl(v.u))+'" target="_blank" rel="noopener" style="display:inline-flex">'+esc(v.t)+'</a>';}).join('')+'</div></div>';
   var ps=(D.players||[]).filter(function(p){return p.pts>0;}).sort(function(a,b){return b.pts-a.pts;});
-  var hasReb=ps.some(function(p){return p.reb!=null;}),hasAst=ps.some(function(p){return p.ast!=null;}),hasNo=ps.some(function(p){return p.no;});
+  var hasReb=ps.some(function(p){return p.reb!=null;}),hasAst=ps.some(function(p){return p.ast!=null;}),hasNo=ps.some(function(p){return p.no;}),hasFG=ps.some(function(p){return p.fga!=null;}),hasP3A=ps.some(function(p){return p.p3a!=null;}),hasStl=ps.some(function(p){return p.stl!=null;});
   var RO=D.roster||[];
   if(RO.length){var rN=RO.some(function(p){return p.no;}),rP=RO.some(function(p){return p.pos;}),rH=RO.some(function(p){return p.ht;}),CO=[['Head Coach',x.coach]].concat(D.coaches||[]),nc=1+(rN?1:0)+(rP?1:0)+(rH?1:0)+1;
     h+='<div style="max-width:760px"><div class="sechead"><h2>Varsity Roster</h2><p class="note">'+RO.length+' players · from '+(D.rsrc==='snap'?'Beecher Athletics (Snap)':'MaxPreps')+'</p></div><div class="panel tscroll"><table><thead><tr>'+(rN?'<th class="l">#</th>':'')+'<th class="l">Player</th>'+(rP?'<th class="l">Pos</th>':'')+(rH?'<th class="l">Ht</th>':'')+'<th class="l">Class</th></tr></thead><tbody>'+
     RO.map(function(p){return '<tr>'+(rN?'<td class="l seed">'+esc(p.no||'')+'</td>':'')+'<td class="l team">'+hlink(p.name)+'</td>'+(rP?'<td class="l">'+esc(p.pos||'')+'</td>':'')+(rH?'<td class="l">'+esc(p.ht||'')+'</td>':'')+'<td class="l">'+esc({Sr:'Senior',Jr:'Junior',So:'Sophomore',Fr:'Freshman'}[p.yr]||p.yr||'')+'</td></tr>';}).join('')+
     CO.map(function(c,i){return '<tr><td class="l team" colspan="'+(nc-1)+'">'+esc(c[1])+'</td><td class="l note">'+esc(c[0])+'</td></tr>';}).join('')+'</tbody></table></div></div>';}
   else if(D.src==='maxpreps'&&!ps.length)h+='<div><div class="sechead"><h2>Roster</h2></div><div class="panel empty"><p class="note">No roster on file for this season.</p></div></div>';
-  if(ps.length||D.src!=='maxpreps')h+='<div><div class="sechead"><h2>Player Stats</h2><p class="note">Players who scored</p></div>'+(ps.length?'<div class="panel tscroll"><table><thead><tr>'+(hasNo?'<th class="l">#</th>':'')+'<th class="l">Player</th><th>G</th><th>Pts</th><th>PPG</th><th>3PM</th><th>FT</th><th>FT%</th>'+(hasReb?'<th>Reb</th>':'')+(hasAst?'<th>Ast</th>':'')+'</tr></thead><tbody>'+
-    ps.map(function(p){return '<tr'+(isActive(p.name)?' class="me"':'')+'>'+(hasNo?'<td class="l seed">'+esc(p.no)+'</td>':'')+'<td class="l team">'+hlink(p.name)+(p.yr?' <span class="note">'+esc(p.yr)+'.</span>':'')+'</td><td>'+p.g+'</td><td><b>'+p.pts+'</b></td><td>'+(p.g?(p.pts/p.g).toFixed(1):'—')+'</td><td>'+p.p3+'</td><td>'+p.ftm+'-'+p.fta+'</td><td>'+pct(p.ftm,p.fta)+'</td>'+(hasReb?'<td>'+(p.reb!=null?p.reb:'—')+'</td>':'')+(hasAst?'<td>'+(p.ast!=null?p.ast:'—')+'</td>':'')+'</tr>';}).join('')+'</tbody></table></div>':'<div class="panel empty"><p class="note">No player stats on file for this season.</p></div>')+'</div>';
+  if(ps.length||D.src!=='maxpreps')h+='<div><div class="sechead"><h2>Player Stats</h2><p class="note">Players who scored'+(D.statNote?' · '+esc(D.statNote):'')+'</p></div>'+(ps.length?'<div class="panel tscroll"><table><thead><tr>'+(hasNo?'<th class="l">#</th>':'')+'<th class="l">Player</th><th>G</th><th>Pts</th><th>PPG</th>'+(hasFG?'<th>FG</th><th>FG%</th>':'')+'<th>3PM</th>'+(hasP3A?'<th>3PA</th><th>3P%</th>':'')+'<th>FT</th><th>FT%</th>'+(hasReb?'<th>Reb</th>':'')+(hasAst?'<th>Ast</th>':'')+(hasStl?'<th>Stl</th>':'')+'</tr></thead><tbody>'+
+    ps.map(function(p){return '<tr'+(isActive(p.name)?' class="me"':'')+'>'+(hasNo?'<td class="l seed">'+esc(p.no)+'</td>':'')+'<td class="l team">'+hlink(p.name)+(p.yr?' <span class="note">'+esc(p.yr)+'.</span>':'')+'</td><td>'+p.g+'</td><td><b>'+p.pts+'</b></td><td>'+(p.g?(p.pts/p.g).toFixed(1):'—')+'</td>'+(hasFG?(p.fga!=null?'<td>'+p.fgm+'-'+p.fga+'</td><td>'+pct(p.fgm,p.fga)+'</td>':'<td>—</td><td>—</td>'):'')+'<td>'+p.p3+'</td>'+(hasP3A?(p.p3a!=null?'<td>'+p.p3a+'</td><td>'+pct(p.p3,p.p3a)+'</td>':'<td>—</td><td>—</td>'):'')+'<td>'+p.ftm+'-'+p.fta+'</td><td>'+pct(p.ftm,p.fta)+'</td>'+(hasReb?'<td>'+(p.reb!=null?p.reb:'—')+'</td>':'')+(hasAst?'<td>'+(p.ast!=null?p.ast:'—')+'</td>':'')+(hasStl?'<td>'+(p.stl!=null?p.stl:'—')+'</td>':'')+'</tr>';}).join('')+'</tbody></table></div>':'<div class="panel empty"><p class="note">No player stats on file for this season.</p></div>')+'</div>';
   var TT={1:'Conference',2:'IHSA Playoffs',3:'Tournament'};
   var gw=gs.filter(function(g){return n(g.bs)>n(g.os);}).length,gl=gs.length-gw,gap=D.src==='maxpreps'&&(gw!==x.w||gl!==x.l);
   h+='<div><div class="sechead"><h2>Games</h2><p class="note">'+(gs.length?gs.length+' games on file'+(D.src==='maxpreps'?' · from MaxPreps'+(D.gsnap?' and Beecher Athletics':''):''):'')+'</p></div>'+(gap?'<p class="note" style="margin:-4px 0 8px">Results on file add up to '+gw+'–'+gl+'. The IHSA record is '+x.w+'–'+x.l+(gw<=x.w&&gl<=x.l?', so some games are missing':', so the two don’t fully match')+'.</p>':'')+(gs.length?'<div class="panel tscroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th><th class="l">Notes</th></tr></thead><tbody>'+
-    gs.map(function(g){var w=n(g.bs)>n(g.os),A=w?['Beecher',g.bs]:[g.opp,g.os],B=w?[g.opp,g.os]:['Beecher',g.bs];var note=[g.note,TT[g.t]].filter(function(v){return v&&!/varsity game only/i.test(v);});
-      return '<tr><td class="l">'+(g.m?MON[g.m-1]+' '+g.d:'—')+'</td><td class="l team"><span class="tcell">'+logo(g.opp,'sm')+'<span>'+(g.ha==='A'?'@ ':g.ha==='H'?'vs ':'')+esc(g.opp)+'</span></span></td><td class="l"><span class="pill '+(w?'win':'loss')+'" style="margin-right:6px">'+(w?'W':'L')+'</span>'+esc(A[0])+' '+A[1]+', '+esc(B[0])+' '+B[1]+(g.ot?' ('+(g.ot>1?g.ot:'')+'OT)':'')+'</td><td class="l note">'+esc(note.join(' · '))+(safeUrl(g.v)?(note.length?' ':'')+'<a class="watch-btn replay sm" href="'+esc(safeUrl(g.v))+'" style="display:inline-flex;vertical-align:middle" target="_blank" rel="noopener" aria-label="Watch game video">Video</a>':'')+'</td></tr>';}).join('')+'</tbody></table></div>':'<div class="panel empty"><p class="note">Game-by-game results aren’t on file for this season.</p></div>')+'</div>';
+    gs.map(function(g,gi){var w=n(g.bs)>n(g.os),A=w?['Beecher',g.bs]:[g.opp,g.os],B=w?[g.opp,g.os]:['Beecher',g.bs];var note=[g.note,TT[g.t]].filter(function(v){return v&&!/varsity game only/i.test(v);});var pid=pastReg(SEL,g,gi);
+      return '<tr><td class="l">'+(g.m?MON[g.m-1]+' '+g.d:'—')+'</td><td class="l team"><span class="tcell">'+logo(g.opp,'sm')+'<span>'+(g.ha==='A'?'@ ':g.ha==='H'?'vs ':'')+esc(g.opp)+'</span></span></td><td class="l"><span class="pill '+(w?'win':'loss')+'" style="margin-right:6px">'+(w?'W':'L')+'</span>'+esc(A[0])+' '+A[1]+', '+esc(B[0])+' '+B[1]+(g.ot?' ('+(g.ot>1?g.ot:'')+'OT)':'')+'</td><td class="l note">'+esc(note.join(' · '))+(pid?(note.length?' ':'')+'<button class="box-btn" data-box="'+esc(pid)+'" style="vertical-align:middle">Box</button>':'')+(safeUrl(g.v)?(note.length||pid?' ':'')+'<a class="watch-btn replay sm" href="'+esc(safeUrl(g.v))+'" style="display:inline-flex;vertical-align:middle" target="_blank" rel="noopener" aria-label="Watch game video">Video</a>':'')+'</td></tr>';}).join('')+'</tbody></table></div>':'<div class="panel empty"><p class="note">Game-by-game results aren’t on file for this season.</p></div>')+'</div>';
   return h+'</div>';
 }
 
@@ -1232,26 +1268,26 @@ function boxTeamStats(g,order,name){var B=g.box||{},T=g.ts||{};
     rows.map(function(r){return '<tr><td class="l">'+r[0]+'</td>'+order.map(function(s){return '<td>'+r[1](s)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';}
 function hasStats(p){return ['pts','fga','fta','p3a','reb','ast','stl'].some(function(k){return n(p[k])>0;});}
 function showBox(id){
-  var g=G.concat(JG).filter(function(x){return x.id===id;})[0];if(!g||!isFinal(g))return;var BN=g.jv?'Beecher JV':'Beecher';
+  var g=G.concat(JG).filter(function(x){return x.id===id;})[0]||PASTG[id];if(!g||!isFinal(g))return;var BN=g.jv?'Beecher JV':'Beecher';
   var bw=won(g),order=bw?['b','o']:['o','b'],name={b:BN,o:g.opp},score={b:g.bs,o:g.os};
   function tbl(side){var rows=(g.box&&g.box[side])||[];var ext=rows.some(function(p){return p.fga!=null;});
-    var t={fgm:0,fga:0,p3:0,p3a:0,ftm:0,fta:0,pts:0,reb:0,ast:0,stl:0};rows.forEach(function(p){for(var k in t)t[k]+=n(p[k]);});
+    var t={fgm:0,fga:0,p3:0,p3a:0,ftm:0,fta:0,pts:0,reb:0,ast:0,stl:0};rows.forEach(function(p){for(var k in t)t[k]+=n(p[k]);});if(g.tt&&g.tt[side]){var TT2=g.tt[side];for(var k2 in TT2)t[k2]=TT2[k2];t.pts=n(score[side]);}
     var head=ext?'<th>FG</th><th>3PT</th><th>FT</th><th>REB</th><th>AST</th><th>STL</th><th>PTS</th>':'<th>3PM</th><th>FT</th><th>Pts</th>';
     function cells(p){return ext?'<td>'+(p.fga!=null?n(p.fgm)+'-'+n(p.fga):'—')+'</td><td>'+(p.p3a!=null?n(p.p3)+'-'+n(p.p3a):n(p.p3))+'</td><td>'+n(p.ftm)+'-'+n(p.fta)+'</td><td>'+(p.reb!=null?n(p.reb):'—')+'</td><td>'+(p.ast!=null?n(p.ast):'—')+'</td><td>'+(p.stl!=null?n(p.stl):'—')+'</td><td><b>'+n(p.pts)+'</b></td>'
       :'<td>'+n(p.p3)+'</td><td>'+n(p.ftm)+'-'+n(p.fta)+'</td><td><b>'+n(p.pts)+'</b></td>';}
     return '<div'+(ext?' class="bx-wide"':'')+'><div class="bx-h">'+logo(name[side])+'<b>'+esc(name[side])+'</b><span class="sc num">'+n(score[side])+'</span></div>'+
       (rows.length?'<div class="tscroll"><table><thead><tr><th class="l">#</th><th class="l">Player</th>'+head+'</tr></thead><tbody>'+
-      rows.filter(hasStats).map(function(p){return '<tr><td class="l">'+esc(p.no||'')+'</td><td class="l team">'+(side==='b'&&!g.jv?plink(p.n):esc(p.n))+'</td>'+cells(p)+'</tr>';}).join('')+
-      '<tr class="tot"><td></td><td class="l">Totals</td>'+cells(t)+'</tr></tbody></table></div>'+(ext?'<p class="note" style="margin-top:6px;font-size:12.5px">FG = all field goals made-attempted. Shooting, rebounds, assists and steals from Hudl.</p>':''):'<p class="note">No player stats.</p>')+'</div>';}
+      rows.filter(hasStats).map(function(p){return '<tr><td class="l">'+esc(p.no||'')+'</td><td class="l team">'+(side==='b'&&!g.jv?(g.past?hlink(p.n):plink(p.n)):esc(p.n))+'</td>'+cells(p)+'</tr>';}).join('')+
+      '<tr class="tot"><td></td><td class="l">Totals</td>'+cells(t)+'</tr></tbody></table></div>'+(ext?'<p class="note" style="margin-top:6px;font-size:12.5px">FG = all field goals made-attempted. Shooting, rebounds, assists and steals from '+(g.bsrc?esc(g.bsrc):'Hudl')+'.</p>':''):(g.tt&&g.tt[side]?'<p class="note">Team totals only. See team stats above.</p>':'<p class="note">No player stats.</p>'))+'</div>';}
   var q='';if(g.q&&((g.q.b||[]).length||(g.q.o||[]).length)){var len=Math.max((g.q.b||[]).length,(g.q.o||[]).length);
     q='<div class="panel tscroll" style="margin-bottom:14px"><table><thead><tr><th class="l">Team</th>'+Array.apply(null,{length:len}).map(function(_,i){return '<th>'+(i<4?'Q'+(i+1):len>5?'OT'+(i-3):'OT')+'</th>';}).join('')+'<th>F</th></tr></thead><tbody>'+
     order.map(function(s){return '<tr><td class="l team">'+esc(name[s])+'</td>'+(g.q[s]||[]).map(function(v){return '<td>'+esc(v)+'</td>';}).join('')+'<td><b>'+n(score[s])+'</b></td></tr>';}).join('')+'</tbody></table></div>';}
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   var o=document.createElement('div');o.className='ovl';
-  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="box-h"><div class="modal-h"><div><h3>'+esc(dlabel(g))+', '+dparts(g).year+' · '+esc(g.time)+(g.event?' · '+esc(g.event):'')+'</h3>'+
+  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="box-h"><div class="modal-h"><div><h3>'+esc(dlabel(g))+', '+dparts(g).year+(g.time?' · '+esc(g.time):'')+(g.event?' · '+esc(g.event):'')+'</h3>'+
     '<h2 id="box-h" style="margin-top:6px">'+esc(name[order[0]])+' '+n(score[order[0]])+', '+esc(name[order[1]])+' '+n(score[order[1]])+'</h2><div style="margin-top:6px;display:flex;gap:6px"><span class="pill final">'+finalLabel(g)+'</span><span class="pill">'+esc(g.loc||haLabel(g))+'</span></div></div><button class="btn" id="box-close">Close</button></div>'+
     q+boxTeamStats(g,order,name)+'<div class="review"'+(['b','o'].some(function(sd){return ((g.box||{})[sd]||[]).some(function(p){return p.fga!=null;});})?' style="grid-template-columns:1fr"':'')+'>'+tbl('b')+tbl('o')+'</div>'+
-    (g.recap?'<div class="recap"><h3>Game Recap</h3>'+String(g.recap).split(/\n\n+/).map(function(x){return '<p>'+esc(x)+'</p>';}).join('')+'<p class="note">AI-written summary based on the Hudl box score.</p></div>':'')+
+    (g.recap?'<div class="recap"><h3>Game Recap</h3>'+String(g.recap).split(/\n\n+/).map(function(x){return '<p>'+esc(x)+'</p>';}).join('')+'<p class="note">AI-written summary based on the '+(g.bsrc?esc(g.bsrc)+' box score':'scorebook')+'.</p></div>':'')+
     (g.news&&g.news.length?'<div class="recap"><h3>In the News</h3><ul class="news-l">'+g.news.map(function(x){return '<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.t)+' ↗</a><span class="note"> · '+esc(x.src)+'</span></li>';}).join('')+'</ul></div>':'')+'</div>';
   document.body.appendChild(o);
   function close(){o.remove();document.removeEventListener('keydown',k);}
@@ -1410,7 +1446,8 @@ function render(){addAreaTab();
 function setTab(t){TAB=t;try{history.replaceState(null,'','#'+(t==='season'?'season-'+SEL:t==='records'&&RSUB!=='records'?'records-'+RSUB:t));}catch(e){}render();var wt=t==='warkins'&&document.getElementById('wk-top');if(wt)wt.scrollIntoView({block:'start'});else window.scrollTo(0,0);}
 function openSeason(k){document.querySelectorAll('.ovl').forEach(function(x){x.remove();});SEL=k;setTab('season');}
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-xf],[data-tab],[data-box],[data-sort],[data-season],[data-rsub],[data-player],[data-alum],[data-preview]');if(!el)return;
+  var el=e.target.closest('[data-statsea],[data-xf],[data-tab],[data-box],[data-sort],[data-season],[data-rsub],[data-player],[data-alum],[data-preview]');if(!el)return;
+  if(el.hasAttribute('data-statsea')){STATSEA=el.getAttribute('data-statsea');render();return;}
   if(el.dataset.player){showPlayer(el.dataset.player);return;}
   if(el.dataset.alum){showAlum(el.dataset.alum);return;}
   if(el.dataset.preview){showPreview(el.dataset.preview);return;}
