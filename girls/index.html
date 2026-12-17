@@ -213,6 +213,7 @@ h3{font-family:var(--label);font-weight:600;font-size:15px;letter-spacing:.1em;t
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 16px}
 .grid2>*{min-width:0}
 .tscroll{overflow-x:auto}
+.sv-sec:not(.open)>:not(.sechead){display:none}.sv-h{cursor:pointer;user-select:none;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface)}.sv-h h2::after{content:" ▸";font-size:.7em;color:var(--orange)}.sv-sec.open .sv-h h2::after{content:" ▾"}
 .sbar{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin-bottom:10px;-webkit-overflow-scrolling:touch}.sbar .btn{white-space:nowrap;padding:6px 12px;flex:0 0 auto}.sbar .btn.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
@@ -809,7 +810,12 @@ function pastStats(k){var D=(DETAIL||{})[k]||{},gs=(D.games||[]).filter(function
       if(f==='fgp')return '<td>'+pct(tot('fgm'),tot('fga'))+'</td>';if(f==='p3p')return '<td>'+pct(tot('p3'),tot('p3a'))+'</td>';if(f==='ftp')return '<td>'+pct(tot('ftm'),tot('fta'))+'</td>';return '<td>'+tot(f)+'</td>';}).join('')+'</tr></tbody></table></div></div>'+
     '<div><button class="btn" data-season="'+esc(k)+'">Full '+esc(k)+' season page ›</button></div></div>';
   return h;}
-function viewStats(){if(STATSEA&&DETAIL&&DETAIL[STATSEA]&&seasonRow(STATSEA)){SEL=STATSEA;return statBar()+viewSeason();}return statBar()+viewStatsCur();}
+/* on the Stats bar's season page, roster / player stats / games are collapsible sections that start closed (Nathan 12/17) */
+var SVOPEN={};
+function svWrap(h){[['ro','<div style="max-width:760px"><div class="sechead"><h2>Varsity Roster</h2>'],['ro','<div><div class="sechead"><h2>Roster</h2>'],['ps','<div><div class="sechead"><h2>Player Stats</h2>'],['gm','<div><div class="sechead"><h2>Games</h2>']].forEach(function(x){
+    var i=h.indexOf(x[1]);if(i<0)return;var m=/^<div( style="[^"]*")?><div class="sechead">/.exec(x[1]);
+    h=h.slice(0,i)+'<div'+(m[1]||'')+' class="sv-sec'+(SVOPEN[STATSEA+x[0]]?' open':'')+'"><div class="sechead sv-h" data-svh="'+x[0]+'" role="button" tabindex="0" aria-expanded="'+!!SVOPEN[STATSEA+x[0]]+'">'+h.slice(i+m[0].length);});return h;}
+function viewStats(){if(STATSEA&&DETAIL&&DETAIL[STATSEA]&&seasonRow(STATSEA)){SEL=STATSEA;return statBar()+svWrap(viewSeason());}return statBar()+viewStatsCur();}
 function viewStatsCur(){
   var ps=playerStats().filter(function(p){return p.pts>0;}),b=teamStats('b'),o=teamStats('o');
   if(!b.gp)return '<div class="panel empty"><b>Stats start with the first final</b><p class="note">Team and player stats fill in as box scores are added.</p></div>';
@@ -1501,7 +1507,8 @@ function render(){
 function setTab(t){if(t==='stats'&&TAB!=='stats')statSort={key:'no',dir:1};TAB=t;try{history.replaceState(null,'','#'+(t==='season'?'season-'+SEL:t==='records'&&RSUB!=='records'?'records-'+RSUB:t));}catch(e){}render();var pt=t==='peotone'&&document.getElementById('pw-top');if(pt)pt.scrollIntoView({block:'start'});else window.scrollTo(0,0);}
 function openSeason(k){document.querySelectorAll('.ovl').forEach(function(x){x.remove();});SEL=k;setTab('season');}
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-statsea],[data-tab],[data-box],[data-sort],[data-tsort],[data-season],[data-rsub],[data-player],[data-alum],[data-preview]');if(!el)return;
+  var el=e.target.closest('[data-svh],[data-statsea],[data-tab],[data-box],[data-sort],[data-tsort],[data-season],[data-rsub],[data-player],[data-alum],[data-preview]');if(!el)return;
+  if(el.hasAttribute('data-svh')){var sk=STATSEA+el.getAttribute('data-svh');SVOPEN[sk]=!SVOPEN[sk];render();return;}
   if(el.hasAttribute('data-statsea')){STATSEA=el.getAttribute('data-statsea');render();return;}
   if(el.dataset.player){showPlayer(el.dataset.player);return;}
   if(el.dataset.alum){showAlum(el.dataset.alum);return;}
@@ -1514,7 +1521,7 @@ document.addEventListener('click',function(e){
   if(el.dataset.sort){var k=el.dataset.sort;statSort=statSort.key===k?{key:k,dir:-statSort.dir}:{key:k,dir:(k==='name'||k==='no')?1:-1};render();}
 });
 function fromHash(){var h=(location.hash||'').replace('#','');var rs=/^records-(seasons|honors|alumni|fc|ind)$/.exec(h);if(rs){RSUB=rs[1];TAB='records';return;}if(h==='records')RSUB='records';var m=/^season-(\d{4}-\d\d)$/.exec(h);if(m&&seasonRow(m[1])){SEL=m[1];TAB='season';return;}TAB=(h==='peotone'||TABS.some(function(t){return t[0]===h;}))?h:'schedule';}
-document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.season){e.target.click();}});
+document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.dataset&&(e.target.dataset.season||e.target.dataset.svh)){e.target.click();}});
 window.addEventListener('hashchange',function(){fromHash();render();});
 addAreaTab();fromHash();render();
 loadDetail(function(){if(TAB==='records'||TAB==='season'||TAB==='schedule')render();});
