@@ -1224,7 +1224,7 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
     '<div class="pl-bar">'+bar.map(function(c){return '<div><b class="num">'+c[0]+'</b><span>'+c[1]+'</span></div>';}).join('')+'</div>'+
     '<h3 style="margin:16px 0 8px">Career stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th><th>GP</th><th>PTS</th><th>PPG</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>REB</th><th>AST</th><th>STL</th></tr></thead><tbody>'+body+
     '<tr class="tot"><td class="l">Career</td><td>'+T.g+'</td><td>'+T.pts+'</td><td>'+(T.g?one(T.pts/T.g):'—')+'</td><td>'+(has.fga?T.fgm+'-'+T.fga:'—')+'</td><td>'+(T.fga?pct(T.fgm,T.fga):'—')+'</td><td>'+(T.p3a&&T.p3m===T.p3?T.p3+'-'+T.p3a:T.p3)+'</td><td>'+(T.p3a?pct(T.p3m,T.p3a):'—')+'</td><td>'+T.ftm+'-'+T.fta+'</td><td>'+pct(T.ftm,T.fta)+'</td><td>'+(has.reb?T.reb:'—')+'</td><td>'+(has.ast?T.ast:'—')+'</td><td>'+(has.stl?T.stl:'—')+'</td></tr></tbody></table></div>'+
-    '<p class="note" style="margin-top:6px;font-size:12.5px">Seasons with full box scores (Hudl). Tap a season to open it.</p></div>';
+    '<p class="note" style="margin-top:6px;font-size:12.5px">Seasons with Hudl box scores. Tap a season to open it.</p></div>';
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});document.body.appendChild(o);
   function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(e.key==='Escape')close();}
   document.addEventListener('keydown',kd);o.addEventListener('click',function(e){if(e.target===o||e.target.id==='al-close')close();});$('al-close').focus();}
