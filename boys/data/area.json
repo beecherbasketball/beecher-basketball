@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-16T21:32:00-06:00",
+ "updated": "2026-12-17T09:15:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -157,26 +157,6 @@
  ],
  "sched": [
   {
-   "date": "2026-12-15",
-   "games": [
-    {
-     "a": "Lisle",
-     "b": "Manteno",
-     "time": "7:00 PM"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "games": [
-    {
-     "a": "Orion",
-     "b": "Erie-Prophetstown",
-     "time": "7:00 PM"
-    }
-   ]
-  },
-  {
    "date": "2026-12-17",
    "games": [
     {
@@ -185,13 +165,18 @@
      "time": "4:30 PM"
     },
     {
-     "a": "Donovan",
-     "b": "Herscher",
-     "time": "5:45 PM"
+     "a": "Tri-Point",
+     "b": "Hope Christian Academy",
+     "time": "5:00 PM"
     },
     {
      "a": "Iroquois West",
      "b": "St. Thomas More",
+     "time": "5:45 PM"
+    },
+    {
+     "a": "Donovan",
+     "b": "Herscher",
      "time": "5:45 PM"
     },
     {
@@ -210,13 +195,13 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Watseka",
-     "b": "St. Thomas More",
+     "a": "Donovan",
+     "b": "Milford",
      "time": "8:15 PM"
     },
     {
-     "a": "Donovan",
-     "b": "Milford",
+     "a": "Watseka",
+     "b": "St. Thomas More",
      "time": "8:15 PM"
     }
    ]
@@ -230,13 +215,13 @@
      "time": "4:30 PM"
     },
     {
-     "a": "Midland",
-     "b": "Dwight",
+     "a": "Iroquois West",
+     "b": "Chrisman",
      "time": "5:30 PM"
     },
     {
-     "a": "Iroquois West",
-     "b": "Chrisman",
+     "a": "Midland",
+     "b": "Dwight",
      "time": "5:30 PM"
     },
     {
@@ -255,8 +240,8 @@
      "time": "6:30 PM"
     },
     {
-     "a": "Reed-Custer",
-     "b": "Manteno",
+     "a": "Iroquois West",
+     "b": "Watseka",
      "time": "7:00 PM"
     },
     {
@@ -270,18 +255,18 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Iroquois West",
-     "b": "Watseka",
-     "time": "7:00 PM"
-    },
-    {
      "a": "IC Catholic Prep",
      "b": "Niles Notre Dame",
      "time": "7:00 PM"
     },
     {
-     "a": "Prairie Central",
-     "b": "Pontiac",
+     "a": "Seneca",
+     "b": "Putnam County",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Reed-Custer",
+     "b": "Manteno",
      "time": "7:00 PM"
     },
     {
@@ -290,8 +275,8 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Seneca",
-     "b": "Putnam County",
+     "a": "Prairie Central",
+     "b": "Pontiac",
      "time": "7:00 PM"
     },
     {
@@ -338,12 +323,52 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
-    "a": "Orion",
-    "b": "Erie-Prophetstown",
+    "a": "Cissna Park",
+    "b": "Bishop McNamara",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Tri-Point",
+    "b": "Hope Christian Academy",
+    "time": "5:00 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "St. Thomas More",
+    "time": "5:45 PM"
+   },
+   {
+    "a": "Donovan",
+    "b": "Herscher",
+    "time": "5:45 PM"
+   },
+   {
+    "a": "Winnebago",
+    "b": "Dakota",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "La Salette Academy",
+    "b": "Clifton Central",
     "time": "7:00 PM"
+   },
+   {
+    "a": "St. Anne",
+    "b": "Bishop McNamara",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Donovan",
+    "b": "Milford",
+    "time": "8:15 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "St. Thomas More",
+    "time": "8:15 PM"
    }
   ]
  }

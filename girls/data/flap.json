@@ -1,51 +1,61 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T06:08:00-06:00",
- "days": [
-  {
-   "date": "2026-12-16",
-   "games": [
-    {
-     "a": "Homewood-Flossmoor",
-     "as": 66,
-     "b": "Bradley-Bourbonnais",
-     "bs": 33,
-     "ot": false
-    },
-    {
-     "a": "Peotone",
-     "as": 50,
-     "b": "Clifton Central",
-     "bs": 38,
-     "ot": false
-    },
-    {
-     "a": "Gardner-South Wilmington",
-     "as": 45,
-     "b": "South Newton",
-     "bs": 24,
-     "ot": false
-    },
-    {
-     "a": "Wilmington",
-     "as": 41,
-     "b": "Iroquois West",
-     "bs": 32,
-     "ot": false
-    },
-    {
-     "a": "Herscher",
-     "as": 40,
-     "b": "Hoopeston",
-     "bs": 21,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-17T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-16",
-  "games": []
+  "date": "2026-12-17",
+  "games": [
+   {
+    "a": "Grant Park",
+    "b": "Tri-Point",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Henry-Senachwine",
+    "b": "Dwight",
+    "time": "6:00 PM"
+   },
+   {
+    "a": "St. Anne/Donovan",
+    "b": "Westville",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Andrew",
+    "b": "Lincoln-Way Central",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Grace Christian Academy",
+    "b": "Clifton Central",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Cissna Park",
+    "b": "BHRA (CO-OP)",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Lisle",
+    "b": "Herscher",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "Oakwood",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Reed-Custer",
+    "b": "Somonauk/Leland",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Coal City",
+    "b": "Prairie Central",
+    "time": "7:00 PM"
+   }
+  ]
  }
 }

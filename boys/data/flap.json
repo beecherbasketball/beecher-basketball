@@ -1,31 +1,62 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-16T21:32:00-06:00",
- "days": [
-  {
-   "date": "2026-12-16",
-   "games": [
-    {
-     "a": "Beecher Girls",
-     "as": 52,
-     "b": "Manteno",
-     "bs": 40,
-     "xb": true,
-     "ot": false
-    },
-    {
-     "a": "Wilmington",
-     "as": 56,
-     "b": "Momence",
-     "bs": 41,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-17T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-16",
-  "games": []
+  "date": "2026-12-17",
+  "games": [
+   {
+    "a": "Cissna Park",
+    "b": "Bishop McNamara",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Tri-Point",
+    "b": "Hope Christian Academy",
+    "time": "5:00 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "St. Thomas More",
+    "time": "5:45 PM"
+   },
+   {
+    "a": "Donovan",
+    "b": "Herscher",
+    "time": "5:45 PM"
+   },
+   {
+    "a": "Winnebago",
+    "b": "Dakota",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "La Salette Academy",
+    "b": "Clifton Central",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "St. Anne",
+    "b": "Bishop McNamara",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Donovan",
+    "b": "Milford",
+    "time": "8:15 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "St. Thomas More",
+    "time": "8:15 PM"
+   },
+   {
+    "a": "Illinois Lutheran",
+    "b": "Beecher Girls",
+    "time": "5:30 PM",
+    "xb": true
+   }
+  ]
  }
 }

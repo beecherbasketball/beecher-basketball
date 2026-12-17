@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-17T06:08:00-06:00",
+ "updated": "2026-12-17T09:15:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -179,26 +179,6 @@
  ],
  "sched": [
   {
-   "date": "2026-12-15",
-   "games": [
-    {
-     "a": "Andrew",
-     "b": "Stagg",
-     "time": "6:00 PM"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "games": [
-    {
-     "a": "Hillcrest",
-     "b": "Bishop McNamara",
-     "time": "7:00 PM"
-    }
-   ]
-  },
-  {
    "date": "2026-12-17",
    "games": [
     {
@@ -212,13 +192,13 @@
      "time": "6:00 PM"
     },
     {
-     "a": "Andrew",
-     "b": "Lincoln-Way Central",
+     "a": "St. Anne/Donovan",
+     "b": "Westville",
      "time": "6:30 PM"
     },
     {
-     "a": "St. Anne/Donovan",
-     "b": "Westville",
+     "a": "Andrew",
+     "b": "Lincoln-Way Central",
      "time": "6:30 PM"
     },
     {
@@ -232,23 +212,23 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Watseka",
-     "b": "Oakwood",
-     "time": "7:00 PM"
-    },
-    {
      "a": "Lisle",
      "b": "Herscher",
      "time": "7:00 PM"
     },
     {
-     "a": "Coal City",
-     "b": "Prairie Central",
+     "a": "Watseka",
+     "b": "Oakwood",
      "time": "7:00 PM"
     },
     {
      "a": "Reed-Custer",
      "b": "Somonauk/Leland",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Coal City",
+     "b": "Prairie Central",
      "time": "7:00 PM"
     }
    ]
@@ -295,11 +275,56 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
-    "a": "Hillcrest",
-    "b": "Bishop McNamara",
+    "a": "Grant Park",
+    "b": "Tri-Point",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Henry-Senachwine",
+    "b": "Dwight",
+    "time": "6:00 PM"
+   },
+   {
+    "a": "St. Anne/Donovan",
+    "b": "Westville",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Andrew",
+    "b": "Lincoln-Way Central",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Grace Christian Academy",
+    "b": "Clifton Central",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Cissna Park",
+    "b": "BHRA (CO-OP)",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Lisle",
+    "b": "Herscher",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "Oakwood",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Reed-Custer",
+    "b": "Somonauk/Leland",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Coal City",
+    "b": "Prairie Central",
     "time": "7:00 PM"
    }
   ]
