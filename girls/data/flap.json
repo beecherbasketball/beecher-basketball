@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-16T20:33:00-06:00",
+ "updated": "2026-12-16T21:32:00-06:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -32,22 +32,6 @@
  ],
  "upcoming": {
   "date": "2026-12-16",
-  "games": [
-   {
-    "a": "Hoopeston",
-    "b": "Herscher",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Iroquois West",
-    "b": "Wilmington",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Hillcrest",
-    "b": "Bishop McNamara",
-    "time": "7:00 PM"
-   }
-  ]
+  "games": []
  }
 }
