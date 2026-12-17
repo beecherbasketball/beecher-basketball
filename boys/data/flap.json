@@ -1,8 +1,23 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T09:15:00-06:00",
- "days": [],
+ "updated": "2026-12-17T17:36:44-06:00",
+ "days": [
+  {
+   "date": "2026-12-17",
+   "games": [
+    {
+     "a": "Beecher Girls",
+     "as": 7,
+     "b": "Illinois Lutheran",
+     "bs": 0,
+     "xb": true,
+     "live": true,
+     "clock": "Q1 6:05"
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-17",
   "games": [
@@ -50,12 +65,6 @@
     "a": "Watseka",
     "b": "St. Thomas More",
     "time": "8:15 PM"
-   },
-   {
-    "a": "Illinois Lutheran",
-    "b": "Beecher Girls",
-    "time": "5:30 PM",
-    "xb": true
    }
   ]
  }
