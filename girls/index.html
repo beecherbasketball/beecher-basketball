@@ -3,7 +3,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Beecher Girls Basketball</title>
-<meta name="claude:search" content="A high school girls basketball team site with a black and orange theme. Fans check the schedule, box scores, game previews, player stats, roster, area scores and conference standings, and open scouting cards for opponents. Similar to a team page on a sports scores app.">
+<meta name="claude:search" content="A high school girls basketball team site with a black and orange theme. Fans check the schedule, box scores, game previews, player stats, roster, area scores and conference standings, and open team profile cards for opponents. Similar to a team page on a sports scores app.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=Kaushan+Script&display=swap">
 <style id="splash-style">
@@ -1070,7 +1070,7 @@ function showRVCTeam(name){
   var url=safeUrl(D.url);
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   var o=document.createElement('div');o.className='ovl';
-  o.innerHTML='<div class="modal tm" role="dialog" aria-modal="true" aria-labelledby="rt-h"><div class="tm-hero"><div class="pv-top"><span class="pv-eye">'+(isBch(name)?'Bobcats':'Scouting report')+'</span><button class="pv-x" id="rt-close" aria-label="Close">✕</button></div><div class="tm-id">'+logo(name,'pv-lg')+'<div><h2 id="rt-h" class="tm-name"><span>'+esc(name)+'</span></h2>'+((clTag(name)+enrTag(name))?'<h3 style="margin-top:8px">'+(clTag(name)+enrTag(name)).replace(/^ · /,'')+'</h3>':'')+'</div></div></div>'+
+  o.innerHTML='<div class="modal tm" role="dialog" aria-modal="true" aria-labelledby="rt-h"><div class="tm-hero"><div class="pv-top"><span class="pv-eye">'+(isBch(name)?'Bobcats':'Team Profile')+'</span><button class="pv-x" id="rt-close" aria-label="Close">✕</button></div><div class="tm-id">'+logo(name,'pv-lg')+'<div><h2 id="rt-h" class="tm-name"><span>'+esc(name)+'</span></h2>'+((clTag(name)+enrTag(name))?'<h3 style="margin-top:8px">'+(clTag(name)+enrTag(name)).replace(/^ · /,'')+'</h3>':'')+'</div></div></div>'+
     tiles+mpTag(name)+smTag(name)+'<h3 style="margin:16px 0 8px">Game log</h3>'+(gs.length?'<div class="panel tscroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th></tr></thead><tbody>'+body+'</tbody></table></div>':'<div class="panel empty"><p class="note">No games on file yet.</p></div>')+
     stats+'<p class="note" style="margin-top:8px;font-size:12.5px">'+src+(url?' <a href="'+esc(url)+'" target="_blank" rel="noopener" style="color:var(--orange-ink)">Open on MaxPreps ↗</a>':'')+'</p></div>';
   document.body.appendChild(o);
@@ -1530,7 +1530,7 @@ setInterval(function(){if(!document.querySelector('.ovl'))render();},60000);
 </script>
 </body></html>
 
-<!--swipe--><style>#bbSw{position:fixed;left:0;top:50%;z-index:10002;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#000;border:2px solid #f26a1b;display:grid;place-items:center;transform:translateX(-60px);opacity:0;pointer-events:none}#bbSw svg{width:20px;height:20px;color:#f26a1b}#bbSw.go{background:#f26a1b}#bbSw.go svg{color:#000}</style>
+<script>/*team-link-guard: keeps Boys/Girls links working on claude.ai even if an app build is published*/(function(){if(/github\.io$/.test(location.hostname))return;var A="https://claude.ai/"+"artifact/",U={boys:A+"GpEruM3HTegj9HqyWsLtkx",girls:A+"Q1JxyCX6tYHBUrqiucjk8o"};document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;var m=/^\.\.\/(boys|girls)\/(#.*)?$/.exec(a.getAttribute("href")||"");if(!m)return;a.setAttribute("href",U[m[1]]+(m[2]||""));a.setAttribute("target","_top");a.removeAttribute("rel")},true)})();</script><!--swipe--><style>#bbSw{position:fixed;left:0;top:50%;z-index:10002;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#000;border:2px solid #f26a1b;display:grid;place-items:center;transform:translateX(-60px);opacity:0;pointer-events:none}#bbSw svg{width:20px;height:20px;color:#f26a1b}#bbSw.go{background:#f26a1b}#bbSw.go svg{color:#000}</style>
 <div id="bbSw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>{
 /* deep links from alerts: ?p=<game id> (or #preview-<id>) opens that preview; ?tab=<name> opens that tab */
