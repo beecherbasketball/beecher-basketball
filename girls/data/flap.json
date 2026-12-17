@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-16T21:32:00-06:00",
+ "updated": "2026-12-17T06:08:00-06:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -25,6 +25,20 @@
      "as": 45,
      "b": "South Newton",
      "bs": 24,
+     "ot": false
+    },
+    {
+     "a": "Wilmington",
+     "as": 41,
+     "b": "Iroquois West",
+     "bs": 32,
+     "ot": false
+    },
+    {
+     "a": "Herscher",
+     "as": 40,
+     "b": "Hoopeston",
+     "bs": 21,
      "ot": false
     }
    ]

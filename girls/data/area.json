@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-16T21:32:00-06:00",
+ "updated": "2026-12-17T06:08:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -155,6 +155,24 @@
      "bs": 24,
      "ot": false,
      "home": "Gardner-South Wilmington"
+    },
+    {
+     "a": "Wilmington",
+     "as": 41,
+     "b": "Iroquois West",
+     "bs": 32,
+     "ot": false,
+     "home": "Wilmington",
+     "neutral": true
+    },
+    {
+     "a": "Herscher",
+     "as": 40,
+     "b": "Hoopeston",
+     "bs": 21,
+     "ot": false,
+     "home": "Herscher",
+     "neutral": true
     }
    ]
   }
@@ -173,16 +191,6 @@
   {
    "date": "2026-12-16",
    "games": [
-    {
-     "a": "Hoopeston",
-     "b": "Herscher",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Iroquois West",
-     "b": "Wilmington",
-     "time": "7:00 PM"
-    },
     {
      "a": "Hillcrest",
      "b": "Bishop McNamara",
@@ -289,16 +297,6 @@
  "upcoming": {
   "date": "2026-12-16",
   "games": [
-   {
-    "a": "Hoopeston",
-    "b": "Herscher",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Iroquois West",
-    "b": "Wilmington",
-    "time": "7:00 PM"
-   },
    {
     "a": "Hillcrest",
     "b": "Bishop McNamara",
