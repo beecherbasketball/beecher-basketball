@@ -1476,7 +1476,7 @@ fromHash();render();
 setInterval(function(){if(!document.querySelector('.ovl'))render();},60000);
 })();
 </script>
-<!--swipe--><style>#bbSw{position:fixed;left:0;top:50%;z-index:10002;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#000;border:2px solid #f26a1b;display:grid;place-items:center;transform:translateX(-60px);opacity:0;pointer-events:none}#bbSw svg{width:20px;height:20px;color:#f26a1b}#bbSw.go{background:#f26a1b}#bbSw.go svg{color:#000}</style>
+<script>/*team-link-guard: keeps Boys/Girls links working on claude.ai even if an app build is published*/(function(){if(/github\.io$/.test(location.hostname))return;var A="https://claude.ai/"+"artifact/",U={boys:A+"GpEruM3HTegj9HqyWsLtkx",girls:A+"Q1JxyCX6tYHBUrqiucjk8o"};document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;var m=/^\.\.\/(boys|girls)\/(#.*)?$/.exec(a.getAttribute("href")||"");if(!m)return;a.setAttribute("href",U[m[1]]+(m[2]||""));a.setAttribute("target","_top");a.removeAttribute("rel")},true)})();</script><!--swipe--><style>#bbSw{position:fixed;left:0;top:50%;z-index:10002;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#000;border:2px solid #f26a1b;display:grid;place-items:center;transform:translateX(-60px);opacity:0;pointer-events:none}#bbSw svg{width:20px;height:20px;color:#f26a1b}#bbSw.go{background:#f26a1b}#bbSw.go svg{color:#000}</style>
 <div id="bbSw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>{
 /* deep links from alerts: ?p=<game id> (or #preview-<id>) opens that preview; ?tab=<name> opens that tab */
