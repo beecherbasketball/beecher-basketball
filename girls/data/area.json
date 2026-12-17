@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-16T09:20:00-06:00",
+ "updated": "2026-12-16T20:33:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -127,6 +127,36 @@
      "home": "Morris"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "games": [
+    {
+     "a": "Homewood-Flossmoor",
+     "as": 66,
+     "b": "Bradley-Bourbonnais",
+     "bs": 33,
+     "ot": false,
+     "home": "Homewood-Flossmoor"
+    },
+    {
+     "a": "Peotone",
+     "as": 50,
+     "b": "Clifton Central",
+     "bs": 38,
+     "ot": false,
+     "home": "Clifton Central",
+     "neutral": true
+    },
+    {
+     "a": "Gardner-South Wilmington",
+     "as": 45,
+     "b": "South Newton",
+     "bs": 24,
+     "ot": false,
+     "home": "Gardner-South Wilmington"
+    }
+   ]
   }
  ],
  "sched": [
@@ -143,21 +173,6 @@
   {
    "date": "2026-12-16",
    "games": [
-    {
-     "a": "Bradley-Bourbonnais",
-     "b": "Homewood-Flossmoor",
-     "time": "5:00 PM"
-    },
-    {
-     "a": "Peotone",
-     "b": "Clifton Central",
-     "time": "5:30 PM"
-    },
-    {
-     "a": "South Newton",
-     "b": "Gardner-South Wilmington",
-     "time": "5:30 PM"
-    },
     {
      "a": "Hoopeston",
      "b": "Herscher",
@@ -274,21 +289,6 @@
  "upcoming": {
   "date": "2026-12-16",
   "games": [
-   {
-    "a": "Bradley-Bourbonnais",
-    "b": "Homewood-Flossmoor",
-    "time": "5:00 PM"
-   },
-   {
-    "a": "Peotone",
-    "b": "Clifton Central",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "South Newton",
-    "b": "Gardner-South Wilmington",
-    "time": "5:30 PM"
-   },
    {
     "a": "Hoopeston",
     "b": "Herscher",

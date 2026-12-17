@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-16T20:16:59-06:00",
+ "updated": "2026-12-16T20:33:00-06:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -13,6 +13,13 @@
      "bs": 40,
      "xb": true,
      "ot": false
+    },
+    {
+     "a": "Wilmington",
+     "as": 56,
+     "b": "Momence",
+     "bs": 41,
+     "ot": false
     }
    ]
   }
@@ -23,11 +30,6 @@
    {
     "a": "Orion",
     "b": "Erie-Prophetstown",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Momence",
-    "b": "Wilmington",
     "time": "7:00 PM"
    }
   ]

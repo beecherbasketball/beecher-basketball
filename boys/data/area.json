@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-16T09:20:00-06:00",
+ "updated": "2026-12-16T20:33:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -140,6 +140,19 @@
      "home": "Iroquois West"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "games": [
+    {
+     "a": "Wilmington",
+     "as": 56,
+     "b": "Momence",
+     "bs": 41,
+     "ot": false,
+     "home": "Wilmington"
+    }
+   ]
   }
  ],
  "sched": [
@@ -159,11 +172,6 @@
     {
      "a": "Orion",
      "b": "Erie-Prophetstown",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Momence",
-     "b": "Wilmington",
      "time": "7:00 PM"
     }
    ]
@@ -335,11 +343,6 @@
    {
     "a": "Orion",
     "b": "Erie-Prophetstown",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Momence",
-    "b": "Wilmington",
     "time": "7:00 PM"
    }
   ]
