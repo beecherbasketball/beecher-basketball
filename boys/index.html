@@ -1205,6 +1205,10 @@ var ALUM=null;
 function alumIndex(){if(ALUM||!DETAIL)return ALUM;ALUM={};var tot={};
   Object.keys(DETAIL).forEach(function(sk){(DETAIL[sk].players||[]).forEach(function(p){var k=norm(p.name);k=AL_ALIAS[k]||k;(tot[k]=tot[k]||[]).push({s:sk,p:p});});});
   ((REC.program||{}).career||[]).forEach(function(c){var k=norm(c.name),rows=tot[k];if(!rows)return;var sum=rows.reduce(function(a,r){return a+n(r.p.pts);},0);if(Math.abs(sum-c.pts)<=3)ALUM[k]={name:c.name,yr:c.yr,rows:rows};});
+  /* boys: any player with stats in 2+ past seasons gets a career card; class year from that season's roster (Nathan 12/17) */
+  Object.keys(tot).forEach(function(k){var rows=tot[k];if(ALUM[k]||rows.length<2)return;var last=rows.slice().sort(function(x,y){return y.s.localeCompare(x.s);})[0],yr=null;
+    var ro=(DETAIL[last.s].roster||[]).filter(function(r){return norm(r.name)===k;})[0],add={Sr:0,Jr:1,So:2,Fr:3}[ro&&String(ro.yr).replace('.','')];
+    if(add!=null)yr=Number(last.s.slice(0,4))+1+add;ALUM[k]={name:last.p.name,yr:yr,rows:rows};});
   return ALUM;}
 function hlink(name){if(rosterP(name))return plink(name);var A=alumIndex(),k=norm(name);return A&&A[k]?'<button class="plink" data-alum="'+esc(A[k].name)+'">'+esc(name)+'</button>':esc(name);}
 function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a)return;
@@ -1216,11 +1220,11 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
   var bar=[[T.g?one(T.pts/T.g):'—','PPG'],[T.pts,'PTS'],[T.g,'GP']];if(has.reb)bar.push([one(T.reb/T.g),'RPG']);if(has.ast)bar.push([one(T.ast/T.g),'APG']);bar.push([T.p3,'3PM'],[pct(T.ftm,T.fta),'FT%']);
   var alu=((REC.program||{}).alumni||[]).filter(function(x){return norm(x.stats||x.name)===norm(a.name);})[0];
   var o=document.createElement('div');o.className='ovl';
-  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="al-h"><div class="modal-h"><div style="display:flex;gap:14px;align-items:center">'+(alu&&alu.photo?'<img class="al-ph" src="img/alumni/'+esc(alu.photo)+'" alt="'+esc(alu.name)+'">':'')+'<div><h3>Class of '+esc(a.yr)+(rank<=10?' · #'+rank+' in career points':'')+'</h3><h2 id="al-h" style="margin-top:6px">'+esc(alu?alu.name:a.name)+'</h2>'+(alu?'<div class="note" style="margin-top:4px">'+alu.colleges.map(function(x){return esc(typeof x=='string'?x:x.n);}).join(' · ')+'</div>':'')+'</div></div><button class="btn" id="al-close">Close</button></div>'+
+  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="al-h"><div class="modal-h"><div style="display:flex;gap:14px;align-items:center">'+(alu&&alu.photo?'<img class="al-ph" src="img/alumni/'+esc(alu.photo)+'" alt="'+esc(alu.name)+'">':'')+'<div><h3>'+(a.yr?'Class of '+esc(a.yr):'Varsity career')+(rank<=10&&car.length?' · #'+rank+' in career points':'')+'</h3><h2 id="al-h" style="margin-top:6px">'+esc(alu?alu.name:a.name)+'</h2>'+(alu?'<div class="note" style="margin-top:4px">'+alu.colleges.map(function(x){return esc(typeof x=='string'?x:x.n);}).join(' · ')+'</div>':'')+'</div></div><button class="btn" id="al-close">Close</button></div>'+
     '<div class="pl-bar">'+bar.map(function(c){return '<div><b class="num">'+c[0]+'</b><span>'+c[1]+'</span></div>';}).join('')+'</div>'+
     '<h3 style="margin:16px 0 8px">Career stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th><th>GP</th><th>PTS</th><th>PPG</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>REB</th><th>AST</th><th>STL</th></tr></thead><tbody>'+body+
     '<tr class="tot"><td class="l">Career</td><td>'+T.g+'</td><td>'+T.pts+'</td><td>'+(T.g?one(T.pts/T.g):'—')+'</td><td>'+(has.fga?T.fgm+'-'+T.fga:'—')+'</td><td>'+(T.fga?pct(T.fgm,T.fga):'—')+'</td><td>'+(T.p3a&&T.p3m===T.p3?T.p3+'-'+T.p3a:T.p3)+'</td><td>'+(T.p3a?pct(T.p3m,T.p3a):'—')+'</td><td>'+T.ftm+'-'+T.fta+'</td><td>'+pct(T.ftm,T.fta)+'</td><td>'+(has.reb?T.reb:'—')+'</td><td>'+(has.ast?T.ast:'—')+'</td><td>'+(has.stl?T.stl:'—')+'</td></tr></tbody></table></div>'+
-    '<p class="note" style="margin-top:6px;font-size:12.5px">Varsity seasons from the program’s stat sheets. Tap a season to open it. — means that stat wasn’t kept that year.</p></div>';
+    '<p class="note" style="margin-top:6px;font-size:12.5px">Seasons with full box scores (Hudl). Tap a season to open it.</p></div>';
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});document.body.appendChild(o);
   function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(e.key==='Escape')close();}
   document.addEventListener('keydown',kd);o.addEventListener('click',function(e){if(e.target===o||e.target.id==='al-close')close();});$('al-close').focus();}
