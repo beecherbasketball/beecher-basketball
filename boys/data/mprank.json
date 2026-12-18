@@ -1,594 +1,706 @@
 {
  "src": "MaxPreps Illinois class rankings (rank; SOS rank = Str. ranked within class)",
- "updated": "2026-12-14T08:15:00-06:00",
+ "updated": "2026-12-17T16:15:00-06:00",
  "teams": {
   "Clifton Central": {
    "cls": "1A",
-   "rank": 87,
-   "sos": -9.4,
-   "sosRank": 194,
-   "of": 216
+   "rank": 97,
+   "sos": -12,
+   "sosRank": 215,
+   "of": 222
   },
   "Donovan": {
    "cls": "1A",
-   "rank": 164,
-   "sos": -17.2,
-   "sosRank": 215,
-   "of": 216
+   "rank": 193,
+   "sos": -15.2,
+   "sosRank": 219,
+   "of": 222
   },
   "Gardner-South Wilmington": {
    "cls": "1A",
-   "rank": 65,
-   "sos": -7.7,
-   "sosRank": 174,
-   "of": 216
+   "rank": 76,
+   "sos": -9.8,
+   "sosRank": 201,
+   "of": 222
   },
   "Grant Park": {
    "cls": "1A",
-   "rank": 210,
-   "sos": -5.4,
-   "sosRank": 143,
-   "of": 216
+   "rank": 220,
+   "sos": -5.3,
+   "sosRank": 147,
+   "of": 222
   },
   "Illinois Lutheran": {
    "cls": "1A",
-   "rank": 163,
-   "sos": -6.1,
-   "sosRank": 152,
-   "of": 216
+   "rank": 187,
+   "sos": -7.3,
+   "sosRank": 173,
+   "of": 222
   },
   "Momence": {
    "cls": "1A",
-   "rank": 206,
-   "sos": -7.5,
+   "rank": 215,
+   "sos": -7.1,
    "sosRank": 170,
-   "of": 216
+   "of": 222
   },
   "St. Anne": {
    "cls": "1A",
-   "rank": 174,
-   "sos": -7.8,
-   "sosRank": 175,
-   "of": 216
+   "rank": 177,
+   "sos": -7.7,
+   "sosRank": 181,
+   "of": 222
   },
   "Tri-Point": {
    "cls": "1A",
-   "rank": 149,
-   "sos": -11.0,
-   "sosRank": 203,
-   "of": 216
+   "rank": 146,
+   "sos": -10.6,
+   "sosRank": 210,
+   "of": 222
   },
   "Manteno": {
    "cls": "2A",
-   "rank": 99,
-   "sos": -5.2,
-   "sosRank": 129,
-   "of": 147
+   "rank": 116,
+   "sos": -4.9,
+   "sosRank": 135,
+   "of": 156
   },
   "Peotone": {
    "cls": "2A",
-   "rank": 101,
-   "sos": -1.1,
-   "sosRank": 90,
-   "of": 147
+   "rank": 115,
+   "sos": -1.2,
+   "sosRank": 98,
+   "of": 156
   },
   "IC Catholic Prep": {
    "cls": "2A",
-   "rank": 117,
-   "sos": 1.2,
-   "sosRank": 67,
-   "of": 147
+   "rank": 126,
+   "sos": 0.6,
+   "sosRank": 77,
+   "of": 156
   },
   "Dakota": {
    "cls": "1A",
-   "rank": 20,
-   "sos": -2.0,
-   "sosRank": 98,
-   "of": 216
+   "rank": 19,
+   "sos": -1.8,
+   "sosRank": 92,
+   "of": 222
   },
   "Coal City": {
    "cls": "2A",
-   "rank": 104,
-   "sos": -3.4,
-   "sosRank": 118,
-   "of": 147
+   "rank": 92,
+   "sos": -2.3,
+   "sosRank": 110,
+   "of": 156
   },
   "Lisle": {
    "cls": "2A",
-   "rank": 118,
-   "sos": -7.6,
+   "rank": 111,
+   "sos": -6.8,
    "sosRank": 141,
-   "of": 147
+   "of": 156
   },
   "Reed-Custer": {
    "cls": "2A",
-   "rank": 39,
-   "sos": -8.9,
-   "sosRank": 144,
-   "of": 147
+   "rank": 38,
+   "sos": -7.9,
+   "sosRank": 146,
+   "of": 156
   },
   "Herscher": {
    "cls": "2A",
-   "rank": 121,
-   "sos": -0.8,
-   "sosRank": 88,
-   "of": 147
+   "rank": 119,
+   "sos": -1.6,
+   "sosRank": 103,
+   "of": 156
   },
   "Seneca": {
    "cls": "2A",
-   "rank": 86,
-   "sos": -4.6,
-   "sosRank": 125,
-   "of": 147
+   "rank": 88,
+   "sos": -4.8,
+   "sosRank": 132,
+   "of": 156
   },
   "Prairie Central": {
    "cls": "2A",
-   "rank": 66,
-   "sos": 3.3,
-   "sosRank": 43,
-   "of": 147
+   "rank": 52,
+   "sos": 3.9,
+   "sosRank": 45,
+   "of": 156
+  },
+  "Wilmington": {
+   "cls": "2A",
+   "rank": 142,
+   "sos": -7.4,
+   "sosRank": 142,
+   "of": 156
   },
   "Morris": {
    "cls": "3A",
-   "rank": 118,
-   "sos": -0.0,
-   "sosRank": 105,
-   "of": 139
+   "rank": 115,
+   "sos": 1.6,
+   "sosRank": 94,
+   "of": 141
   },
   "Kankakee": {
    "cls": "3A",
-   "rank": 79,
-   "sos": 5.4,
-   "sosRank": 47,
-   "of": 139
+   "rank": 81,
+   "sos": 5,
+   "sosRank": 57,
+   "of": 141
   },
   "Mahomet-Seymour": {
    "cls": "3A",
-   "rank": 5,
-   "sos": 3.5,
-   "sosRank": 69,
-   "of": 139
+   "rank": 18,
+   "sos": 4.2,
+   "sosRank": 62,
+   "of": 141
   },
   "Dwight": {
    "cls": "1A",
-   "rank": 72,
-   "sos": -6.9,
-   "sosRank": 161,
-   "of": 216
+   "rank": 74,
+   "sos": -7.6,
+   "sosRank": 178,
+   "of": 222
   },
   "Aurora Central Catholic": {
    "cls": "2A",
-   "rank": 34,
-   "sos": 3.6,
-   "sosRank": 39,
-   "of": 147
+   "rank": 46,
+   "sos": 5.2,
+   "sosRank": 30,
+   "of": 156
   },
   "Brother Rice": {
    "cls": "4A",
    "rank": 2,
-   "sos": 9.2,
-   "sosRank": 23,
+   "sos": 9,
+   "sosRank": 26,
    "of": 146
   },
   "Bradley-Bourbonnais": {
    "cls": "4A",
-   "rank": 57,
-   "sos": 7.7,
-   "sosRank": 39,
+   "rank": 56,
+   "sos": 6.4,
+   "sosRank": 61,
    "of": 146
   },
   "Somonauk": {
    "cls": "1A",
-   "rank": 118,
-   "sos": -6.3,
-   "sosRank": 154,
-   "of": 216
+   "rank": 135,
+   "sos": -6.6,
+   "sosRank": 157,
+   "of": 222
   },
   "Heyworth": {
    "cls": "1A",
-   "rank": 29,
-   "sos": -0.5,
-   "sosRank": 72,
-   "of": 216
+   "rank": 30,
+   "sos": -1.6,
+   "sosRank": 90,
+   "of": 222
   },
   "Streator": {
    "cls": "3A",
    "rank": 111,
-   "sos": -2.5,
-   "sosRank": 117,
-   "of": 139
+   "sos": -0.3,
+   "sosRank": 109,
+   "of": 141
   },
   "Carmel": {
    "cls": "3A",
-   "rank": 48,
-   "sos": 0.5,
-   "sosRank": 97,
-   "of": 139
+   "rank": 55,
+   "sos": 2.2,
+   "sosRank": 85,
+   "of": 141
   },
   "Marquette": {
    "cls": "1A",
-   "rank": 36,
-   "sos": -8.2,
-   "sosRank": 182,
-   "of": 216
+   "rank": 32,
+   "sos": -7,
+   "sosRank": 167,
+   "of": 222
   },
   "Bishop McNamara": {
    "cls": "2A",
    "rank": 73,
    "sos": -3.4,
-   "sosRank": 120,
-   "of": 147
+   "sosRank": 123,
+   "of": 156
   },
   "Armstrong": {
    "cls": "1A",
-   "rank": 115,
-   "sos": -5.3,
-   "sosRank": 140,
-   "of": 216
+   "rank": 98,
+   "sos": -4.2,
+   "sosRank": 129,
+   "of": 222
   },
   "Cissna Park": {
    "cls": "1A",
-   "rank": 155,
-   "sos": -2.8,
-   "sosRank": 109,
-   "of": 216
+   "rank": 142,
+   "sos": -5.4,
+   "sosRank": 148,
+   "of": 222
   },
   "Paxton-Buckley-Loda": {
    "cls": "2A",
-   "rank": 139,
-   "sos": -1.5,
-   "sosRank": 95,
-   "of": 147
+   "rank": 146,
+   "sos": -0.6,
+   "sosRank": 90,
+   "of": 156
   },
   "Watseka": {
    "cls": "1A",
-   "rank": 128,
-   "sos": -8.1,
-   "sosRank": 181,
-   "of": 216
+   "rank": 141,
+   "sos": -6.7,
+   "sosRank": 163,
+   "of": 222
   },
   "Oakwood": {
    "cls": "1A",
-   "rank": 98,
-   "sos": -0.6,
-   "sosRank": 74,
-   "of": 216
+   "rank": 96,
+   "sos": -1.2,
+   "sosRank": 82,
+   "of": 222
   },
   "Iroquois West": {
    "cls": "1A",
-   "rank": 207,
-   "sos": -3.4,
-   "sosRank": 114,
-   "of": 216
+   "rank": 209,
+   "sos": -2.9,
+   "sosRank": 111,
+   "of": 222
   },
   "Ridgeview": {
    "cls": "1A",
-   "rank": 10,
-   "sos": -3.8,
-   "sosRank": 121,
-   "of": 216
+   "rank": 12,
+   "sos": -4.1,
+   "sosRank": 127,
+   "of": 222
   },
   "Milford": {
    "cls": "1A",
-   "rank": 96,
-   "sos": -7.9,
-   "sosRank": 178,
-   "of": 216
+   "rank": 103,
+   "sos": -8,
+   "sosRank": 186,
+   "of": 222
   },
   "St. Joseph-Ogden": {
    "cls": "2A",
-   "rank": 20,
-   "sos": 0.9,
-   "sosRank": 71,
-   "of": 147
+   "rank": 13,
+   "sos": 2.2,
+   "sosRank": 64,
+   "of": 156
   },
   "Yorkville Christian": {
    "cls": "2A",
-   "rank": 46,
-   "sos": 8.7,
-   "sosRank": 10,
-   "of": 147
+   "rank": 65,
+   "sos": 7.8,
+   "sosRank": 13,
+   "of": 156
   },
   "Charleston": {
    "cls": "3A",
-   "rank": 116,
-   "sos": 3.6,
-   "sosRank": 67,
-   "of": 139
+   "rank": 121,
+   "sos": 3.2,
+   "sosRank": 73,
+   "of": 141
   },
   "Rich Township": {
    "cls": "4A",
-   "rank": 22,
+   "rank": 21,
    "sos": 11.6,
-   "sosRank": 12,
+   "sosRank": 14,
    "of": 146
   },
   "Lincoln-Way Central": {
    "cls": "4A",
-   "rank": 107,
-   "sos": 7.3,
+   "rank": 108,
+   "sos": 7.6,
    "sosRank": 44,
    "of": 146
   },
   "LeRoy": {
    "cls": "1A",
-   "rank": 26,
-   "sos": -0.4,
-   "sosRank": 71,
-   "of": 216
+   "rank": 42,
+   "sos": -0.5,
+   "sosRank": 72,
+   "of": 222
   },
   "Tri-Valley": {
    "cls": "2A",
-   "rank": 11,
-   "sos": 3.5,
-   "sosRank": 40,
-   "of": 147
+   "rank": 5,
+   "sos": 6.1,
+   "sosRank": 24,
+   "of": 156
   },
   "Hoopeston": {
    "cls": "1A",
-   "rank": 142,
-   "sos": -0.3,
-   "sosRank": 70,
-   "of": 216
+   "rank": 128,
+   "sos": -1.1,
+   "sosRank": 80,
+   "of": 222
   },
   "Warren": {
    "cls": "1A",
-   "rank": 112,
-   "sos": -7.8,
-   "sosRank": 177,
-   "of": 216
+   "rank": 125,
+   "sos": -4.3,
+   "sosRank": 132,
+   "of": 222
   },
   "Breese Central": {
    "cls": "2A",
-   "rank": 5,
-   "sos": 0.1,
-   "sosRank": 75,
-   "of": 147
+   "rank": 4,
+   "sos": 0.8,
+   "sosRank": 76,
+   "of": 156
   },
   "Ottawa": {
    "cls": "3A",
-   "rank": 61,
-   "sos": -2.6,
-   "sosRank": 119,
-   "of": 139
+   "rank": 46,
+   "sos": -1.6,
+   "sosRank": 117,
+   "of": 141
   },
   "Georgetown-Ridge Farm": {
    "cls": "1A",
-   "rank": 192,
-   "sos": -4.1,
-   "sosRank": 126,
-   "of": 216
+   "rank": 201,
+   "sos": -4.3,
+   "sosRank": 131,
+   "of": 222
   },
   "Westville": {
    "cls": "2A",
-   "rank": 33,
-   "sos": -10.5,
-   "sosRank": 145,
-   "of": 147
+   "rank": 37,
+   "sos": -10.3,
+   "sosRank": 153,
+   "of": 156
   },
   "Chicago Hope Academy": {
    "cls": "2A",
-   "rank": 54,
-   "sos": 8.0,
-   "sosRank": 14,
-   "of": 147
+   "rank": 86,
+   "sos": 6.7,
+   "sosRank": 21,
+   "of": 156
   },
   "Thornton": {
    "cls": "3A",
-   "rank": 71,
-   "sos": 1.0,
-   "sosRank": 90,
-   "of": 139
+   "rank": 73,
+   "sos": 2.3,
+   "sosRank": 82,
+   "of": 141
   },
   "Forreston": {
    "cls": "1A",
-   "rank": 67,
-   "sos": -1.1,
-   "sosRank": 84,
-   "of": 216
+   "rank": 64,
+   "sos": 0.7,
+   "sosRank": 55,
+   "of": 222
   },
   "Metea Valley": {
    "cls": "4A",
-   "rank": 98,
-   "sos": 11.3,
-   "sosRank": 14,
+   "rank": 85,
+   "sos": 12.4,
+   "sosRank": 10,
    "of": 146
   },
   "Serena": {
    "cls": "1A",
-   "rank": 158,
-   "sos": -2.3,
-   "sosRank": 102,
-   "of": 216
+   "rank": 150,
+   "sos": -3.9,
+   "sosRank": 125,
+   "of": 222
   },
   "Nazareth Academy": {
    "cls": "3A",
-   "rank": 50,
-   "sos": 0.1,
-   "sosRank": 102,
-   "of": 139
+   "rank": 54,
+   "sos": -0.8,
+   "sosRank": 111,
+   "of": 141
   },
   "Bloomington": {
    "cls": "3A",
    "rank": 11,
-   "sos": 6.4,
-   "sosRank": 40,
-   "of": 139
+   "sos": 6.9,
+   "sosRank": 37,
+   "of": 141
   },
   "Blue Ridge": {
    "cls": "1A",
-   "rank": 154,
-   "sos": -3.5,
-   "sosRank": 117,
-   "of": 216
+   "rank": 163,
+   "sos": -2.5,
+   "sosRank": 105,
+   "of": 222
   },
   "Newark": {
    "cls": "1A",
-   "rank": 167,
-   "sos": -4.2,
-   "sosRank": 129,
-   "of": 216
+   "rank": 181,
+   "sos": -5.3,
+   "sosRank": 146,
+   "of": 222
   },
   "Schlarman": {
    "cls": "1A",
-   "rank": 130,
-   "sos": 8.3,
-   "sosRank": 2,
-   "of": 216
+   "rank": 132,
+   "sos": 3.6,
+   "sosRank": 18,
+   "of": 222
   },
   "Stagg": {
    "cls": "4A",
-   "rank": 97,
-   "sos": -1.4,
-   "sosRank": 131,
+   "rank": 106,
+   "sos": 0.4,
+   "sosRank": 128,
    "of": 146
   },
   "Urbana University": {
    "cls": "1A",
-   "rank": 162,
-   "sos": -4.0,
-   "sosRank": 124,
-   "of": 216
+   "rank": 173,
+   "sos": -3,
+   "sosRank": 113,
+   "of": 222
   },
   "Putnam County": {
    "cls": "1A",
-   "rank": 157,
-   "sos": -0.8,
-   "sosRank": 76,
-   "of": 216
+   "rank": 152,
+   "sos": -2.3,
+   "sosRank": 100,
+   "of": 222
   },
   "DePaul College Prep": {
    "cls": "4A",
-   "rank": 16,
-   "sos": 8.4,
-   "sosRank": 32,
+   "rank": 20,
+   "sos": 9.8,
+   "sosRank": 18,
    "of": 146
   },
   "Durand": {
    "cls": "1A",
-   "rank": 214,
-   "sos": -6.5,
-   "sosRank": 157,
-   "of": 216
+   "rank": 217,
+   "sos": -4.8,
+   "sosRank": 141,
+   "of": 222
   },
   "El Paso-Gridley": {
    "cls": "2A",
-   "rank": 60,
-   "sos": 4.8,
-   "sosRank": 29,
-   "of": 147
+   "rank": 42,
+   "sos": 5,
+   "sosRank": 35,
+   "of": 156
   },
   "Rochelle": {
    "cls": "3A",
-   "rank": 35,
-   "sos": 0.5,
-   "sosRank": 96,
-   "of": 139
+   "rank": 29,
+   "sos": 1.8,
+   "sosRank": 91,
+   "of": 141
   },
   "Walther Christian Academy": {
    "cls": "1A",
    "rank": 169,
-   "sos": -1.2,
-   "sosRank": 91,
-   "of": 216
+   "sos": -3.4,
+   "sosRank": 118,
+   "of": 222
   },
   "Stark County": {
    "cls": "1A",
-   "rank": 189,
-   "sos": 2.6,
+   "rank": 191,
+   "sos": 2.1,
    "sosRank": 34,
-   "of": 216
+   "of": 222
   },
   "Orangeville": {
    "cls": "1A",
-   "rank": 121,
-   "sos": -2.1,
-   "sosRank": 100,
-   "of": 216
+   "rank": 140,
+   "sos": -5,
+   "sosRank": 142,
+   "of": 222
   },
   "Orion": {
    "cls": "1A",
-   "rank": 7,
-   "sos": -2.7,
-   "sosRank": 108,
-   "of": 216
+   "rank": 16,
+   "sos": -2.1,
+   "sosRank": 99,
+   "of": 222
   },
   "Newman": {
    "cls": "1A",
-   "rank": 12,
-   "sos": 3.5,
-   "sosRank": 26,
-   "of": 216
+   "rank": 13,
+   "sos": 3.1,
+   "sosRank": 22,
+   "of": 222
   },
   "Galena": {
    "cls": "1A",
    "rank": 18,
-   "sos": 6.8,
-   "sosRank": 6,
-   "of": 216
+   "sos": 4.2,
+   "sosRank": 13,
+   "of": 222
   },
   "Fulton": {
    "cls": "1A",
-   "rank": 97,
-   "sos": -1.1,
-   "sosRank": 85,
-   "of": 216
+   "rank": 104,
+   "sos": -1.3,
+   "sosRank": 84,
+   "of": 222
   },
   "Monmouth-United": {
    "cls": "1A",
-   "rank": 134,
-   "sos": 4.0,
-   "sosRank": 20,
-   "of": 216
+   "rank": 158,
+   "sos": -1.5,
+   "sosRank": 88,
+   "of": 222
   },
   "Morrison": {
    "cls": "1A",
-   "rank": 204,
-   "sos": -2.9,
-   "sosRank": 110,
-   "of": 216
+   "rank": 210,
+   "sos": -2.7,
+   "sosRank": 108,
+   "of": 222
   },
   "Riverdale": {
    "cls": "2A",
-   "rank": 24,
-   "sos": -1.2,
-   "sosRank": 91,
-   "of": 147
+   "rank": 30,
+   "sos": -2.3,
+   "sosRank": 112,
+   "of": 156
   },
   "Kewanee": {
    "cls": "2A",
-   "rank": 71,
-   "sos": -3.5,
-   "sosRank": 122,
-   "of": 147
+   "rank": 61,
+   "sos": -3.8,
+   "sosRank": 127,
+   "of": 156
   },
   "Knoxville": {
    "cls": "1A",
-   "rank": 197,
-   "sos": -0.5,
-   "sosRank": 73,
-   "of": 216
+   "rank": 204,
+   "sos": -1.1,
+   "sosRank": 78,
+   "of": 222
   },
   "Lowpoint-Washburn": {
    "cls": "1A",
-   "rank": 203,
-   "sos": -4.6,
-   "sosRank": 133,
-   "of": 216
+   "rank": 212,
+   "sos": -4.8,
+   "sosRank": 140,
+   "of": 222
   },
   "Beecher": {
    "cls": "2A",
+   "rank": 127,
+   "sos": -6.4,
+   "sosRank": 139,
+   "of": 156
+  },
+  "Fieldcrest": {
+   "cls": "1A",
+   "rank": 164,
+   "sos": 0.7,
+   "sosRank": 57,
+   "of": 222
+  },
+  "Lincoln-Way West": {
+   "cls": "4A",
    "rank": 124,
-   "sos": -5.0,
-   "sosRank": 128,
-   "of": 147
+   "sos": 3.3,
+   "sosRank": 102,
+   "of": 146
+  },
+  "Moline": {
+   "cls": "4A",
+   "rank": 58,
+   "sos": 9.4,
+   "sosRank": 22,
+   "of": 146
+  },
+  "Normal University": {
+   "cls": "3A",
+   "rank": 95,
+   "sos": 13.6,
+   "sosRank": 2,
+   "of": 141
+  },
+  "St. Thomas More": {
+   "cls": "1A",
+   "rank": 9,
+   "sos": 2,
+   "sosRank": 35,
+   "of": 222
+  },
+  "Winnebago": {
+   "cls": "2A",
+   "rank": 62,
+   "sos": -1.3,
+   "sosRank": 100,
+   "of": 156
+  },
+  "Chrisman": {
+   "cls": "1A",
+   "rank": 198,
+   "sos": -2.4,
+   "sosRank": 104,
+   "of": 222
+  },
+  "Monmouth-Roseville": {
+   "cls": "2A",
+   "rank": 136,
+   "sos": 2.6,
+   "sosRank": 58,
+   "of": 156
+  },
+  "Niles Notre Dame": {
+   "cls": "4A",
+   "rank": 78,
+   "sos": 6.6,
+   "sosRank": 59,
+   "of": 146
+  },
+  "Pontiac": {
+   "cls": "2A",
+   "rank": 14,
+   "sos": 5.2,
+   "sosRank": 31,
+   "of": 156
+  },
+  "Homewood-Flossmoor": {
+   "cls": "4A",
+   "rank": 23,
+   "sos": 16.2,
+   "sosRank": 2,
+   "of": 146
+  },
+  "Bureau Valley": {
+   "cls": "1A",
+   "rank": 44,
+   "sos": 3.1,
+   "sosRank": 21,
+   "of": 222
+  },
+  "Biggsville West Central": {
+   "cls": "1A",
+   "rank": 159,
+   "sos": -7,
+   "sosRank": 168,
+   "of": 222
+  },
+  "Williamsville": {
+   "cls": "2A",
+   "rank": 16,
+   "sos": 9.6,
+   "sosRank": 7,
+   "of": 156
+  },
+  "Clinton": {
+   "cls": "2A",
+   "rank": 129,
+   "sos": 3.2,
+   "sosRank": 51,
+   "of": 156
   },
   "Erie-Prophetstown": {
    "cls": "2A",
-   "rank": 91,
-   "sos": -3.5,
-   "sosRank": 122,
-   "of": 148
+   "rank": 93,
+   "sos": -4,
+   "sosRank": 129,
+   "of": 157
   }
  }
 }
