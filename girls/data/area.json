@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-17T09:15:00-06:00",
+ "updated": "2026-12-17T19:35:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -173,6 +173,28 @@
      "ot": false,
      "home": "Herscher",
      "neutral": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "games": [
+    {
+     "a": "Dwight",
+     "as": 46,
+     "b": "Henry-Senachwine",
+     "bs": 28,
+     "ot": false,
+     "home": "Dwight"
+    },
+    {
+     "a": "Lisle",
+     "as": 23,
+     "b": "Herscher",
+     "bs": 23,
+     "live": true,
+     "clock": "Half",
+     "home": "Herscher"
     }
    ]
   }
