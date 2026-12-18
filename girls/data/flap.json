@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T19:38:00-06:00",
+ "updated": "2026-12-17T19:36:00-06:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -24,11 +24,11 @@
     },
     {
      "a": "Lisle",
-     "as": 23,
+     "as": 31,
      "b": "Herscher",
-     "bs": 23,
+     "bs": 26,
      "live": true,
-     "clock": "Half",
+     "clock": "Q3 4:20",
      "home": "Herscher"
     },
     {
@@ -37,7 +37,7 @@
      "b": "Clifton Central",
      "bs": 27,
      "live": true,
-     "clock": "Q2",
+     "clock": "Half",
      "home": "Clifton Central"
     },
     {
@@ -46,7 +46,7 @@
      "b": "Prairie Central",
      "bs": 33,
      "live": true,
-     "clock": "Q2 1:52",
+     "clock": "Q2 1:00",
      "home": "Prairie Central"
     }
    ]
