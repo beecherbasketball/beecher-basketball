@@ -1138,7 +1138,7 @@ var CH_PRIOR={"madison smith":{"n":55,"g":55,"pts":[15,1,2025,12,8,"Gardner-Sout
 function activeHighsHTML(k){var P=CH_PRIOR[k]||{n:0,g:0},cur=[],gp=0;
   G.forEach(function(g){if(!isFinal(g)||!g.box)return;(g.box.b||[]).forEach(function(p){if(norm(p.n)===k){gp++;cur.push({p:p,g:g});}});});
   var games=(P.g||P.n||0)+gp;if(games<40)return '';
-  var ST=[['pts','Points'],['reb','Rebounds'],['ast','Assists'],['stl','Steals'],['blk','Blocks'],['p3','3-pointers'],['ftm','Free throws']];
+  var ST=[['pts','Points'],['reb','Rebounds'],['ast','Assists'],['stl','Steals'],['p3','3-pointers'],['ftm','Free throws']];
   var rows=ST.map(function(s){var x=P[s[0]],hi=x?x[0]:0,cnt=x?x[1]:0,r=x?{y:x[2],m:x[3],d:x[4],opp:x[5],ha:x[6],bs:x[7],os:x[8],ot:x[9]}:null;
     cur.forEach(function(c){var v=c.p[s[0]];if(v==null||v==='')return;v=n(v);var q=c.g.date.split('-').map(Number),rr={y:q[0],m:q[1],d:q[2],opp:c.g.opp,ha:c.g.ha,bs:c.g.bs,os:c.g.os,ot:c.g.ot};
       if(v>hi){hi=v;cnt=1;r=rr;}else if(v===hi&&hi>0){cnt++;if(!r||(rr.y*10000+rr.m*100+rr.d)>=(r.y*10000+r.m*100+r.d))r=rr;}});
