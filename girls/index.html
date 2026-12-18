@@ -601,7 +601,6 @@ a.box-btn{text-decoration:none;display:inline-flex;align-items:center}
 .bx-tc td{font-variant-numeric:tabular-nums}
 .bx-tc td.team{white-space:nowrap}
 .bx-no{display:inline-block;min-width:22px;margin-right:6px;font-family:var(--label);font-weight:700;font-size:13px;color:var(--muted)}
-.bx-tc tr.hi td:last-child b{color:#000;background:var(--orange);border-radius:5px;padding:1px 6px}
 .bx-tc tr.tot td{background:#211A14;border-top:2px solid var(--line);font-weight:800}
 .bx-fn{margin:0;padding:8px 14px 10px;font-size:12.5px}
 .bx-rc p{margin:0 0 10px;line-height:1.6}
@@ -1284,12 +1283,12 @@ function showBox(id){
   var bw=won(g),order=bw?['b','o']:['o','b'],name={b:BN,o:g.opp},score={b:g.bs,o:g.os};
   function tbl(side){var rows=(g.box&&g.box[side])||[];var ext=rows.some(function(p){return p.fga!=null;});
     var t={fgm:0,fga:0,p3:0,p3a:0,ftm:0,fta:0,pts:0,reb:0,ast:0,stl:0};rows.forEach(function(p){for(var k in t)t[k]+=n(p[k]);});if(g.tt&&g.tt[side]){var TT2=g.tt[side];for(var k2 in TT2)t[k2]=TT2[k2];t.pts=n(score[side]);}
-    var top=0;rows.forEach(function(p){top=Math.max(top,n(p.pts));});var head=ext?'<th>FG</th><th>3PT</th><th>FT</th><th>REB</th><th>AST</th><th>STL</th><th>PTS</th>':'<th>3PM</th><th>FT</th><th>Pts</th>';
+    var head=ext?'<th>FG</th><th>3PT</th><th>FT</th><th>REB</th><th>AST</th><th>STL</th><th>PTS</th>':'<th>3PM</th><th>FT</th><th>Pts</th>';
     function cells(p){return ext?'<td>'+(p.fga!=null?n(p.fgm)+'-'+n(p.fga):'—')+'</td><td>'+(p.p3a!=null?n(p.p3)+'-'+n(p.p3a):n(p.p3))+'</td><td>'+n(p.ftm)+'-'+n(p.fta)+'</td><td>'+(p.reb!=null?n(p.reb):'—')+'</td><td>'+(p.ast!=null?n(p.ast):'—')+'</td><td>'+(p.stl!=null?n(p.stl):'—')+'</td><td><b>'+n(p.pts)+'</b></td>'
       :'<td>'+n(p.p3)+'</td><td>'+n(p.ftm)+'-'+n(p.fta)+'</td><td><b>'+n(p.pts)+'</b></td>';}
     return '<div class="bx-tc'+(side==='b'?' us':'')+(ext?' bx-wide':'')+'"><div class="pv-ch">'+logo(name[side])+'<span class="pv-cn">'+esc(name[side])+'</span><span class="bx-sc">'+n(score[side])+'</span></div>'+
       (rows.length?'<div class="tscroll"><table><thead><tr><th class="l">Player</th>'+head+'</tr></thead><tbody>'+
-      rows.filter(hasStats).map(function(p){return '<tr'+(top&&n(p.pts)===top?' class="hi"':'')+'><td class="l team"><span class="bx-no">'+esc(p.no||'')+'</span>'+(side==='b'&&!g.jv?(g.past?hlink(p.n):plink(p.n)):esc(p.n))+'</td>'+cells(p)+'</tr>';}).join('')+
+      rows.filter(hasStats).map(function(p){return '<tr><td class="l team"><span class="bx-no">'+esc(p.no||'')+'</span>'+(side==='b'&&!g.jv?(g.past?hlink(p.n):plink(p.n)):esc(p.n))+'</td>'+cells(p)+'</tr>';}).join('')+
       '<tr class="tot"><td class="l">Totals</td>'+cells(t)+'</tr></tbody></table></div>'+(ext?'<p class="note bx-fn">FG = all field goals made-attempted. Shooting, rebounds, assists and steals from '+(g.bsrc?esc(g.bsrc):'Hudl')+'.</p>':''):(g.tt&&g.tt[side]?'<p class="note bx-fn">Team totals only. See team stats above.</p>':'<p class="note bx-fn">No player stats.</p>'))+'</div>';}
   var q='';if(g.q&&((g.q.b||[]).length||(g.q.o||[]).length)){var len=Math.max((g.q.b||[]).length,(g.q.o||[]).length);
     q='<div class="bx-ls tscroll"><table><thead><tr><th class="l"></th>'+Array.apply(null,{length:len}).map(function(_,i){return '<th>'+(i<4?'Q'+(i+1):len>5?'OT'+(i-3):'OT')+'</th>';}).join('')+'<th>F</th></tr></thead><tbody>'+
