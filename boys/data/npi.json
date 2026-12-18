@@ -1,619 +1,619 @@
 {
- "updated": "2026-12-13T23:00:00-06:00",
+ "updated": "2026-12-17T22:15:00-06:00",
  "src": "Nesto Hoops NPI spreadsheet (class sheets: NPI and SOS rank within IHSA class)",
+ "enrSrc": "IHSA 2026-27 winter enrollments (base enrollment)",
  "teams": {
-  "Breese Central": {
-   "c": "2A",
-   "npi": 2,
-   "sos": 66,
-   "of": 176,
-   "enr": 639
-  },
-  "Riverdale": {
-   "c": "2A",
-   "npi": 7,
-   "sos": 94,
-   "of": 176,
-   "enr": 361
-  },
-  "St. Joseph-Ogden": {
-   "c": "2A",
-   "npi": 21,
-   "sos": 63,
-   "of": 176,
-   "enr": 460
-  },
-  "Tri-Valley": {
-   "c": "2A",
-   "npi": 8,
-   "sos": 27,
-   "of": 176,
-   "enr": 355
-  },
-  "Aurora Central Catholic": {
-   "c": "2A",
-   "npi": 51,
-   "sos": 71,
-   "of": 176,
-   "enr": 369
-  },
-  "Beecher": {
-   "c": "2A",
-   "npi": 137,
-   "sos": 125,
-   "of": 176,
-   "enr": 344
-  },
-  "Reed-Custer": {
-   "c": "2A",
-   "npi": 19,
-   "sos": 147,
-   "of": 176,
-   "enr": 374
-  },
-  "Bismarck-Henning": {
-   "c": "2A",
-   "npi": 61,
-   "sos": 155,
-   "of": 176,
-   "enr": 347
-  },
-  "Coal City": {
-   "c": "2A",
-   "npi": 111,
-   "sos": 118,
-   "of": 176,
-   "enr": 652
-  },
-  "El Paso-Gridley": {
-   "c": "2A",
-   "npi": 49,
-   "sos": 21,
-   "of": 176,
-   "enr": 365
-  },
-  "IC Catholic Prep": {
-   "c": "2A",
-   "npi": 125,
-   "sos": 57,
-   "of": 176,
-   "enr": 277
-  },
-  "Erie-Prophetstown": {
-   "c": "2A",
-   "npi": 70,
-   "sos": 44,
-   "of": 176,
-   "enr": 364
-  },
-  "Prairie Central": {
-   "c": "2A",
-   "npi": 76,
-   "sos": 50,
-   "of": 176,
-   "enr": 460
-  },
-  "Herscher": {
-   "c": "2A",
-   "npi": 131,
-   "sos": 100,
-   "of": 176,
-   "enr": 492
-  },
-  "Hoopeston": {
-   "c": "2A",
-   "npi": 155,
-   "sos": 151,
-   "of": 176,
-   "enr": 318
-  },
-  "Bishop McNamara": {
-   "c": "2A",
-   "npi": 74,
-   "sos": 111,
-   "of": 176,
-   "enr": 325
-  },
-  "Kewanee": {
-   "c": "2A",
-   "npi": 53,
-   "sos": 98,
-   "of": 176,
-   "enr": 568
-  },
-  "Lisle": {
-   "c": "2A",
-   "npi": 128,
-   "sos": 157,
-   "of": 176,
-   "enr": 440
-  },
-  "Manteno": {
-   "c": "2A",
-   "npi": 92,
-   "sos": 116,
-   "of": 176,
-   "enr": 523
-  },
-  "Chicago Hope Academy": {
-   "c": "2A",
-   "npi": 82,
-   "sos": 18,
-   "of": 176,
-   "enr": 288
-  },
-  "Paxton-Buckley-Loda": {
-   "c": "2A",
-   "npi": 152,
-   "sos": 77,
-   "of": 176,
-   "enr": 348
-  },
-  "Peotone": {
-   "c": "2A",
-   "npi": 136,
-   "sos": 156,
-   "of": 176,
-   "enr": 402
-  },
-  "Princeton": {
-   "c": "2A",
-   "npi": 119,
-   "sos": 40,
-   "of": 176,
-   "enr": 480
-  },
-  "Seneca": {
-   "c": "2A",
-   "npi": 97,
-   "sos": 149,
-   "of": 176,
-   "enr": 377
-  },
-  "Westville": {
-   "c": "2A",
-   "npi": 47,
-   "sos": 171,
-   "of": 176,
-   "enr": 348
-  },
-  "Wilmington": {
-   "c": "2A",
-   "npi": 157,
-   "sos": 154,
-   "of": 176,
-   "enr": 383
-  },
-  "Yorkville Christian": {
-   "c": "2A",
-   "npi": 39,
-   "sos": 28,
-   "of": 176,
-   "enr": 212
-  },
-  "Ridgeview": {
-   "c": "1A",
-   "npi": 2,
-   "sos": 18,
-   "of": 258,
-   "enr": 165
-  },
-  "Marquette": {
-   "c": "1A",
-   "npi": 18,
-   "sos": 75,
-   "of": 258,
-   "enr": 142
-  },
-  "Orion": {
-   "c": "1A",
-   "npi": 6,
-   "sos": 88,
-   "of": 258,
-   "enr": 279
-  },
-  "Newman": {
-   "c": "1A",
-   "npi": 23,
-   "sos": 61,
-   "of": 258,
-   "enr": 181
-  },
-  "LeRoy": {
-   "c": "1A",
-   "npi": 20,
-   "sos": 25,
-   "of": 258,
-   "enr": 228
-  },
   "Armstrong": {
    "c": "1A",
-   "npi": 148,
-   "sos": 213,
-   "of": 258,
+   "npi": 123,
+   "sos": 195,
+   "of": 257,
    "enr": 108
   },
-  "Cornerstone Christian": {
+  "Blue Ridge": {
    "c": "1A",
-   "npi": 98,
-   "sos": 72,
-   "of": 258,
-   "enr": 143
+   "npi": 194,
+   "sos": 167,
+   "of": 257,
+   "enr": 165
   },
   "Cissna Park": {
    "c": "1A",
-   "npi": 193,
-   "sos": 182,
-   "of": 258,
+   "npi": 151,
+   "sos": 161,
+   "of": 257,
    "enr": 99
   },
   "Clifton Central": {
    "c": "1A",
-   "npi": 120,
-   "sos": 201,
-   "of": 258,
+   "npi": 80,
+   "sos": 197,
+   "of": 257,
    "enr": 284
   },
-  "Illinois Lutheran": {
+  "Cornerstone Christian": {
    "c": "1A",
-   "npi": 222,
-   "sos": 217,
-   "of": 258,
-   "enr": 82
-  },
-  "Tri-Point": {
-   "c": "1A",
-   "npi": 135,
-   "sos": 181,
-   "of": 258,
-   "enr": 89
+   "npi": 100,
+   "sos": 103,
+   "of": 257,
+   "enr": 143
   },
   "Dakota": {
    "c": "1A",
-   "npi": 24,
-   "sos": 97,
-   "of": 258,
+   "npi": 22,
+   "sos": 94,
+   "of": 257,
    "enr": 215
-  },
-  "Schlarman": {
-   "c": "1A",
-   "npi": 169,
-   "sos": 104,
-   "of": 258,
-   "enr": 70
   },
   "Donovan": {
    "c": "1A",
-   "npi": 147,
-   "sos": 247,
-   "of": 258,
+   "npi": 200,
+   "sos": 243,
+   "of": 257,
    "enr": 77
   },
   "Durand": {
    "c": "1A",
-   "npi": 232,
-   "sos": 101,
-   "of": 258,
+   "npi": 229,
+   "sos": 99,
+   "of": 257,
    "enr": 143
   },
   "Dwight": {
    "c": "1A",
-   "npi": 50,
-   "sos": 92,
-   "of": 258,
+   "npi": 44,
+   "sos": 85,
+   "of": 257,
    "enr": 209
-  },
-  "Blue Ridge": {
-   "c": "1A",
-   "npi": 175,
-   "sos": 145,
-   "of": 258,
-   "enr": 165
-  },
-  "Oakwood": {
-   "c": "1A",
-   "npi": 145,
-   "sos": 174,
-   "of": 258,
-   "enr": 208
   },
   "Forreston": {
    "c": "1A",
-   "npi": 111,
-   "sos": 163,
-   "of": 258,
+   "npi": 108,
+   "sos": 127,
+   "of": 257,
    "enr": 225
   },
   "Fulton": {
    "c": "1A",
-   "npi": 154,
-   "sos": 195,
-   "of": 258,
+   "npi": 153,
+   "sos": 198,
+   "of": 257,
    "enr": 270
   },
   "Galena": {
    "c": "1A",
-   "npi": 47,
-   "sos": 37,
-   "of": 258,
+   "npi": 41,
+   "sos": 74,
+   "of": 257,
    "enr": 262
   },
   "Gardner-South Wilmington": {
    "c": "1A",
-   "npi": 74,
+   "npi": 66,
    "sos": 184,
-   "of": 258,
+   "of": 257,
    "enr": 127
   },
   "Georgetown-Ridge Farm": {
    "c": "1A",
-   "npi": 203,
-   "sos": 125,
-   "of": 258,
-   "enr": 240
-  },
-  "Iroquois West": {
-   "c": "1A",
-   "npi": 238,
-   "sos": 135,
-   "of": 258,
+   "npi": 213,
+   "sos": 116,
+   "of": 257,
    "enr": 240
   },
   "Grant Park": {
    "c": "1A",
-   "npi": 240,
-   "sos": 142,
-   "of": 258,
+   "npi": 243,
+   "sos": 158,
+   "of": 257,
    "enr": 131
-  },
-  "Putnam County": {
-   "c": "1A",
-   "npi": 176,
-   "sos": 99,
-   "of": 258,
-   "enr": 229
   },
   "Heyworth": {
    "c": "1A",
-   "npi": 14,
-   "sos": 6,
-   "of": 258,
+   "npi": 20,
+   "sos": 27,
+   "of": 257,
    "enr": 256
+  },
+  "Illinois Lutheran": {
+   "c": "1A",
+   "npi": 210,
+   "sos": 228,
+   "of": 257,
+   "enr": 82
+  },
+  "Iroquois West": {
+   "c": "1A",
+   "npi": 233,
+   "sos": 106,
+   "of": 257,
+   "enr": 240
   },
   "Knoxville": {
    "c": "1A",
-   "npi": 247,
-   "sos": 197,
-   "of": 258,
+   "npi": 250,
+   "sos": 202,
+   "of": 257,
    "enr": 259
   },
-  "Walther Christian Academy": {
+  "LeRoy": {
    "c": "1A",
-   "npi": 199,
-   "sos": 115,
-   "of": 258,
-   "enr": 236
+   "npi": 37,
+   "sos": 32,
+   "of": 257,
+   "enr": 228
+  },
+  "Marquette": {
+   "c": "1A",
+   "npi": 16,
+   "sos": 79,
+   "of": 257,
+   "enr": 142
   },
   "Milford": {
    "c": "1A",
-   "npi": 137,
-   "sos": 241,
-   "of": 258,
+   "npi": 136,
+   "sos": 239,
+   "of": 257,
    "enr": 146
   },
   "Momence": {
    "c": "1A",
-   "npi": 209,
-   "sos": 133,
-   "of": 258,
+   "npi": 223,
+   "sos": 145,
+   "of": 257,
    "enr": 297
   },
   "Monmouth-United": {
    "c": "1A",
-   "npi": 220,
-   "sos": 175,
-   "of": 258,
+   "npi": 205,
+   "sos": 178,
+   "of": 257,
    "enr": 263
   },
   "Morrison": {
    "c": "1A",
-   "npi": 233,
-   "sos": 102,
-   "of": 258,
+   "npi": 234,
+   "sos": 108,
+   "of": 257,
    "enr": 267
   },
   "Newark": {
    "c": "1A",
-   "npi": 160,
-   "sos": 63,
-   "of": 258,
+   "npi": 166,
+   "sos": 53,
+   "of": 257,
    "enr": 175
+  },
+  "Newman": {
+   "c": "1A",
+   "npi": 28,
+   "sos": 63,
+   "of": 257,
+   "enr": 181
+  },
+  "Oakwood": {
+   "c": "1A",
+   "npi": 131,
+   "sos": 155,
+   "of": 257,
+   "enr": 208
   },
   "Orangeville": {
    "c": "1A",
-   "npi": 152,
-   "sos": 134,
-   "of": 258,
+   "npi": 157,
+   "sos": 176,
+   "of": 257,
    "enr": 93
+  },
+  "Orion": {
+   "c": "1A",
+   "npi": 15,
+   "sos": 77,
+   "of": 257,
+   "enr": 279
+  },
+  "Putnam County": {
+   "c": "1A",
+   "npi": 173,
+   "sos": 119,
+   "of": 257,
+   "enr": 229
+  },
+  "Ridgeview": {
+   "c": "1A",
+   "npi": 1,
+   "sos": 24,
+   "of": 257,
+   "enr": 165
+  },
+  "Schlarman": {
+   "c": "1A",
+   "npi": 176,
+   "sos": 96,
+   "of": 257,
+   "enr": 70
   },
   "Serena": {
    "c": "1A",
-   "npi": 149,
-   "sos": 36,
-   "of": 258,
+   "npi": 134,
+   "sos": 42,
+   "of": 257,
    "enr": 170
   },
   "Somonauk": {
    "c": "1A",
-   "npi": 118,
-   "sos": 114,
-   "of": 258,
+   "npi": 125,
+   "sos": 86,
+   "of": 257,
    "enr": 244
   },
   "St. Anne": {
    "c": "1A",
-   "npi": 174,
-   "sos": 143,
-   "of": 258,
+   "npi": 175,
+   "sos": 117,
+   "of": 257,
    "enr": 199
   },
   "Stark County": {
    "c": "1A",
-   "npi": 223,
-   "sos": 171,
-   "of": 258,
+   "npi": 222,
+   "sos": 174,
+   "of": 257,
    "enr": 214
+  },
+  "Tri-Point": {
+   "c": "1A",
+   "npi": 130,
+   "sos": 152,
+   "of": 257,
+   "enr": 89
   },
   "Urbana University": {
    "c": "1A",
-   "npi": 170,
-   "sos": 116,
-   "of": 258,
+   "npi": 187,
+   "sos": 133,
+   "of": 257,
    "enr": 260
+  },
+  "Walther Christian Academy": {
+   "c": "1A",
+   "npi": 181,
+   "sos": 104,
+   "of": 257,
+   "enr": 236
   },
   "Warren": {
    "c": "1A",
-   "npi": 82,
-   "sos": 76,
-   "of": 258,
+   "npi": 116,
+   "sos": 75,
+   "of": 257,
    "enr": 102
   },
   "Watseka": {
    "c": "1A",
-   "npi": 156,
-   "sos": 225,
-   "of": 258,
+   "npi": 160,
+   "sos": 213,
+   "of": 257,
    "enr": 279
+  },
+  "Breese Central": {
+   "c": "2A",
+   "npi": 1,
+   "sos": 68,
+   "of": 177,
+   "enr": 639
+  },
+  "Riverdale": {
+   "c": "2A",
+   "npi": 4,
+   "sos": 102,
+   "of": 177,
+   "enr": 361
+  },
+  "Tri-Valley": {
+   "c": "2A",
+   "npi": 5,
+   "sos": 44,
+   "of": 177,
+   "enr": 355
+  },
+  "Aurora Central Catholic": {
+   "c": "2A",
+   "npi": 67,
+   "sos": 58,
+   "of": 177,
+   "enr": 369
+  },
+  "Beecher": {
+   "c": "2A",
+   "npi": 124,
+   "sos": 126,
+   "of": 177,
+   "enr": 344
+  },
+  "Bismarck-Henning": {
+   "c": "2A",
+   "npi": 73,
+   "sos": 137,
+   "of": 177,
+   "enr": 347
+  },
+  "Reed-Custer": {
+   "c": "2A",
+   "npi": 14,
+   "sos": 133,
+   "of": 177,
+   "enr": 374
+  },
+  "Chicago Hope Academy": {
+   "c": "2A",
+   "npi": 87,
+   "sos": 8,
+   "of": 177,
+   "enr": 288
+  },
+  "Coal City": {
+   "c": "2A",
+   "npi": 88,
+   "sos": 93,
+   "of": 177,
+   "enr": 652
+  },
+  "El Paso-Gridley": {
+   "c": "2A",
+   "npi": 29,
+   "sos": 19,
+   "of": 177,
+   "enr": 365
+  },
+  "IC Catholic Prep": {
+   "c": "2A",
+   "npi": 126,
+   "sos": 70,
+   "of": 177,
+   "enr": 277
+  },
+  "Erie-Prophetstown": {
+   "c": "2A",
+   "npi": 80,
+   "sos": 46,
+   "of": 177,
+   "enr": 364
+  },
+  "Prairie Central": {
+   "c": "2A",
+   "npi": 56,
+   "sos": 36,
+   "of": 177,
+   "enr": 460
+  },
+  "Herscher": {
+   "c": "2A",
+   "npi": 112,
+   "sos": 92,
+   "of": 177,
+   "enr": 492
+  },
+  "Hoopeston": {
+   "c": "2A",
+   "npi": 146,
+   "sos": 139,
+   "of": 177,
+   "enr": 318
+  },
+  "Bishop McNamara": {
+   "c": "2A",
+   "npi": 63,
+   "sos": 81,
+   "of": 177,
+   "enr": 325
+  },
+  "Kewanee": {
+   "c": "2A",
+   "npi": 43,
+   "sos": 101,
+   "of": 177,
+   "enr": 568
+  },
+  "Lisle": {
+   "c": "2A",
+   "npi": 111,
+   "sos": 152,
+   "of": 177,
+   "enr": 440
+  },
+  "Manteno": {
+   "c": "2A",
+   "npi": 102,
+   "sos": 98,
+   "of": 177,
+   "enr": 523
+  },
+  "Paxton-Buckley-Loda": {
+   "c": "2A",
+   "npi": 133,
+   "sos": 50,
+   "of": 177,
+   "enr": 348
+  },
+  "Peotone": {
+   "c": "2A",
+   "npi": 138,
+   "sos": 149,
+   "of": 177,
+   "enr": 402
+  },
+  "Princeton": {
+   "c": "2A",
+   "npi": 117,
+   "sos": 35,
+   "of": 177,
+   "enr": 480
+  },
+  "Seneca": {
+   "c": "2A",
+   "npi": 96,
+   "sos": 138,
+   "of": 177,
+   "enr": 377
+  },
+  "St. Joseph-Ogden": {
+   "c": "2A",
+   "npi": 12,
+   "sos": 47,
+   "of": 177,
+   "enr": 460
+  },
+  "Westville": {
+   "c": "2A",
+   "npi": 32,
+   "sos": 170,
+   "of": 177,
+   "enr": 348
+  },
+  "Wilmington": {
+   "c": "2A",
+   "npi": 147,
+   "sos": 142,
+   "of": 177,
+   "enr": 383
+  },
+  "Yorkville Christian": {
+   "c": "2A",
+   "npi": 59,
+   "sos": 30,
+   "of": 177,
+   "enr": 212
   },
   "Bloomington": {
    "c": "3A",
-   "npi": 25,
-   "sos": 86,
+   "npi": 23,
+   "sos": 72,
    "of": 152,
    "enr": 1227
   },
+  "Carmel": {
+   "c": "3A",
+   "npi": 63,
+   "sos": 88,
+   "of": 152,
+   "enr": 1083
+  },
   "Charleston": {
    "c": "3A",
-   "npi": 105,
-   "sos": 39,
+   "npi": 112,
+   "sos": 38,
    "of": 152,
    "enr": 750
   },
-  "Thornton": {
-   "c": "3A",
-   "npi": 52,
-   "sos": 32,
-   "of": 152,
-   "enr": 1452
-  },
   "Kankakee": {
    "c": "3A",
-   "npi": 58,
-   "sos": 19,
+   "npi": 66,
+   "sos": 30,
    "of": 152,
    "enr": 1170
   },
-  "Nazareth Academy": {
-   "c": "3A",
-   "npi": 35,
-   "sos": 41,
-   "of": 152,
-   "enr": 796
-  },
   "Mahomet-Seymour": {
    "c": "3A",
-   "npi": 14,
-   "sos": 130,
+   "npi": 40,
+   "sos": 135,
    "of": 152,
    "enr": 1052
   },
   "Morris": {
    "c": "3A",
-   "npi": 102,
-   "sos": 61,
+   "npi": 104,
+   "sos": 54,
    "of": 152,
    "enr": 849
   },
-  "Carmel": {
+  "Nazareth Academy": {
    "c": "3A",
-   "npi": 51,
-   "sos": 96,
+   "npi": 41,
+   "sos": 50,
    "of": 152,
-   "enr": 1083
+   "enr": 796
   },
   "Ottawa": {
    "c": "3A",
-   "npi": 42,
-   "sos": 79,
+   "npi": 32,
+   "sos": 75,
    "of": 152,
    "enr": 1134
   },
   "Rochelle": {
    "c": "3A",
-   "npi": 39,
-   "sos": 94,
+   "npi": 26,
+   "sos": 78,
    "of": 152,
    "enr": 826
   },
   "Streator": {
    "c": "3A",
-   "npi": 90,
-   "sos": 77,
+   "npi": 99,
+   "sos": 73,
    "of": 152,
    "enr": 721
   },
+  "Thornton": {
+   "c": "3A",
+   "npi": 56,
+   "sos": 46,
+   "of": 152,
+   "enr": 1452
+  },
+  "Bradley-Bourbonnais": {
+   "c": "4A",
+   "npi": 46,
+   "sos": 51,
+   "of": 146,
+   "enr": 1687
+  },
+  "Brother Rice": {
+   "c": "4A",
+   "npi": 6,
+   "sos": 11,
+   "of": 146,
+   "enr": 1290
+  },
   "DePaul College Prep": {
    "c": "4A",
-   "npi": 4,
-   "sos": 10,
+   "npi": 3,
+   "sos": 9,
    "of": 146,
    "enr": 1280
+  },
+  "Lincoln-Way Central": {
+   "c": "4A",
+   "npi": 103,
+   "sos": 18,
+   "of": 146,
+   "enr": 2003
+  },
+  "Metea Valley": {
+   "c": "4A",
+   "npi": 102,
+   "sos": 59,
+   "of": 146,
+   "enr": 2664
   },
   "Rich Township": {
    "c": "4A",
    "npi": 9,
-   "sos": 31,
+   "sos": 53,
    "of": 146,
    "enr": 2214
   },
-  "Brother Rice": {
-   "c": "4A",
-   "npi": 7,
-   "sos": 16,
-   "of": 146,
-   "enr": 1290
-  },
-  "Metea Valley": {
-   "c": "4A",
-   "npi": 109,
-   "sos": 56,
-   "of": 146,
-   "enr": 2664
-  },
-  "Bradley-Bourbonnais": {
-   "c": "4A",
-   "npi": 48,
-   "sos": 45,
-   "of": 146,
-   "enr": 1687
-  },
-  "Lincoln-Way Central": {
-   "c": "4A",
-   "npi": 96,
-   "sos": 19,
-   "of": 146,
-   "enr": 2003
-  },
   "Stagg": {
    "c": "4A",
-   "npi": 71,
-   "sos": 68,
+   "npi": 77,
+   "sos": 54,
    "of": 146,
    "enr": 2431
   },
   "Grace Christian": {
    "enr": 58
   }
- },
- "enrSrc": "IHSA 2026-27 winter enrollments (base enrollment)"
+ }
 }
