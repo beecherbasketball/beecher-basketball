@@ -1,18 +1,17 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T17:36:01-06:00",
+ "updated": "2026-12-18T17:56:55-06:00",
  "days": [
   {
    "date": "2026-12-18",
    "games": [
     {
      "a": "Cissna Park",
-     "as": 31,
+     "as": 40,
      "b": "St. Anne",
-     "bs": 28,
-     "live": true,
-     "clock": "Q4 5:31"
+     "bs": 39,
+     "ot": false
     }
    ]
   }
