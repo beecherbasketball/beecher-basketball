@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-17T22:32:00-06:00",
+ "updated": "2026-12-18T06:08:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -200,6 +200,24 @@
      "bs": 51,
      "ot": false,
      "home": "Erie-Prophetstown"
+    },
+    {
+     "a": "Herscher",
+     "as": 56,
+     "b": "Donovan",
+     "bs": 38,
+     "ot": false,
+     "home": "Herscher",
+     "neutral": true
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 65,
+     "b": "St. Anne",
+     "bs": 41,
+     "ot": false,
+     "home": "Bishop McNamara",
+     "neutral": true
     }
    ]
   }
@@ -212,16 +230,6 @@
      "a": "Tri-Point",
      "b": "Hope Christian Academy",
      "time": "5:00 PM"
-    },
-    {
-     "a": "Donovan",
-     "b": "Herscher",
-     "time": "5:45 PM"
-    },
-    {
-     "a": "St. Anne",
-     "b": "Bishop McNamara",
-     "time": "7:00 PM"
     },
     {
      "a": "Donovan",
@@ -358,16 +366,6 @@
     "a": "Tri-Point",
     "b": "Hope Christian Academy",
     "time": "5:00 PM"
-   },
-   {
-    "a": "Donovan",
-    "b": "Herscher",
-    "time": "5:45 PM"
-   },
-   {
-    "a": "St. Anne",
-    "b": "Bishop McNamara",
-    "time": "7:00 PM"
    },
    {
     "a": "Donovan",

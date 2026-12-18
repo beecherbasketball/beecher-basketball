@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T22:32:00-06:00",
+ "updated": "2026-12-18T06:08:00-06:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -47,6 +47,20 @@
      "as": 64,
      "b": "Erie-Prophetstown",
      "bs": 51,
+     "ot": false
+    },
+    {
+     "a": "Herscher",
+     "as": 56,
+     "b": "Donovan",
+     "bs": 38,
+     "ot": false
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 65,
+     "b": "St. Anne",
+     "bs": 41,
      "ot": false
     }
    ]
