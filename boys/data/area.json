@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-17T21:33:00-06:00",
+ "updated": "2026-12-17T22:32:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -192,6 +192,14 @@
      "ot": false,
      "home": "Clifton Central",
      "neutral": true
+    },
+    {
+     "a": "Orion",
+     "as": 64,
+     "b": "Erie-Prophetstown",
+     "bs": 51,
+     "ot": false,
+     "home": "Erie-Prophetstown"
     }
    ]
   }

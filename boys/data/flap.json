@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T21:33:00-06:00",
+ "updated": "2026-12-17T22:32:00-06:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -40,6 +40,13 @@
      "as": 61,
      "b": "La Salette Academy",
      "bs": 38,
+     "ot": false
+    },
+    {
+     "a": "Orion",
+     "as": 64,
+     "b": "Erie-Prophetstown",
+     "bs": 51,
      "ot": false
     }
    ]
