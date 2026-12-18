@@ -68,14 +68,6 @@
      "home": "Oakwood"
     },
     {
-     "a": "Bradley-Bourbonnais",
-     "as": 62,
-     "b": "Lincoln-Way West",
-     "bs": 57,
-     "ot": false,
-     "home": "Lincoln-Way West"
-    },
-    {
      "a": "Gardner-South Wilmington",
      "as": 72,
      "b": "Grant Park",
@@ -283,12 +275,6 @@
      "time": "6:30 PM"
     },
     {
-     "a": "ICSDC",
-     "b": "Kankakee",
-     "time": "6:30 PM",
-     "u": "https://fan.hudl.com/usa/il/kankakee/organization/4145/kankakee-high-school/watch?b=QnJvYWRjYXN0NTA0MDI0MA=="
-    },
-    {
      "a": "Wilmington",
      "b": "Peotone",
      "time": "7:00 PM",
@@ -332,11 +318,6 @@
     {
      "a": "Orion",
      "b": "Monmouth-Roseville",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Homewood-Flossmoor",
-     "b": "Bradley-Bourbonnais",
      "time": "7:00 PM"
     },
     {
@@ -405,12 +386,6 @@
     "time": "6:30 PM"
    },
    {
-    "a": "ICSDC",
-    "b": "Kankakee",
-    "time": "6:30 PM",
-    "u": "https://fan.hudl.com/usa/il/kankakee/organization/4145/kankakee-high-school/watch?b=QnJvYWRjYXN0NTA0MDI0MA=="
-   },
-   {
     "a": "Wilmington",
     "b": "Peotone",
     "time": "7:00 PM",
@@ -454,11 +429,6 @@
    {
     "a": "Orion",
     "b": "Monmouth-Roseville",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Homewood-Flossmoor",
-    "b": "Bradley-Bourbonnais",
     "time": "7:00 PM"
    },
    {
