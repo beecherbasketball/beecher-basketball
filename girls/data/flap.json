@@ -1,65 +1,21 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T21:33:00-06:00",
- "days": [
-  {
-   "date": "2026-12-17",
-   "games": [
-    {
-     "a": "Dwight",
-     "as": 46,
-     "b": "Henry-Senachwine",
-     "bs": 28,
-     "ot": false
-    },
-    {
-     "a": "Tri-Point",
-     "as": 51,
-     "b": "Grant Park",
-     "bs": 26,
-     "ot": false
-    },
-    {
-     "a": "Lisle",
-     "as": 50,
-     "b": "Herscher",
-     "bs": 40,
-     "ot": false
-    },
-    {
-     "a": "Clifton Central",
-     "as": 56,
-     "b": "Grace Christian Academy",
-     "bs": 15,
-     "ot": false
-    },
-    {
-     "a": "Prairie Central",
-     "as": 75,
-     "b": "Coal City",
-     "bs": 15,
-     "ot": false
-    },
-    {
-     "a": "Westville",
-     "as": 54,
-     "b": "St. Anne/Donovan",
-     "bs": 18,
-     "ot": false
-    },
-    {
-     "a": "Somonauk/Leland",
-     "as": 65,
-     "b": "Reed-Custer",
-     "bs": 41,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-18T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-17",
-  "games": []
+  "date": "2026-12-18",
+  "games": [
+   {
+    "a": "Momence",
+    "b": "Westville",
+    "time": "5:00 PM"
+   },
+   {
+    "a": "St. Anne/Donovan",
+    "b": "Momence",
+    "time": "8:00 PM"
+   }
+  ]
  }
 }

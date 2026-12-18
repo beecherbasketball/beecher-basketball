@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-17T21:33:00-06:00",
+ "updated": "2026-12-18T09:15:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -240,26 +240,6 @@
  ],
  "sched": [
   {
-   "date": "2026-12-17",
-   "games": [
-    {
-     "a": "Andrew",
-     "b": "Lincoln-Way Central",
-     "time": "6:30 PM"
-    },
-    {
-     "a": "Cissna Park",
-     "b": "BHRA (CO-OP)",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Watseka",
-     "b": "Oakwood",
-     "time": "7:00 PM"
-    }
-   ]
-  },
-  {
    "date": "2026-12-18",
    "games": [
     {
@@ -301,22 +281,17 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "games": [
    {
-    "a": "Andrew",
-    "b": "Lincoln-Way Central",
-    "time": "6:30 PM"
+    "a": "Momence",
+    "b": "Westville",
+    "time": "5:00 PM"
    },
    {
-    "a": "Cissna Park",
-    "b": "BHRA (CO-OP)",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Watseka",
-    "b": "Oakwood",
-    "time": "7:00 PM"
+    "a": "St. Anne/Donovan",
+    "b": "Momence",
+    "time": "8:00 PM"
    }
   ]
  }

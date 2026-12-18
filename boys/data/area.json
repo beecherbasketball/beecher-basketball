@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T06:08:00-06:00",
+ "updated": "2026-12-18T09:15:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -151,14 +151,6 @@
      "bs": 41,
      "ot": false,
      "home": "Wilmington"
-    },
-    {
-     "a": "Orion",
-     "as": 64,
-     "b": "Erie-Prophetstown",
-     "bs": 51,
-     "ot": false,
-     "home": "Erie-Prophetstown"
     }
    ]
   },
@@ -202,6 +194,14 @@
      "neutral": true
     },
     {
+     "a": "Orion",
+     "as": 64,
+     "b": "Erie-Prophetstown",
+     "bs": 51,
+     "ot": false,
+     "home": "Erie-Prophetstown"
+    },
+    {
      "a": "Herscher",
      "as": 56,
      "b": "Donovan",
@@ -218,31 +218,28 @@
      "ot": false,
      "home": "Bishop McNamara",
      "neutral": true
+    },
+    {
+     "a": "Milford",
+     "as": 51,
+     "b": "Donovan",
+     "bs": 29,
+     "ot": false,
+     "home": "Milford"
+    },
+    {
+     "a": "St. Thomas More",
+     "as": 77,
+     "b": "Watseka",
+     "bs": 51,
+     "ot": false,
+     "home": "St. Thomas More",
+     "neutral": true
     }
    ]
   }
  ],
  "sched": [
-  {
-   "date": "2026-12-17",
-   "games": [
-    {
-     "a": "Tri-Point",
-     "b": "Hope Christian Academy",
-     "time": "5:00 PM"
-    },
-    {
-     "a": "Donovan",
-     "b": "Milford",
-     "time": "8:15 PM"
-    },
-    {
-     "a": "Watseka",
-     "b": "St. Thomas More",
-     "time": "8:15 PM"
-    }
-   ]
-  },
   {
    "date": "2026-12-18",
    "games": [
@@ -252,13 +249,13 @@
      "time": "4:30 PM"
     },
     {
-     "a": "Iroquois West",
-     "b": "Chrisman",
+     "a": "Midland",
+     "b": "Dwight",
      "time": "5:30 PM"
     },
     {
-     "a": "Midland",
-     "b": "Dwight",
+     "a": "Iroquois West",
+     "b": "Chrisman",
      "time": "5:30 PM"
     },
     {
@@ -267,24 +264,14 @@
      "time": "5:45 PM"
     },
     {
-     "a": "ICSDC",
-     "b": "Kankakee",
-     "time": "6:30 PM"
-    },
-    {
      "a": "Tri-Point",
      "b": "Westville",
      "time": "6:30 PM"
     },
     {
-     "a": "Iroquois West",
-     "b": "Watseka",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Orion",
-     "b": "Monmouth-Roseville",
-     "time": "7:00 PM"
+     "a": "ICSDC",
+     "b": "Kankakee",
+     "time": "6:30 PM"
     },
     {
      "a": "Wilmington",
@@ -292,8 +279,13 @@
      "time": "7:00 PM"
     },
     {
-     "a": "IC Catholic Prep",
-     "b": "Niles Notre Dame",
+     "a": "Streator",
+     "b": "Coal City",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Iroquois West",
+     "b": "Watseka",
      "time": "7:00 PM"
     },
     {
@@ -307,8 +299,8 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Homewood-Flossmoor",
-     "b": "Bradley-Bourbonnais",
+     "a": "IC Catholic Prep",
+     "b": "Niles Notre Dame",
      "time": "7:00 PM"
     },
     {
@@ -317,8 +309,13 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Streator",
-     "b": "Coal City",
+     "a": "Orion",
+     "b": "Monmouth-Roseville",
+     "time": "7:00 PM"
+    },
+    {
+     "a": "Homewood-Flossmoor",
+     "b": "Bradley-Bourbonnais",
      "time": "7:00 PM"
     },
     {
@@ -360,21 +357,91 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "games": [
    {
+    "a": "Cissna Park",
+    "b": "St. Anne",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Midland",
+    "b": "Dwight",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "Chrisman",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Clifton Central",
+    "b": "Hoopeston",
+    "time": "5:45 PM"
+   },
+   {
     "a": "Tri-Point",
-    "b": "Hope Christian Academy",
-    "time": "5:00 PM"
+    "b": "Westville",
+    "time": "6:30 PM"
    },
    {
-    "a": "Donovan",
-    "b": "Milford",
-    "time": "8:15 PM"
+    "a": "ICSDC",
+    "b": "Kankakee",
+    "time": "6:30 PM"
    },
    {
-    "a": "Watseka",
-    "b": "St. Thomas More",
+    "a": "Wilmington",
+    "b": "Peotone",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Streator",
+    "b": "Coal City",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "Watseka",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Seneca",
+    "b": "Putnam County",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Reed-Custer",
+    "b": "Manteno",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "IC Catholic Prep",
+    "b": "Niles Notre Dame",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Pontiac",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Orion",
+    "b": "Monmouth-Roseville",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Homewood-Flossmoor",
+    "b": "Bradley-Bourbonnais",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Bureau Valley",
+    "b": "Fulton",
+    "time": "7:30 PM"
+   },
+   {
+    "a": "Milford",
+    "b": "Herscher",
     "time": "8:15 PM"
    }
   ]

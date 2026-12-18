@@ -1,78 +1,96 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T06:08:00-06:00",
- "days": [
-  {
-   "date": "2026-12-16",
-   "games": [
-    {
-     "a": "Orion",
-     "as": 64,
-     "b": "Erie-Prophetstown",
-     "bs": 51,
-     "ot": false
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "games": [
-    {
-     "a": "Beecher Girls",
-     "as": 75,
-     "b": "Illinois Lutheran",
-     "bs": 28,
-     "xb": true,
-     "ot": false
-    },
-    {
-     "a": "Bishop McNamara",
-     "as": 62,
-     "b": "Cissna Park",
-     "bs": 37,
-     "ot": false
-    },
-    {
-     "a": "St. Thomas More",
-     "as": 91,
-     "b": "Iroquois West",
-     "bs": 43,
-     "ot": false
-    },
-    {
-     "a": "Winnebago",
-     "as": 59,
-     "b": "Dakota",
-     "bs": 42,
-     "ot": false
-    },
-    {
-     "a": "Clifton Central",
-     "as": 61,
-     "b": "La Salette Academy",
-     "bs": 38,
-     "ot": false
-    },
-    {
-     "a": "Herscher",
-     "as": 56,
-     "b": "Donovan",
-     "bs": 38,
-     "ot": false
-    },
-    {
-     "a": "Bishop McNamara",
-     "as": 65,
-     "b": "St. Anne",
-     "bs": 41,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-18T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-17",
-  "games": []
+  "date": "2026-12-18",
+  "games": [
+   {
+    "a": "Cissna Park",
+    "b": "St. Anne",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Midland",
+    "b": "Dwight",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "Chrisman",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Clifton Central",
+    "b": "Hoopeston",
+    "time": "5:45 PM"
+   },
+   {
+    "a": "Tri-Point",
+    "b": "Westville",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "ICSDC",
+    "b": "Kankakee",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Wilmington",
+    "b": "Peotone",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Streator",
+    "b": "Coal City",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Iroquois West",
+    "b": "Watseka",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Seneca",
+    "b": "Putnam County",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Reed-Custer",
+    "b": "Manteno",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "IC Catholic Prep",
+    "b": "Niles Notre Dame",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Pontiac",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Orion",
+    "b": "Monmouth-Roseville",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Homewood-Flossmoor",
+    "b": "Bradley-Bourbonnais",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Bureau Valley",
+    "b": "Fulton",
+    "time": "7:30 PM"
+   },
+   {
+    "a": "Milford",
+    "b": "Herscher",
+    "time": "8:15 PM"
+   }
+  ]
  }
 }
