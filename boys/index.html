@@ -575,6 +575,59 @@ table.tcx{width:100%}table.tcx td,table.tcx th{white-space:nowrap}
 @media (max-width:520px){.modal.tm .panel th,.modal.tm .panel td{padding-left:5px;padding-right:5px}.modal.tm .panel td{font-size:14px}.modal.tm .panel .tlogo.sm{width:22px;height:22px}.tm-hero{margin:0 -12px 4px;padding:12px 12px 16px}.tm-id .tlogo.pv-lg{width:62px;height:62px}}
 /* end team card */
 
+/* box score */
+.modal.bx{max-width:940px}
+.bx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bx-mu{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:8px;margin-top:14px}
+.bx-tm .pv-tn{font-size:22px}
+.bx-big{font-family:var(--display);font-weight:900;font-size:64px;line-height:.95;color:#fff;letter-spacing:.01em;font-variant-numeric:tabular-nums;text-shadow:3px 3px 0 #000}
+.bx-dash{font-family:var(--display);font-weight:900;font-size:40px;color:var(--orange);padding-top:118px;line-height:1}
+.bx-ls{margin:16px auto 0;max-width:560px;background:rgba(0,0,0,.55);border:1px solid #4A3420;border-radius:10px}
+.bx-ls table{width:100%;border-collapse:collapse}
+.bx-ls th{font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.1em;color:var(--orange-ink);padding:7px 8px 5px;border-bottom:1px solid #4A3420;text-align:center}
+.bx-ls td{padding:7px 8px;text-align:center;font-variant-numeric:tabular-nums;font-size:15px;color:#E8DCCB}
+.bx-ls tr+tr td{border-top:1px solid rgba(255,255,255,.06)}
+.bx-ls td.team{text-align:left;font-family:var(--display);font-weight:800;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:#fff;white-space:nowrap}
+.bx-ls td.team .tlogo{vertical-align:-6px;margin-right:8px}
+.bx-ls td.f{font-family:var(--display);font-weight:900;font-size:19px;color:#fff;background:rgba(242,122,44,.14)}
+.bx-ls th:last-child{background:rgba(242,122,44,.14)}
+.bx-body .bx-sec+.bx-sec{margin-top:22px}
+.bx-sec>.pv-h{margin-top:0}
+.bx-ts{background:#16120E;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.bx-ts-h{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;background:#211A14;border-bottom:2px solid var(--orange)}
+.bx-ts-h span{display:flex;align-items:center;gap:8px;min-width:0}
+.bx-ts-h b{font-family:var(--display);font-weight:900;font-size:16px;letter-spacing:.05em;text-transform:uppercase;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bx-ts-r{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;gap:4px 10px;padding:8px 14px 7px;font-variant-numeric:tabular-nums}
+.bx-ts-r+.bx-ts-r{border-top:1px solid var(--line)}
+.bx-ts-r>span{font-size:16px;font-weight:600;color:#F7EEE2}
+.bx-ts-r>span:last-of-type{text-align:right}
+.bx-ts-r>span.up{color:var(--orange-ink);font-weight:800}
+.bx-ts-r>span .note{font-size:12.5px;font-weight:500}
+.bx-ts-r>em{font-style:normal;font-family:var(--label);font-weight:700;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center}
+.bx-bar{grid-column:1/-1;display:flex;gap:3px;height:4px;margin-top:2px}
+.bx-bar i{display:block;height:100%;border-radius:2px}
+.bx-bar .bb{background:var(--orange)}.bx-bar .ob{background:#8C7B68}
+.bx-tc{background:#16120E;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.bx-tc.us{border-color:var(--orange);box-shadow:3px 3px 0 var(--orange)}
+.bx-tc .pv-ch{padding:9px 14px}
+.bx-tc.us .pv-ch{background:linear-gradient(90deg,#3A2210,#211A14);border-bottom-color:var(--orange)}
+.bx-sc{font-family:var(--display);font-weight:900;font-size:30px;line-height:1;color:#fff}
+.bx-tc table{width:100%}
+.bx-tc thead th{background:#211A14;font-family:var(--label);font-weight:700;letter-spacing:.08em;color:var(--orange-ink);border-bottom:2px solid var(--line)}
+.bx-tc tbody tr:nth-child(even){background:rgba(255,255,255,.025)}
+.bx-tc td{font-variant-numeric:tabular-nums}
+.bx-tc td.team{white-space:nowrap}
+.bx-no{display:inline-block;min-width:22px;margin-right:6px;font-family:var(--label);font-weight:700;font-size:13px;color:var(--muted)}
+.bx-tc tr.hi td:last-child b{color:#000;background:var(--orange);border-radius:5px;padding:1px 6px}
+.bx-tc tr.tot td{background:#211A14;border-top:2px solid var(--line);font-weight:800}
+.bx-fn{margin:0;padding:8px 14px 10px;font-size:12.5px}
+.bx-rc p{margin:0 0 10px;line-height:1.6}
+.bx-rc p.note{margin:4px 0 0;font-size:12.5px}
+.bx-rc .pv-lede{margin-bottom:12px}
+@media (max-width:640px){.bx-tc th:first-child,.bx-tc td:first-child{position:sticky;left:0;z-index:1;background:#16120E;box-shadow:1px 0 0 var(--line)}.bx-tc thead th:first-child{background:#211A14}.bx-tc tr.tot td:first-child{background:#211A14}.bx-tc tbody tr:nth-child(even) td:first-child{background:#1A1612}}
+@media (max-width:520px){.bx-big{font-size:50px}.bx-dash{font-size:30px;padding-top:100px}.bx-tm .pv-tn{font-size:18px}.bx-ls td,.bx-ls th{padding-left:5px;padding-right:5px}.bx-ls td.team{font-size:14px}.bx-hero .pv-info{flex-direction:column;align-items:center;gap:2px}.bx-hero .pv-info span+span::before{display:none}.bx-ls td.team .tlogo{display:none}.bx-ts-r{padding:8px 12px 7px}.bx-ts-r>span{font-size:15px}.bx-ts-r>em{font-size:12px;letter-spacing:.05em}.bx-tc .pv-ch,.bx-ts-h{padding:8px 12px}.bx-tc th,.bx-tc td{padding-left:6px;padding-right:6px}}
+/* end box score */
+
 /* Header record badges (Dec 14) */
 html .hero .meta.rec-hero{display:flex;flex-wrap:wrap;gap:8px 9px;align-items:stretch;font-size:inherit;color:inherit;margin:4px 0 2px}
 .rec-hero .rh{display:inline-flex;align-items:center;gap:6px;background:#0B0907;border:2px solid #F27A2C;border-radius:10px;padding:4px 10px 4px 8px;box-shadow:3px 3px 0 #000;line-height:1}
@@ -1278,31 +1331,40 @@ function boxTeamStats(g,order,name){var B=g.box||{},T=g.ts||{};
   var rows=[['FG',function(s){return sh(t[s],'fgm','fga');}],['3PT',function(s){return sh(t[s],'p3','p3a');}],['FT',function(s){return sh(t[s],'ftm','fta');}],
     ['Rebounds',function(s){return v(t[s],'reb');}],['Assists',function(s){return v(t[s],'ast');}],['Steals',function(s){return v(t[s],'stl');}],
     ['Turnovers',function(s){return ex(s,'to');}],['Points per possession',function(s){return ex(s,'ppp',2);}]];
-  return '<div class="panel tscroll" style="margin-bottom:14px"><table><thead><tr><th class="l">Team stats</th>'+order.map(function(s){return '<th>'+esc(name[s])+'</th>';}).join('')+'</tr></thead><tbody>'+
-    rows.map(function(r){return '<tr><td class="l">'+r[0]+'</td>'+order.map(function(s){return '<td>'+r[1](s)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';}
+  function val(h){h=String(h);var m=/\(([\d.]+)%\)/.exec(h);if(m)return parseFloat(m[1]);var x=parseFloat(h);return isNaN(x)?null:x;}
+  var LOW={'Turnovers':1,'TO%':1};
+  return '<div class="bx-sec"><h4 class="pv-h">Team stats</h4><div class="bx-ts"><div class="bx-ts-h"><span>'+logo(name[order[0]],'sm')+'<b>'+esc(name[order[0]])+'</b></span><span><b>'+esc(name[order[1]])+'</b>'+logo(name[order[1]],'sm')+'</span></div>'+
+    rows.map(function(r){var h0=r[1](order[0]),h1=r[1](order[1]),a=val(h0),b=val(h1),lo=LOW[r[0]],c0='',c1='',bar='';
+      if(a!=null&&b!=null&&a!==b){if((a>b)!==!!lo)c0=' class="up"';else c1=' class="up"';}
+      if(a!=null&&b!=null&&a+b>0){var pa=Math.round(100*a/(a+b));bar='<i class="bx-bar"><i class="'+(order[0]==='b'?'bb':'ob')+'" style="width:'+pa+'%"></i><i class="'+(order[1]==='b'?'bb':'ob')+'" style="width:'+(100-pa)+'%"></i></i>';}
+      return '<div class="bx-ts-r"><span'+c0+'>'+h0+'</span><em>'+r[0]+'</em><span'+c1+'>'+h1+'</span>'+bar+'</div>';}).join('')+'</div></div>';}
 function hasStats(p){return ['pts','fga','fta','p3a','reb','ast','stl'].some(function(k){return n(p[k])>0;});}
 function showBox(id){
   var g=G.concat(JG).filter(function(x){return x.id===id;})[0]||PASTG[id];if(!g||!isFinal(g))return;var BN=g.jv?'Beecher JV':'Beecher';
   var bw=won(g),order=bw?['b','o']:['o','b'],name={b:BN,o:g.opp},score={b:g.bs,o:g.os};
   function tbl(side){var rows=(g.box&&g.box[side])||[];var ext=rows.some(function(p){return p.fga!=null;});
     var t={fgm:0,fga:0,p3:0,p3a:0,ftm:0,fta:0,pts:0,reb:0,ast:0,stl:0};rows.forEach(function(p){for(var k in t)t[k]+=n(p[k]);});if(g.tt&&g.tt[side]){var TT2=g.tt[side];for(var k2 in TT2)t[k2]=TT2[k2];t.pts=n(score[side]);}
-    var head=ext?'<th>FG</th><th>3PT</th><th>FT</th><th>REB</th><th>AST</th><th>STL</th><th>PTS</th>':'<th>3PM</th><th>FT</th><th>Pts</th>';
+    var top=0;rows.forEach(function(p){top=Math.max(top,n(p.pts));});var head=ext?'<th>FG</th><th>3PT</th><th>FT</th><th>REB</th><th>AST</th><th>STL</th><th>PTS</th>':'<th>3PM</th><th>FT</th><th>Pts</th>';
     function cells(p){return ext?'<td>'+(p.fga!=null?n(p.fgm)+'-'+n(p.fga):'—')+'</td><td>'+(p.p3a!=null?n(p.p3)+'-'+n(p.p3a):n(p.p3))+'</td><td>'+n(p.ftm)+'-'+n(p.fta)+'</td><td>'+(p.reb!=null?n(p.reb):'—')+'</td><td>'+(p.ast!=null?n(p.ast):'—')+'</td><td>'+(p.stl!=null?n(p.stl):'—')+'</td><td><b>'+n(p.pts)+'</b></td>'
       :'<td>'+n(p.p3)+'</td><td>'+n(p.ftm)+'-'+n(p.fta)+'</td><td><b>'+n(p.pts)+'</b></td>';}
-    return '<div'+(ext?' class="bx-wide"':'')+'><div class="bx-h">'+logo(name[side])+'<b>'+esc(name[side])+'</b><span class="sc num">'+n(score[side])+'</span></div>'+
-      (rows.length?'<div class="tscroll"><table><thead><tr><th class="l">#</th><th class="l">Player</th>'+head+'</tr></thead><tbody>'+
-      rows.filter(hasStats).map(function(p){return '<tr><td class="l">'+esc(p.no||'')+'</td><td class="l team">'+(side==='b'&&!g.jv?(g.past?hlink(p.n):plink(p.n)):esc(p.n))+'</td>'+cells(p)+'</tr>';}).join('')+
-      '<tr class="tot"><td></td><td class="l">Totals</td>'+cells(t)+'</tr></tbody></table></div>'+(ext?'<p class="note" style="margin-top:6px;font-size:12.5px">FG = all field goals made-attempted. Shooting, rebounds, assists and steals from '+(g.bsrc?esc(g.bsrc):'Hudl')+'.</p>':''):(g.tt&&g.tt[side]?'<p class="note">Team totals only. See team stats above.</p>':'<p class="note">No player stats.</p>'))+'</div>';}
+    return '<div class="bx-tc'+(side==='b'?' us':'')+(ext?' bx-wide':'')+'"><div class="pv-ch">'+logo(name[side])+'<span class="pv-cn">'+esc(name[side])+'</span><span class="bx-sc">'+n(score[side])+'</span></div>'+
+      (rows.length?'<div class="tscroll"><table><thead><tr><th class="l">Player</th>'+head+'</tr></thead><tbody>'+
+      rows.filter(hasStats).map(function(p){return '<tr'+(top&&n(p.pts)===top?' class="hi"':'')+'><td class="l team"><span class="bx-no">'+esc(p.no||'')+'</span>'+(side==='b'&&!g.jv?(g.past?hlink(p.n):plink(p.n)):esc(p.n))+'</td>'+cells(p)+'</tr>';}).join('')+
+      '<tr class="tot"><td class="l">Totals</td>'+cells(t)+'</tr></tbody></table></div>'+(ext?'<p class="note bx-fn">FG = all field goals made-attempted. Shooting, rebounds, assists and steals from '+(g.bsrc?esc(g.bsrc):'Hudl')+'.</p>':''):(g.tt&&g.tt[side]?'<p class="note bx-fn">Team totals only. See team stats above.</p>':'<p class="note bx-fn">No player stats.</p>'))+'</div>';}
   var q='';if(g.q&&((g.q.b||[]).length||(g.q.o||[]).length)){var len=Math.max((g.q.b||[]).length,(g.q.o||[]).length);
-    q='<div class="panel tscroll" style="margin-bottom:14px"><table><thead><tr><th class="l">Team</th>'+Array.apply(null,{length:len}).map(function(_,i){return '<th>'+(i<4?'Q'+(i+1):len>5?'OT'+(i-3):'OT')+'</th>';}).join('')+'<th>F</th></tr></thead><tbody>'+
-    order.map(function(s){return '<tr><td class="l team">'+esc(name[s])+'</td>'+(g.q[s]||[]).map(function(v){return '<td>'+esc(v)+'</td>';}).join('')+'<td><b>'+n(score[s])+'</b></td></tr>';}).join('')+'</tbody></table></div>';}
+    q='<div class="bx-ls tscroll"><table><thead><tr><th class="l"></th>'+Array.apply(null,{length:len}).map(function(_,i){return '<th>'+(i<4?'Q'+(i+1):len>5?'OT'+(i-3):'OT')+'</th>';}).join('')+'<th>F</th></tr></thead><tbody>'+
+    order.map(function(s){return '<tr><td class="l team">'+logo(name[s],'sm')+esc(name[s])+'</td>'+(g.q[s]||[]).map(function(v){return '<td>'+esc(v)+'</td>';}).join('')+'<td class="f">'+n(score[s])+'</td></tr>';}).join('')+'</tbody></table></div>';}
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   var o=document.createElement('div');o.className='ovl';
-  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="box-h"><div class="modal-h"><div><h3>'+esc(dlabel(g))+', '+dparts(g).year+(g.time?' · '+esc(g.time):'')+(g.event?' · '+esc(g.event):'')+'</h3>'+
-    '<h2 id="box-h" style="margin-top:6px">'+esc(name[order[0]])+' '+n(score[order[0]])+', '+esc(name[order[1]])+' '+n(score[order[1]])+'</h2><div style="margin-top:6px;display:flex;gap:6px"><span class="pill final">'+finalLabel(g)+'</span><span class="pill">'+esc(g.loc||haLabel(g))+'</span></div></div><button class="btn" id="box-close">Close</button></div>'+
-    q+boxTeamStats(g,order,name)+'<div class="review"'+(['b','o'].some(function(sd){return ((g.box||{})[sd]||[]).some(function(p){return p.fga!=null;});})?' style="grid-template-columns:1fr"':'')+'>'+tbl('b')+tbl('o')+'</div>'+
-    (g.recap?'<div class="recap"><h3>Game Recap</h3>'+String(g.recap).split(/\n\n+/).map(function(x){return '<p>'+esc(x)+'</p>';}).join('')+'<p class="note">AI-written summary based on the '+(g.bsrc?esc(g.bsrc)+' box score':'scorebook')+'.</p></div>':'')+
-    (g.news&&g.news.length?'<div class="recap"><h3>In the News</h3><ul class="news-l">'+g.news.map(function(x){return '<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.t)+' ↗</a><span class="note"> · '+esc(x.src)+'</span></li>';}).join('')+'</ul></div>':'')+'</div>';
+  function side(s,i){return '<div class="pv-tm bx-tm'+(i?' r':'')+'">'+logo(name[s],'pv-lg')+'<span class="pv-tn">'+esc(name[s])+'</span><span class="bx-big num">'+n(score[s])+'</span></div>';}
+  o.innerHTML='<div class="modal pv bx" role="dialog" aria-modal="true" aria-labelledby="box-h"><div class="pv-hero bx-hero"><div class="pv-top"><span class="pv-eye">'+finalLabel(g)+'</span><button class="pv-x" id="box-close" aria-label="Close box score">✕</button></div>'+
+    '<h2 id="box-h" class="bx-sr">'+esc(name[order[0]])+' '+n(score[order[0]])+', '+esc(name[order[1]])+' '+n(score[order[1]])+'</h2>'+
+    '<div class="pv-when">'+esc(dlabel(g))+', '+dparts(g).year+(g.time?' <span>·</span> '+esc(g.time):'')+'</div>'+
+    '<div class="bx-mu">'+side(order[0],0)+'<span class="bx-dash">–</span>'+side(order[1],1)+'</div>'+
+    '<div class="pv-info">'+(g.event?'<span>'+esc(g.event)+'</span>':'')+'<span>'+esc(g.loc||haLabel(g))+'</span></div>'+q+'</div><div class="pv-body bx-body">'+
+    boxTeamStats(g,order,name)+'<div class="bx-sec"><h4 class="pv-h">Player stats</h4><div class="review"'+(['b','o'].some(function(sd){return ((g.box||{})[sd]||[]).some(function(p){return p.fga!=null;});})?' style="grid-template-columns:1fr"':'')+'>'+tbl('b')+tbl('o')+'</div></div>'+
+    (g.recap?'<div class="bx-sec bx-rc"><h4 class="pv-h">Game recap</h4>'+String(g.recap).split(/\n\n+/).map(function(x,i){return '<p'+(i?'':' class="pv-lede"')+'>'+esc(x)+'</p>';}).join('')+'<p class="note">AI-written summary based on the '+(g.bsrc?esc(g.bsrc)+' box score':'scorebook')+'.</p></div>':'')+
+    (g.news&&g.news.length?'<div class="bx-sec"><h4 class="pv-h">In the news</h4><ul class="news-l">'+g.news.map(function(x){return '<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.t)+' ↗</a><span class="note"> · '+esc(x.src)+'</span></li>';}).join('')+'</ul></div>':'')+'</div></div>';
   document.body.appendChild(o);
   function close(){o.remove();document.removeEventListener('keydown',k);}
   function k(e){if(e.key==='Escape')close();}
