@@ -1,19 +1,19 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T18:05:44-06:00",
+ "updated": "2026-12-17T18:19:56-06:00",
  "days": [
   {
    "date": "2026-12-17",
    "games": [
     {
      "a": "Beecher Girls",
-     "as": 48,
+     "as": 54,
      "b": "Illinois Lutheran",
-     "bs": 20,
+     "bs": 23,
      "xb": true,
      "live": true,
-     "clock": "Half"
+     "clock": "Q3 3:48"
     }
    ]
   }
