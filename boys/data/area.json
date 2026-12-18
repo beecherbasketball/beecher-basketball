@@ -151,6 +151,14 @@
      "bs": 41,
      "ot": false,
      "home": "Wilmington"
+    },
+    {
+     "a": "Orion",
+     "as": 64,
+     "b": "Erie-Prophetstown",
+     "bs": 51,
+     "ot": false,
+     "home": "Erie-Prophetstown"
     }
    ]
   },
@@ -192,14 +200,6 @@
      "ot": false,
      "home": "Clifton Central",
      "neutral": true
-    },
-    {
-     "a": "Orion",
-     "as": 64,
-     "b": "Erie-Prophetstown",
-     "bs": 51,
-     "ot": false,
-     "home": "Erie-Prophetstown"
     },
     {
      "a": "Herscher",
