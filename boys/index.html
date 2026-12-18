@@ -1205,7 +1205,7 @@ function careerHighsHTML(k){if(!DETAIL)return '';var cur=String(S.season||'').re
   G.forEach(function(g){if(!isFinal(g)||!g.box)return;(g.box.b||[]).forEach(function(p){if(norm(p.n)===k){var q=g.date.split('-').map(Number);log.push({p:p,y:q[0],m:q[1],d:q[2],opp:g.opp,ha:g.ha,bs:g.bs,os:g.os,ot:g.ot});}});});
   if(log.length<40)return '';
   log.sort(function(a,b){return (a.y-b.y)||(a.m-b.m)||(a.d-b.d);});
-  var ST=[['pts','Points'],['reb','Rebounds'],['ast','Assists'],['stl','Steals'],['blk','Blocks'],['p3','3-pointers'],['ftm','Free throws']];
+  var ST=[['pts','Points'],['reb','Rebounds'],['ast','Assists'],['stl','Steals'],['p3','3-pointers'],['ftm','Free throws']];
   var rows=ST.map(function(s){var hi=0,hits=[];log.forEach(function(r){var v=r.p[s[0]];if(v==null||v==='')return;v=n(v);if(v>hi){hi=v;hits=[r];}else if(v===hi&&hi>0)hits.push(r);});
     if(!hi)return '';var r=hits[hits.length-1],w=n(r.bs)>n(r.os),a=Math.max(n(r.bs),n(r.os)),b=Math.min(n(r.bs),n(r.os));
     return '<tr><td class="l">'+s[1]+'</td><td><b>'+hi+'</b>'+(hits.length>1?' <span class="note" style="font-size:12px">('+hits.length+'x)</span>':'')+'</td><td class="l team" style="white-space:normal">'+MON[r.m-1]+' '+r.d+', '+r.y+' · '+(r.ha==='A'?'at ':'vs ')+esc(r.opp)+'<div class="note" style="font-size:12.5px;margin-top:3px;white-space:nowrap"><span class="pill '+(w?'win':'loss')+'" style="padding:0 5px;font-size:11px">'+(w?'W':'L')+'</span> '+a+'–'+b+(r.ot?' OT':'')+'</div></td></tr>';}).join('');
