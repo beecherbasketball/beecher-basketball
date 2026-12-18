@@ -1199,6 +1199,19 @@ function showRVCTeam(name){
   document.addEventListener('keydown',kd);o.addEventListener('click',function(e){if(e.target===o||e.target.id==='rt-close')close();});$('rt-close').focus();}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-rvcteam]');if(b)showRVCTeam(b.dataset.rvcteam);});
 
+/* ---------- career highs (boys players with 40+ varsity games; Nathan 12/18) ---------- */
+function careerHighsHTML(k){if(!DETAIL)return '';var cur=String(S.season||'').replace('–','-'),log=[];
+  Object.keys(DETAIL).forEach(function(sk){if(sk===cur)return;var y0=Number(sk.slice(0,4));(DETAIL[sk].games||[]).forEach(function(g){((g.box||{}).b||[]).forEach(function(p){var nk=norm(p.n);nk=AL_ALIAS[nk]||nk;if(nk===k)log.push({p:p,y:g.m>=7?y0:y0+1,m:g.m,d:g.d,opp:g.opp,ha:g.ha,bs:g.bs,os:g.os,ot:g.ot});});});});
+  G.forEach(function(g){if(!isFinal(g)||!g.box)return;(g.box.b||[]).forEach(function(p){if(norm(p.n)===k){var q=g.date.split('-').map(Number);log.push({p:p,y:q[0],m:q[1],d:q[2],opp:g.opp,ha:g.ha,bs:g.bs,os:g.os,ot:g.ot});}});});
+  if(log.length<40)return '';
+  log.sort(function(a,b){return (a.y-b.y)||(a.m-b.m)||(a.d-b.d);});
+  var ST=[['pts','Points'],['reb','Rebounds'],['ast','Assists'],['stl','Steals'],['blk','Blocks'],['p3','3-pointers'],['ftm','Free throws']];
+  var rows=ST.map(function(s){var hi=0,hits=[];log.forEach(function(r){var v=r.p[s[0]];if(v==null||v==='')return;v=n(v);if(v>hi){hi=v;hits=[r];}else if(v===hi&&hi>0)hits.push(r);});
+    if(!hi)return '';var r=hits[hits.length-1],w=n(r.bs)>n(r.os),a=Math.max(n(r.bs),n(r.os)),b=Math.min(n(r.bs),n(r.os));
+    return '<tr><td class="l">'+s[1]+'</td><td><b>'+hi+'</b>'+(hits.length>1?' <span class="note" style="font-size:12px">('+hits.length+'x)</span>':'')+'</td><td class="l team" style="white-space:normal">'+MON[r.m-1]+' '+r.d+', '+r.y+' · '+(r.ha==='A'?'at ':'vs ')+esc(r.opp)+'<div class="note" style="font-size:12.5px;margin-top:3px;white-space:nowrap"><span class="pill '+(w?'win':'loss')+'" style="padding:0 5px;font-size:11px">'+(w?'W':'L')+'</span> '+a+'–'+b+(r.ot?' OT':'')+'</div></td></tr>';}).join('');
+  if(!rows)return '';
+  return '<h3 style="margin:18px 0 8px">Career highs</h3><div class="panel tscroll"><table><thead><tr><th class="l">Stat</th><th>High</th><th class="l">Game</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    '<p class="note" style="margin-top:6px;font-size:12.5px">Single-game varsity highs over '+log.length+' games with box scores. Ties show the most recent game.</p>';}
 /* ---------- player game log ---------- */
 function rosterP(name){var k=norm(name);return (R.players||[]).filter(function(p){return norm(p.name)===k;})[0]||null;}
 function plink(name){var p=rosterP(name);return p?'<button class="plink" data-player="'+esc(p.name)+'">'+esc(name)+'</button>':esc(name);}
@@ -1243,7 +1256,7 @@ function showPlayer(name){
   o=document.createElement('div');o.className='ovl';
   o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="pl-h"><div class="modal-h"><div><h3>'+esc(S.season||'')+' Varsity · '+[P.pos,P.ht,P.yr].filter(Boolean).map(esc).join(' · ')+'</h3><h2 id="pl-h" style="margin-top:6px"><span style="color:var(--orange)">#'+esc(P.no)+'</span> '+esc(P.name)+'</h2></div><button class="btn" id="pl-close">Close</button></div>'+
     '<div class="subnav" role="tablist" style="position:static;margin:0 0 4px;border:0;padding:0;background:none"><button role="tab" data-plv="season" aria-selected="true">'+esc(S.season||'This season')+'</button><button role="tab" data-plv="career" aria-selected="false">Career stats</button></div>'+
-    '<div id="pl-body">'+seasonHTML+'</div></div>';
+    '<div id="pl-body">'+seasonHTML+'</div><div id="pl-highs"></div></div>';
   o.addEventListener('click',function(e){var b=e.target.closest('[data-plv]');if(!b)return;view=b.dataset.plv;o.querySelectorAll('[data-plv]').forEach(function(x){x.setAttribute('aria-selected',String(x===b));});$('pl-body').innerHTML=view==='career'?careerHTML():seasonHTML;});
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   document.body.appendChild(o);
@@ -1252,6 +1265,7 @@ function showPlayer(name){
   document.addEventListener('keydown',kd);
   o.addEventListener('click',function(e){if(e.target===o||e.target.id==='pl-close')close();});
   $('pl-close').focus();
+  loadDetail(function(){var h=document.getElementById('pl-highs');if(h&&document.body.contains(o))h.innerHTML=careerHighsHTML(k);});
 }
 
 /* ---------- former player career ---------- */
@@ -1280,7 +1294,7 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
     '<div class="pl-bar">'+bar.map(function(c){return '<div><b class="num">'+c[0]+'</b><span>'+c[1]+'</span></div>';}).join('')+'</div>'+
     '<h3 style="margin:16px 0 8px">Career stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th><th>GP</th><th>PTS</th><th>PPG</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>REB</th><th>AST</th><th>STL</th></tr></thead><tbody>'+body+
     '<tr class="tot"><td class="l">Career</td><td>'+T.g+'</td><td>'+T.pts+'</td><td>'+(T.g?one(T.pts/T.g):'—')+'</td><td>'+(has.fga?T.fgm+'-'+T.fga:'—')+'</td><td>'+(T.fga?pct(T.fgm,T.fga):'—')+'</td><td>'+(T.p3a&&T.p3m===T.p3?T.p3+'-'+T.p3a:T.p3)+'</td><td>'+(T.p3a?pct(T.p3m,T.p3a):'—')+'</td><td>'+T.ftm+'-'+T.fta+'</td><td>'+pct(T.ftm,T.fta)+'</td><td>'+(has.reb?T.reb:'—')+'</td><td>'+(has.ast?T.ast:'—')+'</td><td>'+(has.stl?T.stl:'—')+'</td></tr></tbody></table></div>'+
-    '<p class="note" style="margin-top:6px;font-size:12.5px">Seasons with Hudl box scores. Tap a season to open it.</p></div>';
+    '<p class="note" style="margin-top:6px;font-size:12.5px">Seasons with Hudl box scores. Tap a season to open it.</p>'+careerHighsHTML(norm(a.name))+'</div>';
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});document.body.appendChild(o);
   function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(e.key==='Escape')close();}
   document.addEventListener('keydown',kd);o.addEventListener('click',function(e){if(e.target===o||e.target.id==='al-close')close();});$('al-close').focus();}
