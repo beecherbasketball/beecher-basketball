@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T18:38:12-06:00",
+ "updated": "2026-12-17T20:36:00-06:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -13,6 +13,34 @@
      "bs": 28,
      "xb": true,
      "ot": false
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 62,
+     "b": "Cissna Park",
+     "bs": 37,
+     "ot": false
+    },
+    {
+     "a": "St. Thomas More",
+     "as": 91,
+     "b": "Iroquois West",
+     "bs": 43,
+     "ot": false
+    },
+    {
+     "a": "Winnebago",
+     "as": 59,
+     "b": "Dakota",
+     "bs": 42,
+     "ot": false
+    },
+    {
+     "a": "Clifton Central",
+     "as": 61,
+     "b": "La Salette Academy",
+     "bs": 38,
+     "ot": false
     }
    ]
   }
@@ -21,34 +49,14 @@
   "date": "2026-12-17",
   "games": [
    {
-    "a": "Cissna Park",
-    "b": "Bishop McNamara",
-    "time": "4:30 PM"
-   },
-   {
     "a": "Tri-Point",
     "b": "Hope Christian Academy",
     "time": "5:00 PM"
    },
    {
-    "a": "Iroquois West",
-    "b": "St. Thomas More",
-    "time": "5:45 PM"
-   },
-   {
     "a": "Donovan",
     "b": "Herscher",
     "time": "5:45 PM"
-   },
-   {
-    "a": "Winnebago",
-    "b": "Dakota",
-    "time": "6:30 PM"
-   },
-   {
-    "a": "La Salette Academy",
-    "b": "Clifton Central",
-    "time": "7:00 PM"
    },
    {
     "a": "St. Anne",

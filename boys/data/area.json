@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-17T09:15:00-06:00",
+ "updated": "2026-12-17T20:36:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -153,6 +153,47 @@
      "home": "Wilmington"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "games": [
+    {
+     "a": "Bishop McNamara",
+     "as": 62,
+     "b": "Cissna Park",
+     "bs": 37,
+     "ot": false,
+     "home": "Bishop McNamara",
+     "neutral": true
+    },
+    {
+     "a": "St. Thomas More",
+     "as": 91,
+     "b": "Iroquois West",
+     "bs": 43,
+     "ot": false,
+     "home": "St. Thomas More",
+     "neutral": true
+    },
+    {
+     "a": "Winnebago",
+     "as": 59,
+     "b": "Dakota",
+     "bs": 42,
+     "ot": false,
+     "home": "Dakota",
+     "neutral": true
+    },
+    {
+     "a": "Clifton Central",
+     "as": 61,
+     "b": "La Salette Academy",
+     "bs": 38,
+     "ot": false,
+     "home": "Clifton Central",
+     "neutral": true
+    }
+   ]
   }
  ],
  "sched": [
@@ -160,34 +201,14 @@
    "date": "2026-12-17",
    "games": [
     {
-     "a": "Cissna Park",
-     "b": "Bishop McNamara",
-     "time": "4:30 PM"
-    },
-    {
      "a": "Tri-Point",
      "b": "Hope Christian Academy",
      "time": "5:00 PM"
     },
     {
-     "a": "Iroquois West",
-     "b": "St. Thomas More",
-     "time": "5:45 PM"
-    },
-    {
      "a": "Donovan",
      "b": "Herscher",
      "time": "5:45 PM"
-    },
-    {
-     "a": "Winnebago",
-     "b": "Dakota",
-     "time": "6:30 PM"
-    },
-    {
-     "a": "La Salette Academy",
-     "b": "Clifton Central",
-     "time": "7:00 PM"
     },
     {
      "a": "St. Anne",
@@ -326,34 +347,14 @@
   "date": "2026-12-17",
   "games": [
    {
-    "a": "Cissna Park",
-    "b": "Bishop McNamara",
-    "time": "4:30 PM"
-   },
-   {
     "a": "Tri-Point",
     "b": "Hope Christian Academy",
     "time": "5:00 PM"
    },
    {
-    "a": "Iroquois West",
-    "b": "St. Thomas More",
-    "time": "5:45 PM"
-   },
-   {
     "a": "Donovan",
     "b": "Herscher",
     "time": "5:45 PM"
-   },
-   {
-    "a": "Winnebago",
-    "b": "Dakota",
-    "time": "6:30 PM"
-   },
-   {
-    "a": "La Salette Academy",
-    "b": "Clifton Central",
-    "time": "7:00 PM"
    },
    {
     "a": "St. Anne",

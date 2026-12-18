@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-17T20:01:00-06:00",
+ "updated": "2026-12-17T20:36:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -204,22 +204,36 @@
      "home": "Herscher"
     },
     {
-     "a": "Grace Christian Academy",
-     "as": 10,
-     "b": "Clifton Central",
-     "bs": 41,
-     "live": true,
-     "clock": "Q3 0:33",
+     "a": "Clifton Central",
+     "as": 56,
+     "b": "Grace Christian Academy",
+     "bs": 15,
+     "ot": false,
      "home": "Clifton Central"
     },
     {
-     "a": "Coal City",
-     "as": 11,
-     "b": "Prairie Central",
-     "bs": 67,
-     "live": true,
-     "clock": "Q3 0:31",
+     "a": "Prairie Central",
+     "as": 75,
+     "b": "Coal City",
+     "bs": 15,
+     "ot": false,
      "home": "Prairie Central"
+    },
+    {
+     "a": "Westville",
+     "as": 54,
+     "b": "St. Anne/Donovan",
+     "bs": 18,
+     "ot": false,
+     "home": "Westville"
+    },
+    {
+     "a": "Somonauk/Leland",
+     "as": 65,
+     "b": "Reed-Custer",
+     "bs": 41,
+     "ot": false,
+     "home": "Somonauk/Leland"
     }
    ]
   }
@@ -229,29 +243,9 @@
    "date": "2026-12-17",
    "games": [
     {
-     "a": "Grant Park",
-     "b": "Tri-Point",
-     "time": "5:30 PM"
-    },
-    {
-     "a": "Henry-Senachwine",
-     "b": "Dwight",
-     "time": "6:00 PM"
-    },
-    {
-     "a": "St. Anne/Donovan",
-     "b": "Westville",
-     "time": "6:30 PM"
-    },
-    {
      "a": "Andrew",
      "b": "Lincoln-Way Central",
      "time": "6:30 PM"
-    },
-    {
-     "a": "Grace Christian Academy",
-     "b": "Clifton Central",
-     "time": "7:00 PM"
     },
     {
      "a": "Cissna Park",
@@ -259,23 +253,8 @@
      "time": "7:00 PM"
     },
     {
-     "a": "Lisle",
-     "b": "Herscher",
-     "time": "7:00 PM"
-    },
-    {
      "a": "Watseka",
      "b": "Oakwood",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Reed-Custer",
-     "b": "Somonauk/Leland",
-     "time": "7:00 PM"
-    },
-    {
-     "a": "Coal City",
-     "b": "Prairie Central",
      "time": "7:00 PM"
     }
    ]
@@ -325,29 +304,9 @@
   "date": "2026-12-17",
   "games": [
    {
-    "a": "Grant Park",
-    "b": "Tri-Point",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "Henry-Senachwine",
-    "b": "Dwight",
-    "time": "6:00 PM"
-   },
-   {
-    "a": "St. Anne/Donovan",
-    "b": "Westville",
-    "time": "6:30 PM"
-   },
-   {
     "a": "Andrew",
     "b": "Lincoln-Way Central",
     "time": "6:30 PM"
-   },
-   {
-    "a": "Grace Christian Academy",
-    "b": "Clifton Central",
-    "time": "7:00 PM"
    },
    {
     "a": "Cissna Park",
@@ -355,23 +314,8 @@
     "time": "7:00 PM"
    },
    {
-    "a": "Lisle",
-    "b": "Herscher",
-    "time": "7:00 PM"
-   },
-   {
     "a": "Watseka",
     "b": "Oakwood",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Reed-Custer",
-    "b": "Somonauk/Leland",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Coal City",
-    "b": "Prairie Central",
     "time": "7:00 PM"
    }
   ]
