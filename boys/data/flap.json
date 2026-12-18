@@ -4,6 +4,18 @@
  "updated": "2026-12-18T06:08:00-06:00",
  "days": [
   {
+   "date": "2026-12-16",
+   "games": [
+    {
+     "a": "Orion",
+     "as": 64,
+     "b": "Erie-Prophetstown",
+     "bs": 51,
+     "ot": false
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "games": [
     {
@@ -40,13 +52,6 @@
      "as": 61,
      "b": "La Salette Academy",
      "bs": 38,
-     "ot": false
-    },
-    {
-     "a": "Orion",
-     "as": 64,
-     "b": "Erie-Prophetstown",
-     "bs": 51,
      "ot": false
     },
     {
