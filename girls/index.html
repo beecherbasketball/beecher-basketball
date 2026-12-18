@@ -1401,12 +1401,12 @@ function viewTeamStats(){
   var cols=[['s','Season','l',function(r){return '<button class="plink" data-season="'+(r.cur?'now':esc(r.s))+'"><b>'+esc(r.s)+'</b></button>'+(r.cur?' <span class="pill" style="font-size:10px;padding:1px 6px">Now</span>':'');}],
     ['wp','W-L','',function(r){return r.w==null?'—':r.w+'–'+r.l;}],
     ['ppg','PPG','',function(r){return '<b>'+f1(r.ppg)+'</b>';}],['oppg','Opp PPG','',function(r){return f1(r.oppg);}],
-    ['mar','Margin','',function(r){return r.mar==null?'—':(r.mar>=0?'+':'')+one(r.mar);}],
+    ['mar','Margin','',function(r){return r.mar==null?'—':(r.mar>=0?'+':'')+one(r.mar);}],['pppv','PPP','',function(r){return r.pppv==null?'—':Number(r.pppv).toFixed(2);}],
     ['rpg','Reb','',function(r){return f1(r.rpg);}],['apg','Ast','',function(r){return f1(r.apg);}],['spg','Stl','',function(r){return f1(r.spg);}],
     ['fgmg','FG','',function(r){return ma(r.fgmg,r.fgag);}],['fgp','FG%','',function(r){return fp(r.fgp);}],
     ['p3g','3PT','',function(r){return ma(r.p3g,r.p3ag);}],['p3p','3P%','',function(r){return fp(r.p3p);}],
     ['ftmg','FT','',function(r){return ma(r.ftmg,r.ftag);}],['ftp','FT%','',function(r){return fp(r.ftp);}]];
-  cols.push(['tpg','TO','',function(r){return f1(r.tpg);}],['topv','TO%','',function(r){return fp(r.topv);}],['orp','OREB%','',function(r){return fp(r.orp);}],['pppv','PPP','',function(r){return r.pppv==null?'—':Number(r.pppv).toFixed(2);}]);
+  cols.push(['tpg','TO','',function(r){return f1(r.tpg);}],['topv','TO%','',function(r){return fp(r.topv);}],['orp','OREB%','',function(r){return fp(r.orp);}]);
   rows.sort(function(a,b){var k=tsSort.key,av=a[k],bv=b[k];if(k==='s')return tsSort.dir*String(av).localeCompare(String(bv));
     if(av==null&&bv==null)return 0;if(av==null)return 1;if(bv==null)return -1;return tsSort.dir*(av-bv);});
   return '<div class="stack"><div><div class="sechead"><h2>Team Stats by Season</h2><p class="note">Per-game averages. Tap a column to sort.</p></div>'+
