@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T20:36:00-06:00",
+ "updated": "2026-12-17T21:33:00-06:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -60,22 +60,6 @@
  ],
  "upcoming": {
   "date": "2026-12-17",
-  "games": [
-   {
-    "a": "Andrew",
-    "b": "Lincoln-Way Central",
-    "time": "6:30 PM"
-   },
-   {
-    "a": "Cissna Park",
-    "b": "BHRA (CO-OP)",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Watseka",
-    "b": "Oakwood",
-    "time": "7:00 PM"
-   }
-  ]
+  "games": []
  }
 }

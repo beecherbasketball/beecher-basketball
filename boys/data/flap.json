@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T20:36:00-06:00",
+ "updated": "2026-12-17T21:33:00-06:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -47,32 +47,6 @@
  ],
  "upcoming": {
   "date": "2026-12-17",
-  "games": [
-   {
-    "a": "Tri-Point",
-    "b": "Hope Christian Academy",
-    "time": "5:00 PM"
-   },
-   {
-    "a": "Donovan",
-    "b": "Herscher",
-    "time": "5:45 PM"
-   },
-   {
-    "a": "St. Anne",
-    "b": "Bishop McNamara",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Donovan",
-    "b": "Milford",
-    "time": "8:15 PM"
-   },
-   {
-    "a": "Watseka",
-    "b": "St. Thomas More",
-    "time": "8:15 PM"
-   }
-  ]
+  "games": []
  }
 }
