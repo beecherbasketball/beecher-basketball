@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T17:21:12-06:00",
+ "updated": "2026-12-18T17:36:01-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -235,13 +235,13 @@
    "games": [
     {
      "a": "Cissna Park",
-     "as": 23,
+     "as": 31,
      "b": "St. Anne",
-     "bs": 17,
+     "bs": 28,
      "home": "St. Anne",
      "neutral": true,
      "live": true,
-     "clock": "Q3 3:49",
+     "clock": "Q4 5:31",
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
     }
    ]
