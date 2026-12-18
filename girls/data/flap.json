@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-17T19:36:00-06:00",
+ "updated": "2026-12-17T19:51:00-06:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -24,29 +24,29 @@
     },
     {
      "a": "Lisle",
-     "as": 31,
+     "as": 40,
      "b": "Herscher",
-     "bs": 26,
+     "bs": 35,
      "live": true,
-     "clock": "Q3 4:20",
+     "clock": "Q4 3:24",
      "home": "Herscher"
     },
     {
      "a": "Grace Christian Academy",
-     "as": 8,
+     "as": 10,
      "b": "Clifton Central",
-     "bs": 27,
+     "bs": 37,
      "live": true,
-     "clock": "Half",
+     "clock": "Q3 3:29",
      "home": "Clifton Central"
     },
     {
      "a": "Coal City",
      "as": 8,
      "b": "Prairie Central",
-     "bs": 33,
+     "bs": 44,
      "live": true,
-     "clock": "Q2 1:00",
+     "clock": "Q3 6:55",
      "home": "Prairie Central"
     }
    ]
