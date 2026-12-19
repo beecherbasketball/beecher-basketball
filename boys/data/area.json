@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T21:16:55-06:00",
+ "updated": "2026-12-18T21:33:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -316,7 +316,8 @@
      "b": "Dakota",
      "bs": 45,
      "home": "Dakota",
-     "ot": false
+     "ot": false,
+     "neutral": true
     },
     {
      "a": "Dwight",
@@ -347,6 +348,30 @@
      "live": true,
      "clock": "Q1 7:13",
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
+    },
+    {
+     "a": "Kankakee",
+     "as": 65,
+     "b": "ICSDC",
+     "bs": 32,
+     "ot": false,
+     "home": "Kankakee"
+    },
+    {
+     "a": "Niles Notre Dame",
+     "as": 57,
+     "b": "IC Catholic Prep",
+     "bs": 30,
+     "ot": false,
+     "home": "Niles Notre Dame"
+    },
+    {
+     "a": "Homewood-Flossmoor",
+     "as": 78,
+     "b": "Bradley-Bourbonnais",
+     "bs": 40,
+     "ot": false,
+     "home": "Bradley-Bourbonnais"
     }
    ]
   }
@@ -371,12 +396,6 @@
      "b": "Putnam County",
      "time": "7:00 PM",
      "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
-    },
-    {
-     "a": "IC Catholic Prep",
-     "b": "Niles Notre Dame",
-     "time": "7:00 PM",
-     "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
     }
    ]
   },
@@ -425,12 +444,6 @@
     "b": "Putnam County",
     "time": "7:00 PM",
     "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
-   },
-   {
-    "a": "IC Catholic Prep",
-    "b": "Niles Notre Dame",
-    "time": "7:00 PM",
-    "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
    }
   ]
  }
