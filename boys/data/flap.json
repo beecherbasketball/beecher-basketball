@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T17:56:55-06:00",
+ "updated": "2026-12-18T18:15:45-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -12,6 +12,14 @@
      "b": "St. Anne",
      "bs": 39,
      "ot": false
+    },
+    {
+     "a": "Hoopeston",
+     "as": 4,
+     "b": "Clifton Central",
+     "bs": 2,
+     "live": true,
+     "clock": "Q1 5:00"
     }
    ]
   }
@@ -28,11 +36,6 @@
     "a": "Iroquois West",
     "b": "Chrisman",
     "time": "5:30 PM"
-   },
-   {
-    "a": "Clifton Central",
-    "b": "Hoopeston",
-    "time": "5:45 PM"
    },
    {
     "a": "Tri-Point",

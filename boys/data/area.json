@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T17:56:55-06:00",
+ "updated": "2026-12-18T18:15:45-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -242,6 +242,17 @@
      "neutral": true,
      "ot": false,
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
+    },
+    {
+     "a": "Hoopeston",
+     "as": 4,
+     "b": "Clifton Central",
+     "bs": 2,
+     "home": "Hoopeston",
+     "neutral": true,
+     "live": true,
+     "clock": "Q1 5:00",
+     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
     }
    ]
   }
@@ -261,12 +272,6 @@
      "b": "Chrisman",
      "time": "5:30 PM",
      "u": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"
-    },
-    {
-     "a": "Clifton Central",
-     "b": "Hoopeston",
-     "time": "5:45 PM",
-     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
     },
     {
      "a": "Tri-Point",
@@ -372,12 +377,6 @@
     "b": "Chrisman",
     "time": "5:30 PM",
     "u": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"
-   },
-   {
-    "a": "Clifton Central",
-    "b": "Hoopeston",
-    "time": "5:45 PM",
-    "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
    },
    {
     "a": "Tri-Point",
