@@ -1,11 +1,18 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-19T13:22:59-06:00",
+ "updated": "2026-12-19T14:33:00-06:00",
  "days": [
   {
    "date": "2026-12-19",
    "games": [
+    {
+     "a": "Hoopeston",
+     "as": 57,
+     "b": "Donovan",
+     "bs": 45,
+     "ot": false
+    },
     {
      "a": "Beecher Girls",
      "as": 52,
