@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T18:55:51-06:00",
+ "updated": "2026-12-18T19:17:10-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -15,11 +15,35 @@
     },
     {
      "a": "Clifton Central",
-     "as": 38,
+     "as": 64,
      "b": "Hoopeston",
-     "bs": 25,
+     "bs": 33,
      "live": true,
-     "clock": "Q3 4:57"
+     "clock": "Q4 0:35"
+    },
+    {
+     "a": "Peotone",
+     "as": 24,
+     "b": "Wilmington",
+     "bs": 3,
+     "live": true,
+     "clock": "Q1 0:33"
+    },
+    {
+     "a": "Streator",
+     "as": 20,
+     "b": "Coal City",
+     "bs": 18,
+     "live": true,
+     "clock": "Q2 2:38"
+    },
+    {
+     "a": "Reed-Custer",
+     "as": 22,
+     "b": "Manteno",
+     "bs": 13,
+     "live": true,
+     "clock": "Q2 7:07"
     }
    ]
   }
@@ -43,16 +67,6 @@
     "time": "6:30 PM"
    },
    {
-    "a": "Wilmington",
-    "b": "Peotone",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Streator",
-    "b": "Coal City",
-    "time": "7:00 PM"
-   },
-   {
     "a": "Iroquois West",
     "b": "Watseka",
     "time": "7:00 PM"
@@ -60,11 +74,6 @@
    {
     "a": "Seneca",
     "b": "Putnam County",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Reed-Custer",
-    "b": "Manteno",
     "time": "7:00 PM"
    },
    {

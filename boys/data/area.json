@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T18:55:51-06:00",
+ "updated": "2026-12-18T19:17:10-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -245,14 +245,44 @@
     },
     {
      "a": "Clifton Central",
-     "as": 38,
+     "as": 64,
      "b": "Hoopeston",
-     "bs": 25,
+     "bs": 33,
      "home": "Hoopeston",
      "neutral": true,
      "live": true,
-     "clock": "Q3 4:57",
+     "clock": "Q4 0:35",
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
+    },
+    {
+     "a": "Peotone",
+     "as": 24,
+     "b": "Wilmington",
+     "bs": 3,
+     "home": "Peotone",
+     "live": true,
+     "clock": "Q1 0:33",
+     "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/watch?b=QnJvYWRjYXN0NTA2Nzc3OA=="
+    },
+    {
+     "a": "Streator",
+     "as": 20,
+     "b": "Coal City",
+     "bs": 18,
+     "home": "Coal City",
+     "live": true,
+     "clock": "Q2 2:38",
+     "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school/watch?b=QnJvYWRjYXN0NDgzMTIyMg=="
+    },
+    {
+     "a": "Reed-Custer",
+     "as": 22,
+     "b": "Manteno",
+     "bs": 13,
+     "home": "Manteno",
+     "live": true,
+     "clock": "Q2 7:07",
+     "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school/watch?b=QnJvYWRjYXN0NDgwNDkxMA=="
     }
    ]
   }
@@ -279,18 +309,6 @@
      "time": "6:30 PM"
     },
     {
-     "a": "Wilmington",
-     "b": "Peotone",
-     "time": "7:00 PM",
-     "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/watch?b=QnJvYWRjYXN0NTA2Nzc3OA=="
-    },
-    {
-     "a": "Streator",
-     "b": "Coal City",
-     "time": "7:00 PM",
-     "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school/watch?b=QnJvYWRjYXN0NDgzMTIyMg=="
-    },
-    {
      "a": "Iroquois West",
      "b": "Watseka",
      "time": "7:00 PM",
@@ -301,12 +319,6 @@
      "b": "Putnam County",
      "time": "7:00 PM",
      "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
-    },
-    {
-     "a": "Reed-Custer",
-     "b": "Manteno",
-     "time": "7:00 PM",
-     "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school/watch?b=QnJvYWRjYXN0NDgwNDkxMA=="
     },
     {
      "a": "IC Catholic Prep",
@@ -384,18 +396,6 @@
     "time": "6:30 PM"
    },
    {
-    "a": "Wilmington",
-    "b": "Peotone",
-    "time": "7:00 PM",
-    "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/watch?b=QnJvYWRjYXN0NTA2Nzc3OA=="
-   },
-   {
-    "a": "Streator",
-    "b": "Coal City",
-    "time": "7:00 PM",
-    "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school/watch?b=QnJvYWRjYXN0NDgzMTIyMg=="
-   },
-   {
     "a": "Iroquois West",
     "b": "Watseka",
     "time": "7:00 PM",
@@ -406,12 +406,6 @@
     "b": "Putnam County",
     "time": "7:00 PM",
     "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
-   },
-   {
-    "a": "Reed-Custer",
-    "b": "Manteno",
-    "time": "7:00 PM",
-    "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school/watch?b=QnJvYWRjYXN0NDgwNDkxMA=="
    },
    {
     "a": "IC Catholic Prep",
