@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T18:15:45-06:00",
+ "updated": "2026-12-18T18:35:41-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -14,12 +14,12 @@
      "ot": false
     },
     {
-     "a": "Hoopeston",
-     "as": 4,
-     "b": "Clifton Central",
-     "bs": 2,
+     "a": "Clifton Central",
+     "as": 26,
+     "b": "Hoopeston",
+     "bs": 18,
      "live": true,
-     "clock": "Q1 5:00"
+     "clock": "Q2 2:02"
     }
    ]
   }

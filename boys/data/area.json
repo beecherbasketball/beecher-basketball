@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T18:15:45-06:00",
+ "updated": "2026-12-18T18:35:41-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -244,14 +244,14 @@
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
     },
     {
-     "a": "Hoopeston",
-     "as": 4,
-     "b": "Clifton Central",
-     "bs": 2,
+     "a": "Clifton Central",
+     "as": 26,
+     "b": "Hoopeston",
+     "bs": 18,
      "home": "Hoopeston",
      "neutral": true,
      "live": true,
-     "clock": "Q1 5:00",
+     "clock": "Q2 2:02",
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
     }
    ]
