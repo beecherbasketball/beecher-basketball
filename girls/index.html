@@ -1417,7 +1417,7 @@ function viewArea(){
     var sc=(SC[ds]||[]).filter(function(g){return g.a&&g.b&&!/^tba$/i.test(g.a)&&!/^tba$/i.test(g.b)&&!done[pk(g.a,g.b)];});
     if(ds<today)sc=[];
     var cnt=res.length+sc.length;if(!cnt)continue;any=1;
-    var cards=res.map(function(g){var a=cn(g.a),b=cn(g.b),live=g.live,w=n(g.as)>=n(g.bs),X=live||w?[a,g.as]:[b,g.bs],Y=live||w?[b,g.bs]:[a,g.as];var hm=g.home?cn(g.home):(live?b:null);if(hm&&X[0]===hm){var T_=X;X=Y;Y=T_;}
+    var cards=res.filter(function(g){return !g.live;}).concat(res.filter(function(g){return g.live;})).map(function(g){var a=cn(g.a),b=cn(g.b),live=g.live,w=n(g.as)>=n(g.bs),X=live||w?[a,g.as]:[b,g.bs],Y=live||w?[b,g.bs]:[a,g.as];var hm=g.home?cn(g.home):(live?b:null);if(hm&&X[0]===hm){var T_=X;X=Y;Y=T_;}
       return '<div class="sb"><span class="sb-w'+(live||n(X[1])<n(Y[1])?'':' sb-win')+'">'+logo(X[0],'sm')+'<b'+lg(X[0],hm===X[0])+'>'+(hm===X[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(X[0],esc(shortN(X[0])))+'</b><b class="num">'+esc(X[1]==null?'–':X[1])+'</b></span><span class="sb-w'+(!live&&n(Y[1])>n(X[1])?' sb-win':'')+'">'+logo(Y[0],'sm')+'<b'+lg(Y[0],hm===Y[0])+'>'+(hm===Y[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(Y[0],esc(shortN(Y[0])))+'</b><b class="num">'+esc(Y[1]==null?'–':Y[1])+'</b></span>'+
         '<span class="sb-m"><span class="sb-tag'+(live?' rvc':'')+'">'+arTag(live?(g.clock?esc(g.clock):'Live'):g.ot?'Final/OT':'Final',arWatch(g,ds,!live),live)+'</span></span></div>';})
       .concat(sc.map(function(g){var a=cn(g.a),b=cn(g.b);
