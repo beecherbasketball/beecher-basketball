@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T20:17:08-06:00",
+ "updated": "2026-12-18T20:33:00-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -65,6 +65,20 @@
      "bs": 45,
      "live": true,
      "clock": "Q4 3:36"
+    },
+    {
+     "a": "Byron",
+     "as": 59,
+     "b": "Dakota",
+     "bs": 45,
+     "ot": false
+    },
+    {
+     "a": "Homewood-Flossmoor",
+     "as": 63,
+     "b": "Bradley-Bourbonnais",
+     "bs": 35,
+     "live": true
     }
    ]
   }

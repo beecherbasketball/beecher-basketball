@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T20:17:08-06:00",
+ "updated": "2026-12-18T20:33:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -309,6 +309,22 @@
      "live": true,
      "clock": "Q4 3:36",
      "u": "https://fan.hudl.com/usa/il/monmouth/organization/7666/monmouth-roseville-high-school/watch?b=QnJvYWRjYXN0NDk1NDU5OQ%3D%3D"
+    },
+    {
+     "a": "Byron",
+     "as": 59,
+     "b": "Dakota",
+     "bs": 45,
+     "ot": false,
+     "home": "Dakota"
+    },
+    {
+     "a": "Homewood-Flossmoor",
+     "as": 63,
+     "b": "Bradley-Bourbonnais",
+     "bs": 35,
+     "live": true,
+     "home": "Bradley-Bourbonnais"
     }
    ]
   }

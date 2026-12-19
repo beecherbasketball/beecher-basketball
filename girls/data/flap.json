@@ -1,16 +1,24 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T09:15:00-06:00",
- "days": [],
+ "updated": "2026-12-18T20:33:00-06:00",
+ "days": [
+  {
+   "date": "2026-12-18",
+   "games": [
+    {
+     "a": "Westville",
+     "as": 62,
+     "b": "Momence",
+     "bs": 13,
+     "ot": false
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-18",
   "games": [
-   {
-    "a": "Momence",
-    "b": "Westville",
-    "time": "5:00 PM"
-   },
    {
     "a": "St. Anne/Donovan",
     "b": "Momence",
