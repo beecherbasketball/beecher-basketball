@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T20:59:40-06:00",
+ "updated": "2026-12-18T21:16:55-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -285,10 +285,10 @@
      "a": "Watseka",
      "as": 65,
      "b": "Iroquois West",
-     "bs": 37,
+     "bs": 40,
      "home": "Watseka",
-     "live": true,
-     "clock": "Q4 1:53",
+     "live": false,
+     "ot": false,
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
     },
     {
@@ -329,13 +329,24 @@
     },
     {
      "a": "Bureau Valley",
-     "as": 17,
+     "as": 28,
      "b": "Fulton",
-     "bs": 4,
+     "bs": 12,
      "home": "Fulton",
      "live": true,
-     "clock": "Q1 0:23",
+     "clock": "Q2 1:07",
      "u": "https://fan.hudl.com/usa/il/fulton/organization/6692/fulton-high-school/watch?b=QnJvYWRjYXN0NTE1NTA4NQ%3D%3D"
+    },
+    {
+     "a": "Milford",
+     "as": 0,
+     "b": "Herscher",
+     "bs": 0,
+     "home": "Herscher",
+     "neutral": true,
+     "live": true,
+     "clock": "Q1 7:13",
+     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
     }
    ]
   }
@@ -366,12 +377,6 @@
      "b": "Niles Notre Dame",
      "time": "7:00 PM",
      "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-    },
-    {
-     "a": "Milford",
-     "b": "Herscher",
-     "time": "8:15 PM",
-     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
     }
    ]
   },
@@ -426,12 +431,6 @@
     "b": "Niles Notre Dame",
     "time": "7:00 PM",
     "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-   },
-   {
-    "a": "Milford",
-    "b": "Herscher",
-    "time": "8:15 PM",
-    "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
    }
   ]
  }

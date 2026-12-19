@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T20:59:40-06:00",
+ "updated": "2026-12-18T21:16:55-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -46,9 +46,9 @@
      "a": "Watseka",
      "as": 65,
      "b": "Iroquois West",
-     "bs": 37,
-     "live": true,
-     "clock": "Q4 1:53"
+     "bs": 40,
+     "live": false,
+     "ot": false
     },
     {
      "a": "Pontiac",
@@ -82,11 +82,19 @@
     },
     {
      "a": "Bureau Valley",
-     "as": 17,
+     "as": 28,
      "b": "Fulton",
-     "bs": 4,
+     "bs": 12,
      "live": true,
-     "clock": "Q1 0:23"
+     "clock": "Q2 1:07"
+    },
+    {
+     "a": "Milford",
+     "as": 0,
+     "b": "Herscher",
+     "bs": 0,
+     "live": true,
+     "clock": "Q1 7:13"
     }
    ]
   }
@@ -113,11 +121,6 @@
     "a": "IC Catholic Prep",
     "b": "Niles Notre Dame",
     "time": "7:00 PM"
-   },
-   {
-    "a": "Milford",
-    "b": "Herscher",
-    "time": "8:15 PM"
    }
   ]
  }
