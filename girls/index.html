@@ -739,7 +739,7 @@ function recTag(name,g){var r=recOf(name,g);return r?'<span class="next-rec">'+e
 function hTeam(t){return (isBch(t)||(typeof rtFind==='function'&&rtFind(t)))?'<button class="plink nul" data-rvcteam="'+esc(t)+'">'+esc(t)+'</button>':esc(t);}
 function matchup(g,big){
   var L=liveOf(g),fin=isFinal(g);
-  if(fin||L){var o=fin?ordered(g,g.bs,g.os):ordered(g,L.bs,L.os);
+  if(fin||L){var o=fin?ordered(g,g.bs,g.os):[['Beecher',L.bs],[g.opp,L.os]];
     var lead=Number(o[0][1])>Number(o[1][1]);return '<span class="next-rows">'+[0,1].map(function(i){return '<span class="next-row'+(i===0&&lead?' lead':'')+'">'+logo(o[i][0])+'<span class="nm">'+hTeam(o[i][0])+'</span>'+(fin&&o[i][0]==='Beecher'&&won(g)?'<span class="res-big win">W</span>':'')+recTag(o[i][0],g)+'<b class="next-sc">'+esc(o[i][1])+'</b></span>';}).join('')+'</span>';}
   return '<span class="next-side">'+logo('Beecher')+'<span>'+hTeam('Beecher')+recTag('Beecher',g)+'</span></span><span class="vs">'+(g.ha==='A'?'at':'vs')+'</span><span class="next-side">'+logo(g.opp)+'<span>'+hTeam(g.opp)+recTag(g.opp,g)+'</span></span>';
 }
@@ -771,7 +771,7 @@ function gameCard(g){
   var fin=isFinal(g),L=liveOf(g),live=!!L||inWindow(g),u=streamFor(g),d=dparts(g);
   var res;
   if(fin){var w=won(g),hi=Math.max(n(g.bs),n(g.os)),lo=Math.min(n(g.bs),n(g.os));res='<span class="pill '+(w?'win':'loss')+'">'+(w?'W':'L')+'</span><b class="num">'+hi+'–'+lo+'</b>'+(g.ot?'<span class="ot">OT</span>':'');}
-  else if(L){var o=ordered(g,L.bs,L.os);res='<span class="pill live">Live'+(L.clock?' · '+esc(L.clock):'')+'</span><b class="num">'+esc(o[0][1])+'–'+esc(o[1][1])+'</b>';}
+  else if(L){var o=[['Beecher',L.bs],[g.opp,L.os]];res='<span class="pill live">Live'+(L.clock?' · '+esc(L.clock):'')+'</span><b class="num">'+esc(o[0][1])+'–'+esc(o[1][1])+'</b>';}
   else if(live)res='<span class="pill live">Live</span>';
   else res='<b>'+esc(g.time||'TBA')+'</b>';
   var hasBox=fin&&g.box&&((g.box.b||[]).length||(g.box.o||[]).length);
@@ -1339,7 +1339,7 @@ function showBox(id){
 function tkR(n){try{return /^beecher/i.test(n)?'':nrTag(n);}catch(e){return '';}}
 function tickItem(a,as,b,bs,tag){var w=Number(as)>=Number(bs);var A=w?[a,as]:[b,bs],B=w?[b,bs]:[a,as];
   return '<span class="tk-i">'+(tag?'<span class="tk-tag">'+esc(tag)+'</span>':'')+'<b>'+tkR(A[0])+esc(A[0])+' '+esc(A[1])+'</b>, '+tkR(B[0])+esc(B[0])+' '+esc(B[1])+'</span>';}
-function liveItem(a,as,b,bs,clock){var w=Number(as)>=Number(bs);var A=w?[a,as]:[b,bs],B=w?[b,bs]:[a,as];
+function liveItem(a,as,b,bs,clock){var w=/^Beecher/.test(a)?true:/^Beecher/.test(b)?false:Number(as)>=Number(bs);var A=w?[a,as]:[b,bs],B=w?[b,bs]:[a,as];
   return '<span class="tk-i tk-on"><span class="tk-live">Live'+(clock?' '+esc(clock):'')+'</span>'+tkR(A[0])+esc(A[0])+' '+esc(A[1])+', '+tkR(B[0])+esc(B[0])+' '+esc(B[1])+'</span>';}
 /* one night's scores stay up until 5 PM Central the next day */
 function tkWatch(t){var L=TK.teams;if(!L||!L.length)return true;var x=' '+norm(String(t).replace(/[-\/]/g,' '))+' ';
