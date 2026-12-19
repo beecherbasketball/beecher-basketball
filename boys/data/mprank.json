@@ -701,6 +701,13 @@
    "sos": -4,
    "sosRank": 129,
    "of": 157
+  },
+  "East Dubuque": {
+   "cls": "1A",
+   "rank": 6,
+   "sos": 1.5,
+   "sosRank": 45,
+   "of": 222
   }
  }
 }
