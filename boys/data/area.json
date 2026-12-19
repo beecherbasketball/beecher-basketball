@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T21:56:47-06:00",
+ "updated": "2026-12-19T06:08:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -301,22 +301,20 @@
     },
     {
      "a": "Pontiac",
-     "as": 44,
+     "as": 59,
      "b": "Prairie Central",
-     "bs": 27,
+     "bs": 37,
      "home": "Pontiac",
-     "live": true,
-     "clock": "Q3"
+     "ot": false
     },
     {
      "a": "Orion",
-     "as": 70,
+     "as": 72,
      "b": "Monmouth-Roseville",
-     "bs": 45,
+     "bs": 49,
      "home": "Monmouth-Roseville",
-     "live": true,
-     "clock": "Q4 3:36",
-     "u": "https://fan.hudl.com/usa/il/monmouth/organization/7666/monmouth-roseville-high-school/watch?b=QnJvYWRjYXN0NDk1NDU5OQ%3D%3D"
+     "u": "https://fan.hudl.com/usa/il/monmouth/organization/7666/monmouth-roseville-high-school/watch?b=QnJvYWRjYXN0NDk1NDU5OQ%3D%3D",
+     "ot": false
     },
     {
      "a": "Byron",
@@ -324,7 +322,8 @@
      "b": "Dakota",
      "bs": 45,
      "home": "Dakota",
-     "ot": false
+     "ot": false,
+     "neutral": true
     },
     {
      "a": "Dwight",
@@ -355,6 +354,30 @@
      "live": true,
      "clock": "Q3 3:11",
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
+    },
+    {
+     "a": "Kankakee",
+     "as": 65,
+     "b": "ICSDC",
+     "bs": 32,
+     "ot": false,
+     "home": "Kankakee"
+    },
+    {
+     "a": "Homewood-Flossmoor",
+     "as": 78,
+     "b": "Bradley-Bourbonnais",
+     "bs": 40,
+     "ot": false,
+     "home": "Bradley-Bourbonnais"
+    },
+    {
+     "a": "Seneca",
+     "as": 72,
+     "b": "Putnam County",
+     "bs": 55,
+     "ot": false,
+     "home": "Putnam County"
     }
    ]
   }
@@ -373,12 +396,6 @@
      "a": "Tri-Point",
      "b": "Westville",
      "time": "6:30 PM"
-    },
-    {
-     "a": "Seneca",
-     "b": "Putnam County",
-     "time": "7:00 PM",
-     "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
     }
    ]
   },
@@ -421,12 +438,6 @@
     "a": "Tri-Point",
     "b": "Westville",
     "time": "6:30 PM"
-   },
-   {
-    "a": "Seneca",
-    "b": "Putnam County",
-    "time": "7:00 PM",
-    "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
    }
   ]
  }

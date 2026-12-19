@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T21:33:00-06:00",
+ "updated": "2026-12-19T06:08:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -247,6 +247,14 @@
      "bs": 13,
      "ot": false,
      "home": "Westville"
+    },
+    {
+     "a": "St. Anne/Donovan",
+     "as": 42,
+     "b": "Momence",
+     "bs": 11,
+     "ot": false,
+     "home": "Momence"
     }
    ]
   }
@@ -254,13 +262,7 @@
  "sched": [
   {
    "date": "2026-12-18",
-   "games": [
-    {
-     "a": "St. Anne/Donovan",
-     "b": "Momence",
-     "time": "8:00 PM"
-    }
-   ]
+   "games": []
   },
   {
    "date": "2026-12-19",
@@ -290,12 +292,6 @@
  ],
  "upcoming": {
   "date": "2026-12-18",
-  "games": [
-   {
-    "a": "St. Anne/Donovan",
-    "b": "Momence",
-    "time": "8:00 PM"
-   }
-  ]
+  "games": []
  }
 }
