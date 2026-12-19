@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T19:17:10-06:00",
+ "updated": "2026-12-18T19:37:10-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -250,28 +250,27 @@
      "bs": 33,
      "home": "Hoopeston",
      "neutral": true,
-     "live": true,
-     "clock": "Q4 0:35",
+     "ot": false,
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
     },
     {
      "a": "Peotone",
-     "as": 24,
+     "as": 40,
      "b": "Wilmington",
-     "bs": 3,
+     "bs": 15,
      "home": "Peotone",
      "live": true,
-     "clock": "Q1 0:33",
+     "clock": "Q3 3:10",
      "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/watch?b=QnJvYWRjYXN0NTA2Nzc3OA=="
     },
     {
      "a": "Streator",
-     "as": 20,
+     "as": 24,
      "b": "Coal City",
-     "bs": 18,
+     "bs": 21,
      "home": "Coal City",
      "live": true,
-     "clock": "Q2 2:38",
+     "clock": "Q3 6:05",
      "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school/watch?b=QnJvYWRjYXN0NDgzMTIyMg=="
     },
     {
@@ -283,6 +282,15 @@
      "live": true,
      "clock": "Q2 7:07",
      "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school/watch?b=QnJvYWRjYXN0NDgwNDkxMA=="
+    },
+    {
+     "a": "Pontiac",
+     "as": 15,
+     "b": "Prairie Central",
+     "bs": 9,
+     "home": "Pontiac",
+     "live": true,
+     "clock": "Q1"
     }
    ]
   }
@@ -325,11 +333,6 @@
      "b": "Niles Notre Dame",
      "time": "7:00 PM",
      "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-    },
-    {
-     "a": "Prairie Central",
-     "b": "Pontiac",
-     "time": "7:00 PM"
     },
     {
      "a": "Orion",
@@ -412,11 +415,6 @@
     "b": "Niles Notre Dame",
     "time": "7:00 PM",
     "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-   },
-   {
-    "a": "Prairie Central",
-    "b": "Pontiac",
-    "time": "7:00 PM"
    },
    {
     "a": "Orion",

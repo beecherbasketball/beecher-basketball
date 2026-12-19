@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T19:17:10-06:00",
+ "updated": "2026-12-18T19:37:10-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -18,24 +18,23 @@
      "as": 64,
      "b": "Hoopeston",
      "bs": 33,
-     "live": true,
-     "clock": "Q4 0:35"
+     "ot": false
     },
     {
      "a": "Peotone",
-     "as": 24,
+     "as": 40,
      "b": "Wilmington",
-     "bs": 3,
+     "bs": 15,
      "live": true,
-     "clock": "Q1 0:33"
+     "clock": "Q3 3:10"
     },
     {
      "a": "Streator",
-     "as": 20,
+     "as": 24,
      "b": "Coal City",
-     "bs": 18,
+     "bs": 21,
      "live": true,
-     "clock": "Q2 2:38"
+     "clock": "Q3 6:05"
     },
     {
      "a": "Reed-Custer",
@@ -44,6 +43,14 @@
      "bs": 13,
      "live": true,
      "clock": "Q2 7:07"
+    },
+    {
+     "a": "Pontiac",
+     "as": 15,
+     "b": "Prairie Central",
+     "bs": 9,
+     "live": true,
+     "clock": "Q1"
     }
    ]
   }
@@ -79,11 +86,6 @@
    {
     "a": "IC Catholic Prep",
     "b": "Niles Notre Dame",
-    "time": "7:00 PM"
-   },
-   {
-    "a": "Prairie Central",
-    "b": "Pontiac",
     "time": "7:00 PM"
    },
    {
