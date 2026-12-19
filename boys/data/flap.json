@@ -1,1 +1,57 @@
-{"label":"Flapjacks Out of Town Scoreboard","src":"MaxPreps","updated":"2026-12-19T09:20:00-06:00","days":[],"upcoming":{"date":"2026-12-19","games":[{"a":"North Newton","b":"Beecher Girls","time":"11:45 AM","xb":true},{"a":"Biggsville West Central","b":"Fulton","time":"12:00 PM","neutral":true},{"a":"Watseka","b":"Cissna Park","time":"3:30 PM"},{"a":"Rock Falls","b":"East Dubuque","time":"4:30 PM"},{"a":"Williamsville","b":"Manteno","time":"5:00 PM"},{"a":"Clinton","b":"Seneca","time":"6:30 PM"},{"a":"Bishop McNamara","b":"St. Thomas More","time":"6:30 PM"}]}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-19T11:56:02-06:00",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "games": [
+    {
+     "a": "Beecher Girls",
+     "as": 6,
+     "b": "North Newton",
+     "bs": 4,
+     "xb": true,
+     "live": true,
+     "clock": "Q1 5:05"
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "date": "2026-12-19",
+  "games": [
+   {
+    "a": "Biggsville West Central",
+    "b": "Fulton",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Watseka",
+    "b": "Cissna Park",
+    "time": "3:30 PM"
+   },
+   {
+    "a": "Rock Falls",
+    "b": "East Dubuque",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Williamsville",
+    "b": "Manteno",
+    "time": "5:00 PM"
+   },
+   {
+    "a": "Clinton",
+    "b": "Seneca",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Bishop McNamara",
+    "b": "St. Thomas More",
+    "time": "6:30 PM"
+   }
+  ]
+ }
+}
