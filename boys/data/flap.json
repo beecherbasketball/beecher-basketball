@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T20:56:15-06:00",
+ "updated": "2026-12-18T20:59:40-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -79,6 +79,14 @@
      "b": "Midland",
      "bs": 60,
      "ot": false
+    },
+    {
+     "a": "Bureau Valley",
+     "as": 17,
+     "b": "Fulton",
+     "bs": 4,
+     "live": true,
+     "clock": "Q1 0:23"
     }
    ]
   }
@@ -105,11 +113,6 @@
     "a": "IC Catholic Prep",
     "b": "Niles Notre Dame",
     "time": "7:00 PM"
-   },
-   {
-    "a": "Bureau Valley",
-    "b": "Fulton",
-    "time": "7:30 PM"
    },
    {
     "a": "Milford",

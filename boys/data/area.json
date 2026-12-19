@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T20:56:15-06:00",
+ "updated": "2026-12-18T20:59:40-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -326,6 +326,16 @@
      "home": "Dwight",
      "ot": false,
      "u": "https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school/watch?b=QnJvYWRjYXN0NDkwMDgzNw=="
+    },
+    {
+     "a": "Bureau Valley",
+     "as": 17,
+     "b": "Fulton",
+     "bs": 4,
+     "home": "Fulton",
+     "live": true,
+     "clock": "Q1 0:23",
+     "u": "https://fan.hudl.com/usa/il/fulton/organization/6692/fulton-high-school/watch?b=QnJvYWRjYXN0NTE1NTA4NQ%3D%3D"
     }
    ]
   }
@@ -356,12 +366,6 @@
      "b": "Niles Notre Dame",
      "time": "7:00 PM",
      "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-    },
-    {
-     "a": "Bureau Valley",
-     "b": "Fulton",
-     "time": "7:30 PM",
-     "u": "https://fan.hudl.com/usa/il/fulton/organization/6692/fulton-high-school/watch?b=QnJvYWRjYXN0NTE1NTA4NQ%3D%3D"
     },
     {
      "a": "Milford",
@@ -422,11 +426,6 @@
     "b": "Niles Notre Dame",
     "time": "7:00 PM",
     "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-   },
-   {
-    "a": "Bureau Valley",
-    "b": "Fulton",
-    "time": "7:30 PM"
    },
    {
     "a": "Milford",
