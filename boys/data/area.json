@@ -1,1 +1,433 @@
-{"week":"2026-12-14","updated":"2026-12-18T21:36:12-06:00","src":"MaxPreps","days":[{"date":"2026-12-14","games":[{"a":"Dakota","as":57,"b":"Forreston","bs":54,"ot":false,"home":"Forreston"},{"a":"Cissna Park","as":69,"b":"Georgetown-Ridge Farm","bs":33,"ot":false,"home":"Cissna Park"},{"a":"Dwight","as":57,"b":"Fieldcrest","bs":53,"ot":false,"home":"Dwight"},{"a":"Hoopeston","as":76,"b":"Donovan","bs":50,"ot":false,"home":"Hoopeston"},{"a":"Hope Christian Academy","as":61,"b":"Momence","bs":47,"ot":false,"home":"Hope Christian Academy"}]},{"date":"2026-12-15","games":[{"a":"Cissna Park","as":50,"b":"Donovan","bs":35,"ot":false,"home":"Cissna Park"},{"a":"Oakwood","as":65,"b":"Watseka","bs":32,"ot":false,"home":"Oakwood"},{"a":"Gardner-South Wilmington","as":72,"b":"Grant Park","bs":25,"ot":false,"home":"Gardner-South Wilmington"},{"a":"Reed-Custer","as":53,"b":"Streator","bs":46,"ot":false,"home":"Reed-Custer"},{"a":"Clifton Central","as":71,"b":"Momence","bs":35,"ot":false,"home":"Momence"},{"a":"Herscher","as":49,"b":"Wilmington","bs":45,"ot":false,"home":"Herscher"},{"a":"Coal City","as":54,"b":"Peotone","bs":43,"ot":false,"home":"Coal City"},{"a":"Prairie Central","as":54,"b":"Normal University","bs":48,"ot":false,"home":"Prairie Central"},{"a":"Moline","as":67,"b":"Orion","bs":59,"ot":false,"home":"Moline"},{"a":"Schlarman","as":46,"b":"Iroquois West","bs":39,"ot":false,"home":"Iroquois West"}]},{"date":"2026-12-16","games":[{"a":"Wilmington","as":56,"b":"Momence","bs":41,"ot":false,"home":"Wilmington"},{"a":"Orion","as":64,"b":"Erie-Prophetstown","bs":51,"ot":false,"home":"Erie-Prophetstown"}]},{"date":"2026-12-17","games":[{"a":"Bishop McNamara","as":62,"b":"Cissna Park","bs":37,"ot":false,"home":"Bishop McNamara","neutral":true},{"a":"St. Thomas More","as":91,"b":"Iroquois West","bs":43,"ot":false,"home":"St. Thomas More","neutral":true},{"a":"Winnebago","as":59,"b":"Dakota","bs":42,"ot":false,"home":"Dakota","neutral":true},{"a":"Clifton Central","as":61,"b":"La Salette Academy","bs":38,"ot":false,"home":"Clifton Central","neutral":true},{"a":"Herscher","as":56,"b":"Donovan","bs":38,"ot":false,"home":"Herscher","neutral":true},{"a":"Bishop McNamara","as":65,"b":"St. Anne","bs":41,"ot":false,"home":"Bishop McNamara","neutral":true},{"a":"Milford","as":51,"b":"Donovan","bs":29,"ot":false,"home":"Milford"},{"a":"St. Thomas More","as":77,"b":"Watseka","bs":51,"ot":false,"home":"St. Thomas More","neutral":true}]},{"date":"2026-12-18","games":[{"a":"Niles Notre Dame","as":57,"b":"IC Catholic Prep","bs":30,"ot":false,"home":"Niles Notre Dame"},{"a":"Cissna Park","as":40,"b":"St. Anne","bs":39,"home":"St. Anne","neutral":true,"ot":false,"u":"https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"},{"a":"Clifton Central","as":64,"b":"Hoopeston","bs":33,"home":"Hoopeston","neutral":true,"ot":false,"u":"https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"},{"a":"Peotone","as":52,"b":"Wilmington","bs":19,"home":"Peotone","live":true,"clock":"Q3 1:43","u":"https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/watch?b=QnJvYWRjYXN0NTA2Nzc3OA=="},{"a":"Coal City","as":49,"b":"Streator","bs":39,"home":"Coal City","ot":false,"u":"https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school/watch?b=QnJvYWRjYXN0NDgzMTIyMg=="},{"a":"Reed-Custer","as":57,"b":"Manteno","bs":49,"home":"Manteno","ot":false,"u":"https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school/watch?b=QnJvYWRjYXN0NDgwNDkxMA=="},{"a":"Watseka","as":65,"b":"Iroquois West","bs":40,"home":"Watseka","live":false,"ot":false,"u":"https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"},{"a":"Pontiac","as":44,"b":"Prairie Central","bs":27,"home":"Pontiac","live":true,"clock":"Q3"},{"a":"Orion","as":70,"b":"Monmouth-Roseville","bs":45,"home":"Monmouth-Roseville","live":true,"clock":"Q4 3:36","u":"https://fan.hudl.com/usa/il/monmouth/organization/7666/monmouth-roseville-high-school/watch?b=QnJvYWRjYXN0NDk1NDU5OQ%3D%3D"},{"a":"Byron","as":59,"b":"Dakota","bs":45,"home":"Dakota","ot":false},{"a":"Dwight","as":71,"b":"Midland","bs":60,"home":"Dwight","ot":false,"u":"https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school/watch?b=QnJvYWRjYXN0NDkwMDgzNw=="},{"a":"Bureau Valley","as":38,"b":"Fulton","bs":14,"home":"Fulton","live":true,"clock":"Q3 3:31","u":"https://fan.hudl.com/usa/il/fulton/organization/6692/fulton-high-school/watch?b=QnJvYWRjYXN0NTE1NTA4NQ%3D%3D"},{"a":"Herscher","as":22,"b":"Milford","bs":9,"home":"Herscher","neutral":true,"live":true,"clock":"Q2 3:25","u":"https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"}]}],"sched":[{"date":"2026-12-18","games":[{"a":"Iroquois West","b":"Chrisman","time":"5:30 PM","u":"https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"},{"a":"Tri-Point","b":"Westville","time":"6:30 PM"},{"a":"Seneca","b":"Putnam County","time":"7:00 PM","u":"https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"}]},{"date":"2026-12-19","games":[{"a":"Fulton","b":"Abingdon","time":"8:00 AM"},{"a":"Biggsville West Central","b":"Fulton","time":"12:00 PM"},{"a":"Williamsville","b":"Manteno","time":"5:00 PM"},{"a":"Clinton","b":"Seneca","time":"6:30 PM"}]}],"upcoming":{"date":"2026-12-18","games":[{"a":"Iroquois West","b":"Chrisman","time":"5:30 PM","u":"https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"},{"a":"Tri-Point","b":"Westville","time":"6:30 PM"},{"a":"Seneca","b":"Putnam County","time":"7:00 PM","u":"https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"}]}}
+{
+ "week": "2026-12-14",
+ "updated": "2026-12-18T21:56:47-06:00",
+ "src": "MaxPreps",
+ "days": [
+  {
+   "date": "2026-12-14",
+   "games": [
+    {
+     "a": "Dakota",
+     "as": 57,
+     "b": "Forreston",
+     "bs": 54,
+     "ot": false,
+     "home": "Forreston"
+    },
+    {
+     "a": "Cissna Park",
+     "as": 69,
+     "b": "Georgetown-Ridge Farm",
+     "bs": 33,
+     "ot": false,
+     "home": "Cissna Park"
+    },
+    {
+     "a": "Dwight",
+     "as": 57,
+     "b": "Fieldcrest",
+     "bs": 53,
+     "ot": false,
+     "home": "Dwight"
+    },
+    {
+     "a": "Hoopeston",
+     "as": 76,
+     "b": "Donovan",
+     "bs": 50,
+     "ot": false,
+     "home": "Hoopeston"
+    },
+    {
+     "a": "Hope Christian Academy",
+     "as": 61,
+     "b": "Momence",
+     "bs": 47,
+     "ot": false,
+     "home": "Hope Christian Academy"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "games": [
+    {
+     "a": "Cissna Park",
+     "as": 50,
+     "b": "Donovan",
+     "bs": 35,
+     "ot": false,
+     "home": "Cissna Park"
+    },
+    {
+     "a": "Oakwood",
+     "as": 65,
+     "b": "Watseka",
+     "bs": 32,
+     "ot": false,
+     "home": "Oakwood"
+    },
+    {
+     "a": "Gardner-South Wilmington",
+     "as": 72,
+     "b": "Grant Park",
+     "bs": 25,
+     "ot": false,
+     "home": "Gardner-South Wilmington"
+    },
+    {
+     "a": "Reed-Custer",
+     "as": 53,
+     "b": "Streator",
+     "bs": 46,
+     "ot": false,
+     "home": "Reed-Custer"
+    },
+    {
+     "a": "Clifton Central",
+     "as": 71,
+     "b": "Momence",
+     "bs": 35,
+     "ot": false,
+     "home": "Momence"
+    },
+    {
+     "a": "Herscher",
+     "as": 49,
+     "b": "Wilmington",
+     "bs": 45,
+     "ot": false,
+     "home": "Herscher"
+    },
+    {
+     "a": "Coal City",
+     "as": 54,
+     "b": "Peotone",
+     "bs": 43,
+     "ot": false,
+     "home": "Coal City"
+    },
+    {
+     "a": "Prairie Central",
+     "as": 54,
+     "b": "Normal University",
+     "bs": 48,
+     "ot": false,
+     "home": "Prairie Central"
+    },
+    {
+     "a": "Moline",
+     "as": 67,
+     "b": "Orion",
+     "bs": 59,
+     "ot": false,
+     "home": "Moline"
+    },
+    {
+     "a": "Schlarman",
+     "as": 46,
+     "b": "Iroquois West",
+     "bs": 39,
+     "ot": false,
+     "home": "Iroquois West"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "games": [
+    {
+     "a": "Wilmington",
+     "as": 56,
+     "b": "Momence",
+     "bs": 41,
+     "ot": false,
+     "home": "Wilmington"
+    },
+    {
+     "a": "Orion",
+     "as": 64,
+     "b": "Erie-Prophetstown",
+     "bs": 51,
+     "ot": false,
+     "home": "Erie-Prophetstown"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "games": [
+    {
+     "a": "Bishop McNamara",
+     "as": 62,
+     "b": "Cissna Park",
+     "bs": 37,
+     "ot": false,
+     "home": "Bishop McNamara",
+     "neutral": true
+    },
+    {
+     "a": "St. Thomas More",
+     "as": 91,
+     "b": "Iroquois West",
+     "bs": 43,
+     "ot": false,
+     "home": "St. Thomas More",
+     "neutral": true
+    },
+    {
+     "a": "Winnebago",
+     "as": 59,
+     "b": "Dakota",
+     "bs": 42,
+     "ot": false,
+     "home": "Dakota",
+     "neutral": true
+    },
+    {
+     "a": "Clifton Central",
+     "as": 61,
+     "b": "La Salette Academy",
+     "bs": 38,
+     "ot": false,
+     "home": "Clifton Central",
+     "neutral": true
+    },
+    {
+     "a": "Herscher",
+     "as": 56,
+     "b": "Donovan",
+     "bs": 38,
+     "ot": false,
+     "home": "Herscher",
+     "neutral": true
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 65,
+     "b": "St. Anne",
+     "bs": 41,
+     "ot": false,
+     "home": "Bishop McNamara",
+     "neutral": true
+    },
+    {
+     "a": "Milford",
+     "as": 51,
+     "b": "Donovan",
+     "bs": 29,
+     "ot": false,
+     "home": "Milford"
+    },
+    {
+     "a": "St. Thomas More",
+     "as": 77,
+     "b": "Watseka",
+     "bs": 51,
+     "ot": false,
+     "home": "St. Thomas More",
+     "neutral": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "games": [
+    {
+     "a": "Niles Notre Dame",
+     "as": 57,
+     "b": "IC Catholic Prep",
+     "bs": 30,
+     "ot": false,
+     "home": "Niles Notre Dame"
+    },
+    {
+     "a": "Cissna Park",
+     "as": 40,
+     "b": "St. Anne",
+     "bs": 39,
+     "home": "St. Anne",
+     "neutral": true,
+     "ot": false,
+     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
+    },
+    {
+     "a": "Clifton Central",
+     "as": 64,
+     "b": "Hoopeston",
+     "bs": 33,
+     "home": "Hoopeston",
+     "neutral": true,
+     "ot": false,
+     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam655d5b6451"
+    },
+    {
+     "a": "Peotone",
+     "as": 52,
+     "b": "Wilmington",
+     "bs": 19,
+     "home": "Peotone",
+     "live": true,
+     "clock": "Q3 1:43",
+     "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/watch?b=QnJvYWRjYXN0NTA2Nzc3OA=="
+    },
+    {
+     "a": "Coal City",
+     "as": 49,
+     "b": "Streator",
+     "bs": 39,
+     "home": "Coal City",
+     "ot": false,
+     "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school/watch?b=QnJvYWRjYXN0NDgzMTIyMg=="
+    },
+    {
+     "a": "Reed-Custer",
+     "as": 57,
+     "b": "Manteno",
+     "bs": 49,
+     "home": "Manteno",
+     "ot": false,
+     "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school/watch?b=QnJvYWRjYXN0NDgwNDkxMA=="
+    },
+    {
+     "a": "Watseka",
+     "as": 65,
+     "b": "Iroquois West",
+     "bs": 40,
+     "home": "Watseka",
+     "live": false,
+     "ot": false,
+     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
+    },
+    {
+     "a": "Pontiac",
+     "as": 44,
+     "b": "Prairie Central",
+     "bs": 27,
+     "home": "Pontiac",
+     "live": true,
+     "clock": "Q3"
+    },
+    {
+     "a": "Orion",
+     "as": 70,
+     "b": "Monmouth-Roseville",
+     "bs": 45,
+     "home": "Monmouth-Roseville",
+     "live": true,
+     "clock": "Q4 3:36",
+     "u": "https://fan.hudl.com/usa/il/monmouth/organization/7666/monmouth-roseville-high-school/watch?b=QnJvYWRjYXN0NDk1NDU5OQ%3D%3D"
+    },
+    {
+     "a": "Byron",
+     "as": 59,
+     "b": "Dakota",
+     "bs": 45,
+     "home": "Dakota",
+     "ot": false
+    },
+    {
+     "a": "Dwight",
+     "as": 71,
+     "b": "Midland",
+     "bs": 60,
+     "home": "Dwight",
+     "ot": false,
+     "u": "https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school/watch?b=QnJvYWRjYXN0NDkwMDgzNw=="
+    },
+    {
+     "a": "Bureau Valley",
+     "as": 38,
+     "b": "Fulton",
+     "bs": 14,
+     "home": "Fulton",
+     "live": true,
+     "clock": "Q3 3:31",
+     "u": "https://fan.hudl.com/usa/il/fulton/organization/6692/fulton-high-school/watch?b=QnJvYWRjYXN0NTE1NTA4NQ%3D%3D"
+    },
+    {
+     "a": "Herscher",
+     "as": 29,
+     "b": "Milford",
+     "bs": 28,
+     "home": "Herscher",
+     "neutral": true,
+     "live": true,
+     "clock": "Q3 3:11",
+     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
+    }
+   ]
+  }
+ ],
+ "sched": [
+  {
+   "date": "2026-12-18",
+   "games": [
+    {
+     "a": "Iroquois West",
+     "b": "Chrisman",
+     "time": "5:30 PM",
+     "u": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"
+    },
+    {
+     "a": "Tri-Point",
+     "b": "Westville",
+     "time": "6:30 PM"
+    },
+    {
+     "a": "Seneca",
+     "b": "Putnam County",
+     "time": "7:00 PM",
+     "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "games": [
+    {
+     "a": "Fulton",
+     "b": "Abingdon",
+     "time": "8:00 AM"
+    },
+    {
+     "a": "Biggsville West Central",
+     "b": "Fulton",
+     "time": "12:00 PM"
+    },
+    {
+     "a": "Williamsville",
+     "b": "Manteno",
+     "time": "5:00 PM"
+    },
+    {
+     "a": "Clinton",
+     "b": "Seneca",
+     "time": "6:30 PM"
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "date": "2026-12-18",
+  "games": [
+   {
+    "a": "Iroquois West",
+    "b": "Chrisman",
+    "time": "5:30 PM",
+    "u": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"
+   },
+   {
+    "a": "Tri-Point",
+    "b": "Westville",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Seneca",
+    "b": "Putnam County",
+    "time": "7:00 PM",
+    "u": "https://www.nfhsnetwork.com/events/putnam-county-high-school-granville-il/gam8d13f07de6"
+   }
+  ]
+ }
+}

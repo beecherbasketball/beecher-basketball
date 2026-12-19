@@ -1,1 +1,113 @@
-{"label":"Flapjacks Out of Town Scoreboard","src":"MaxPreps","updated":"2026-12-18T21:36:12-06:00","days":[{"date":"2026-12-18","games":[{"a":"Niles Notre Dame","as":57,"b":"IC Catholic Prep","bs":30,"ot":false},{"a":"Cissna Park","as":40,"b":"St. Anne","bs":39,"ot":false},{"a":"Clifton Central","as":64,"b":"Hoopeston","bs":33,"ot":false},{"a":"Peotone","as":52,"b":"Wilmington","bs":19,"live":true,"clock":"Q3 1:43"},{"a":"Coal City","as":49,"b":"Streator","bs":39,"ot":false},{"a":"Reed-Custer","as":57,"b":"Manteno","bs":49,"ot":false},{"a":"Watseka","as":65,"b":"Iroquois West","bs":40,"live":false,"ot":false},{"a":"Pontiac","as":44,"b":"Prairie Central","bs":27,"live":true,"clock":"Q3"},{"a":"Orion","as":70,"b":"Monmouth-Roseville","bs":45,"live":true,"clock":"Q4 3:36"},{"a":"Byron","as":59,"b":"Dakota","bs":45,"ot":false},{"a":"Dwight","as":71,"b":"Midland","bs":60,"ot":false},{"a":"Bureau Valley","as":38,"b":"Fulton","bs":14,"live":true,"clock":"Q3 3:31"},{"a":"Herscher","as":22,"b":"Milford","bs":9,"live":true,"clock":"Q2 3:25"}]}],"upcoming":{"date":"2026-12-18","games":[]}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-18T21:56:47-06:00",
+ "days": [
+  {
+   "date": "2026-12-18",
+   "games": [
+    {
+     "a": "Niles Notre Dame",
+     "as": 57,
+     "b": "IC Catholic Prep",
+     "bs": 30,
+     "ot": false
+    },
+    {
+     "a": "Cissna Park",
+     "as": 40,
+     "b": "St. Anne",
+     "bs": 39,
+     "ot": false
+    },
+    {
+     "a": "Clifton Central",
+     "as": 64,
+     "b": "Hoopeston",
+     "bs": 33,
+     "ot": false
+    },
+    {
+     "a": "Peotone",
+     "as": 52,
+     "b": "Wilmington",
+     "bs": 19,
+     "live": true,
+     "clock": "Q3 1:43"
+    },
+    {
+     "a": "Coal City",
+     "as": 49,
+     "b": "Streator",
+     "bs": 39,
+     "ot": false
+    },
+    {
+     "a": "Reed-Custer",
+     "as": 57,
+     "b": "Manteno",
+     "bs": 49,
+     "ot": false
+    },
+    {
+     "a": "Watseka",
+     "as": 65,
+     "b": "Iroquois West",
+     "bs": 40,
+     "live": false,
+     "ot": false
+    },
+    {
+     "a": "Pontiac",
+     "as": 44,
+     "b": "Prairie Central",
+     "bs": 27,
+     "live": true,
+     "clock": "Q3"
+    },
+    {
+     "a": "Orion",
+     "as": 70,
+     "b": "Monmouth-Roseville",
+     "bs": 45,
+     "live": true,
+     "clock": "Q4 3:36"
+    },
+    {
+     "a": "Byron",
+     "as": 59,
+     "b": "Dakota",
+     "bs": 45,
+     "ot": false
+    },
+    {
+     "a": "Dwight",
+     "as": 71,
+     "b": "Midland",
+     "bs": 60,
+     "ot": false
+    },
+    {
+     "a": "Bureau Valley",
+     "as": 38,
+     "b": "Fulton",
+     "bs": 14,
+     "live": true,
+     "clock": "Q3 3:31"
+    },
+    {
+     "a": "Herscher",
+     "as": 29,
+     "b": "Milford",
+     "bs": 28,
+     "live": true,
+     "clock": "Q3 3:11"
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "date": "2026-12-18",
+  "games": []
+ }
+}
