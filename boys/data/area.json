@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T19:57:18-06:00",
+ "updated": "2026-12-18T20:00:01-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -301,6 +301,16 @@
      "home": "Pontiac",
      "live": true,
      "clock": "Q2"
+    },
+    {
+     "a": "Orion",
+     "as": 70,
+     "b": "Monmouth-Roseville",
+     "bs": 45,
+     "home": "Monmouth-Roseville",
+     "live": true,
+     "clock": "Q4 3:36",
+     "u": "https://fan.hudl.com/usa/il/monmouth/organization/7666/monmouth-roseville-high-school/watch?b=QnJvYWRjYXN0NDk1NDU5OQ%3D%3D"
     }
    ]
   }
@@ -337,11 +347,6 @@
      "b": "Niles Notre Dame",
      "time": "7:00 PM",
      "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-    },
-    {
-     "a": "Orion",
-     "b": "Monmouth-Roseville",
-     "time": "7:00 PM"
     },
     {
      "a": "Bureau Valley",
@@ -413,11 +418,6 @@
     "b": "Niles Notre Dame",
     "time": "7:00 PM",
     "u": "https://fan.hudl.com/usa/il/elmhurst/organization/6791/immaculate-high-school/watch?b=QnJvYWRjYXN0NTA3NzY4NQ=="
-   },
-   {
-    "a": "Orion",
-    "b": "Monmouth-Roseville",
-    "time": "7:00 PM"
    },
    {
     "a": "Bureau Valley",
