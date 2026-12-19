@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T20:33:00-06:00",
+ "updated": "2026-12-18T20:36:21-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -283,12 +283,12 @@
     },
     {
      "a": "Watseka",
-     "as": 36,
+     "as": 47,
      "b": "Iroquois West",
-     "bs": 20,
+     "bs": 25,
      "home": "Watseka",
      "live": true,
-     "clock": "Q4 4:28",
+     "clock": "Q3 1:18",
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
     },
     {
@@ -315,16 +315,8 @@
      "as": 59,
      "b": "Dakota",
      "bs": 45,
-     "ot": false,
-     "home": "Dakota"
-    },
-    {
-     "a": "Homewood-Flossmoor",
-     "as": 63,
-     "b": "Bradley-Bourbonnais",
-     "bs": 35,
-     "live": true,
-     "home": "Bradley-Bourbonnais"
+     "home": "Dakota",
+     "ot": false
     }
    ]
   }
@@ -365,7 +357,8 @@
     {
      "a": "Bureau Valley",
      "b": "Fulton",
-     "time": "7:30 PM"
+     "time": "7:30 PM",
+     "u": "https://fan.hudl.com/usa/il/fulton/organization/6692/fulton-high-school/watch?b=QnJvYWRjYXN0NTE1NTA4NQ%3D%3D"
     },
     {
      "a": "Milford",
