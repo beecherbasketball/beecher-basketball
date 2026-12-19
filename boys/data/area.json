@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T20:36:46-06:00",
+ "updated": "2026-12-18T20:56:15-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -283,12 +283,12 @@
     },
     {
      "a": "Watseka",
-     "as": 47,
+     "as": 65,
      "b": "Iroquois West",
-     "bs": 25,
+     "bs": 37,
      "home": "Watseka",
      "live": true,
-     "clock": "Q3 1:18",
+     "clock": "Q4 1:53",
      "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
     },
     {
@@ -317,6 +317,15 @@
      "bs": 45,
      "home": "Dakota",
      "ot": false
+    },
+    {
+     "a": "Dwight",
+     "as": 71,
+     "b": "Midland",
+     "bs": 60,
+     "home": "Dwight",
+     "ot": false,
+     "u": "https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school/watch?b=QnJvYWRjYXN0NDkwMDgzNw=="
     }
    ]
   }
@@ -325,12 +334,6 @@
   {
    "date": "2026-12-18",
    "games": [
-    {
-     "a": "Midland",
-     "b": "Dwight",
-     "time": "5:30 PM",
-     "u": "https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school/watch?b=QnJvYWRjYXN0NDkwMDgzNw=="
-    },
     {
      "a": "Iroquois West",
      "b": "Chrisman",
@@ -397,12 +400,6 @@
  "upcoming": {
   "date": "2026-12-18",
   "games": [
-   {
-    "a": "Midland",
-    "b": "Dwight",
-    "time": "5:30 PM",
-    "u": "https://fan.hudl.com/usa/il/dwight/organization/4455/dwight-high-school/watch?b=QnJvYWRjYXN0NDkwMDgzNw=="
-   },
    {
     "a": "Iroquois West",
     "b": "Chrisman",

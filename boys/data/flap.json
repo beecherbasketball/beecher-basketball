@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T20:36:46-06:00",
+ "updated": "2026-12-18T20:56:15-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -44,11 +44,11 @@
     },
     {
      "a": "Watseka",
-     "as": 47,
+     "as": 65,
      "b": "Iroquois West",
-     "bs": 25,
+     "bs": 37,
      "live": true,
-     "clock": "Q3 1:18"
+     "clock": "Q4 1:53"
     },
     {
      "a": "Pontiac",
@@ -72,6 +72,13 @@
      "b": "Dakota",
      "bs": 45,
      "ot": false
+    },
+    {
+     "a": "Dwight",
+     "as": 71,
+     "b": "Midland",
+     "bs": 60,
+     "ot": false
     }
    ]
   }
@@ -79,11 +86,6 @@
  "upcoming": {
   "date": "2026-12-18",
   "games": [
-   {
-    "a": "Midland",
-    "b": "Dwight",
-    "time": "5:30 PM"
-   },
    {
     "a": "Iroquois West",
     "b": "Chrisman",
