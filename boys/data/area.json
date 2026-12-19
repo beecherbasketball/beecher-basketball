@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18T19:37:10-06:00",
+ "updated": "2026-12-18T19:57:18-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -255,42 +255,52 @@
     },
     {
      "a": "Peotone",
-     "as": 40,
+     "as": 52,
      "b": "Wilmington",
-     "bs": 15,
+     "bs": 19,
      "home": "Peotone",
      "live": true,
-     "clock": "Q3 3:10",
+     "clock": "Q3 1:43",
      "u": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/watch?b=QnJvYWRjYXN0NTA2Nzc3OA=="
     },
     {
-     "a": "Streator",
-     "as": 24,
-     "b": "Coal City",
-     "bs": 21,
+     "a": "Coal City",
+     "as": 39,
+     "b": "Streator",
+     "bs": 28,
      "home": "Coal City",
      "live": true,
-     "clock": "Q3 6:05",
+     "clock": "Q4 5:19",
      "u": "https://fan.hudl.com/usa/il/coal-city/organization/4879/coal-city-high-school/watch?b=QnJvYWRjYXN0NDgzMTIyMg=="
     },
     {
      "a": "Reed-Custer",
-     "as": 22,
+     "as": 51,
      "b": "Manteno",
-     "bs": 13,
+     "bs": 38,
      "home": "Manteno",
      "live": true,
-     "clock": "Q2 7:07",
+     "clock": "Q4 5:50",
      "u": "https://fan.hudl.com/usa/il/manteno/organization/7570/manteno-high-school/watch?b=QnJvYWRjYXN0NDgwNDkxMA=="
     },
     {
-     "a": "Pontiac",
-     "as": 15,
-     "b": "Prairie Central",
+     "a": "Watseka",
+     "as": 26,
+     "b": "Iroquois West",
      "bs": 9,
+     "home": "Watseka",
+     "live": true,
+     "clock": "Q2 6:36",
+     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
+    },
+    {
+     "a": "Pontiac",
+     "as": 31,
+     "b": "Prairie Central",
+     "bs": 19,
      "home": "Pontiac",
      "live": true,
-     "clock": "Q1"
+     "clock": "Q2"
     }
    ]
   }
@@ -315,12 +325,6 @@
      "a": "Tri-Point",
      "b": "Westville",
      "time": "6:30 PM"
-    },
-    {
-     "a": "Iroquois West",
-     "b": "Watseka",
-     "time": "7:00 PM",
-     "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
     },
     {
      "a": "Seneca",
@@ -397,12 +401,6 @@
     "a": "Tri-Point",
     "b": "Westville",
     "time": "6:30 PM"
-   },
-   {
-    "a": "Iroquois West",
-    "b": "Watseka",
-    "time": "7:00 PM",
-    "u": "https://www.nfhsnetwork.com/events/watseka-high-school-watseka-il/gam62c4ee7272"
    },
    {
     "a": "Seneca",

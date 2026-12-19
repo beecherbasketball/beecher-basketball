@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T19:37:10-06:00",
+ "updated": "2026-12-18T19:57:18-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -22,35 +22,43 @@
     },
     {
      "a": "Peotone",
-     "as": 40,
+     "as": 52,
      "b": "Wilmington",
-     "bs": 15,
+     "bs": 19,
      "live": true,
-     "clock": "Q3 3:10"
+     "clock": "Q3 1:43"
     },
     {
-     "a": "Streator",
-     "as": 24,
-     "b": "Coal City",
-     "bs": 21,
+     "a": "Coal City",
+     "as": 39,
+     "b": "Streator",
+     "bs": 28,
      "live": true,
-     "clock": "Q3 6:05"
+     "clock": "Q4 5:19"
     },
     {
      "a": "Reed-Custer",
-     "as": 22,
+     "as": 51,
      "b": "Manteno",
-     "bs": 13,
+     "bs": 38,
      "live": true,
-     "clock": "Q2 7:07"
+     "clock": "Q4 5:50"
+    },
+    {
+     "a": "Watseka",
+     "as": 26,
+     "b": "Iroquois West",
+     "bs": 9,
+     "live": true,
+     "clock": "Q2 6:36"
     },
     {
      "a": "Pontiac",
-     "as": 15,
+     "as": 31,
      "b": "Prairie Central",
-     "bs": 9,
+     "bs": 19,
      "live": true,
-     "clock": "Q1"
+     "clock": "Q2"
     }
    ]
   }
@@ -72,11 +80,6 @@
     "a": "Tri-Point",
     "b": "Westville",
     "time": "6:30 PM"
-   },
-   {
-    "a": "Iroquois West",
-    "b": "Watseka",
-    "time": "7:00 PM"
    },
    {
     "a": "Seneca",
