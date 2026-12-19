@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-18T20:00:01-06:00",
+ "updated": "2026-12-18T20:17:08-06:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -30,35 +30,33 @@
     },
     {
      "a": "Coal City",
-     "as": 39,
+     "as": 49,
      "b": "Streator",
-     "bs": 28,
-     "live": true,
-     "clock": "Q4 5:19"
+     "bs": 39,
+     "ot": false
     },
     {
      "a": "Reed-Custer",
-     "as": 51,
+     "as": 57,
      "b": "Manteno",
-     "bs": 38,
-     "live": true,
-     "clock": "Q4 5:50"
+     "bs": 49,
+     "ot": false
     },
     {
      "a": "Watseka",
-     "as": 26,
+     "as": 36,
      "b": "Iroquois West",
-     "bs": 9,
+     "bs": 20,
      "live": true,
-     "clock": "Q2 6:36"
+     "clock": "Q4 4:28"
     },
     {
      "a": "Pontiac",
-     "as": 31,
+     "as": 44,
      "b": "Prairie Central",
-     "bs": 19,
+     "bs": 27,
      "live": true,
-     "clock": "Q2"
+     "clock": "Q3"
     },
     {
      "a": "Orion",
