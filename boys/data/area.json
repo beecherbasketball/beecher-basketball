@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-19T09:10:00-06:00",
+ "updated": "2026-12-19T09:20:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -381,22 +381,6 @@
  ],
  "sched": [
   {
-   "date": "2026-12-18",
-   "games": [
-    {
-     "a": "Iroquois West",
-     "b": "Chrisman",
-     "time": "5:30 PM",
-     "u": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"
-    },
-    {
-     "a": "Tri-Point",
-     "b": "Westville",
-     "time": "6:30 PM"
-    }
-   ]
-  },
-  {
    "date": "2026-12-19",
    "games": [
     {
@@ -408,6 +392,11 @@
      "a": "Biggsville West Central",
      "b": "Fulton",
      "time": "12:00 PM"
+    },
+    {
+     "a": "Watseka",
+     "b": "Cissna Park",
+     "time": "3:30 PM"
     },
     {
      "a": "Rock Falls",
@@ -423,22 +412,51 @@
      "a": "Clinton",
      "b": "Seneca",
      "time": "6:30 PM"
+    },
+    {
+     "a": "Bishop McNamara",
+     "b": "St. Thomas More",
+     "time": "6:30 PM"
     }
    ]
   }
  ],
  "upcoming": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "games": [
    {
-    "a": "Iroquois West",
-    "b": "Chrisman",
-    "time": "5:30 PM",
-    "u": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam5be01d4c3f"
+    "a": "Fulton",
+    "b": "Abingdon",
+    "time": "8:00 AM"
    },
    {
-    "a": "Tri-Point",
-    "b": "Westville",
+    "a": "Biggsville West Central",
+    "b": "Fulton",
+    "time": "12:00 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "Cissna Park",
+    "time": "3:30 PM"
+   },
+   {
+    "a": "Rock Falls",
+    "b": "East Dubuque",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Williamsville",
+    "b": "Manteno",
+    "time": "5:00 PM"
+   },
+   {
+    "a": "Clinton",
+    "b": "Seneca",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Bishop McNamara",
+    "b": "St. Thomas More",
     "time": "6:30 PM"
    }
   ]

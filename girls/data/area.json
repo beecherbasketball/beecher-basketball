@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-19T06:08:00-06:00",
+ "updated": "2026-12-19T09:20:00-06:00",
  "src": "MaxPreps",
  "days": [
   {
@@ -255,15 +255,19 @@
      "bs": 11,
      "ot": false,
      "home": "Momence"
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 61,
+     "b": "St. Mary's",
+     "bs": 51,
+     "ot": false,
+     "home": "St. Mary's"
     }
    ]
   }
  ],
  "sched": [
-  {
-   "date": "2026-12-18",
-   "games": []
-  },
   {
    "date": "2026-12-19",
    "games": [
@@ -286,12 +290,43 @@
      "a": "Joliet Catholic",
      "b": "Illinois Valley Central",
      "time": "4:30 PM"
+    },
+    {
+     "a": "St. Mary's",
+     "b": "Bishop McNamara",
+     "time": "6:00 PM"
     }
    ]
   }
  ],
  "upcoming": {
-  "date": "2026-12-18",
-  "games": []
+  "date": "2026-12-19",
+  "games": [
+   {
+    "a": "LaSalle-Peru",
+    "b": "Joliet Catholic",
+    "time": "10:30 AM"
+   },
+   {
+    "a": "Wilmington",
+    "b": "Marquette",
+    "time": "12:15 PM"
+   },
+   {
+    "a": "Dwight",
+    "b": "Roanoke-Benson",
+    "time": "12:30 PM"
+   },
+   {
+    "a": "Joliet Catholic",
+    "b": "Illinois Valley Central",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "St. Mary's",
+    "b": "Bishop McNamara",
+    "time": "6:00 PM"
+   }
+  ]
  }
 }

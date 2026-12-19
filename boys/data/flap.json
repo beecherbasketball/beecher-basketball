@@ -1,1 +1,52 @@
-{"label":"Flapjacks Out of Town Scoreboard","src":"MaxPreps","updated":"2026-12-19T06:08:00-06:00","days":[{"date":"2026-12-18","games":[{"a":"Niles Notre Dame","as":57,"b":"IC Catholic Prep","bs":30,"ot":false},{"a":"Cissna Park","as":40,"b":"St. Anne","bs":39,"ot":false},{"a":"Clifton Central","as":64,"b":"Hoopeston","bs":33,"ot":false},{"a":"Coal City","as":49,"b":"Streator","bs":39,"ot":false},{"a":"Reed-Custer","as":57,"b":"Manteno","bs":49,"ot":false},{"a":"Watseka","as":65,"b":"Iroquois West","bs":40,"ot":false},{"a":"Pontiac","as":59,"b":"Prairie Central","bs":37,"ot":false},{"a":"Orion","as":72,"b":"Monmouth-Roseville","bs":49,"ot":false},{"a":"Byron","as":59,"b":"Dakota","bs":45,"ot":false},{"a":"Dwight","as":71,"b":"Midland","bs":60,"ot":false},{"a":"Seneca","as":72,"b":"Putnam County","bs":55,"ot":false},{"a":"Peotone","as":57,"b":"Wilmington","bs":26,"ot":false},{"a":"Bureau Valley","as":51,"b":"Fulton","bs":29,"ot":false},{"a":"Herscher","as":52,"b":"Milford","bs":46,"ot":false}]}],"upcoming":{"date":"2026-12-18","games":[]}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-19T09:20:00-06:00",
+ "days": [],
+ "upcoming": {
+  "date": "2026-12-19",
+  "games": [
+   {
+    "a": "Fulton",
+    "b": "Abingdon",
+    "time": "8:00 AM"
+   },
+   {
+    "a": "North Newton",
+    "b": "Beecher Girls",
+    "time": "11:45 AM",
+    "xb": true
+   },
+   {
+    "a": "Biggsville West Central",
+    "b": "Fulton",
+    "time": "12:00 PM"
+   },
+   {
+    "a": "Watseka",
+    "b": "Cissna Park",
+    "time": "3:30 PM"
+   },
+   {
+    "a": "Rock Falls",
+    "b": "East Dubuque",
+    "time": "4:30 PM"
+   },
+   {
+    "a": "Williamsville",
+    "b": "Manteno",
+    "time": "5:00 PM"
+   },
+   {
+    "a": "Clinton",
+    "b": "Seneca",
+    "time": "6:30 PM"
+   },
+   {
+    "a": "Bishop McNamara",
+    "b": "St. Thomas More",
+    "time": "6:30 PM"
+   }
+  ]
+ }
+}
