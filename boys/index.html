@@ -329,6 +329,13 @@ th.sort[aria-sort="ascending"]::after{content:" ▴"}
 
 
 /* Box score modal */
+.opp-lnk{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:3px}
+.opp-lnk:hover{text-decoration-color:var(--orange)}
+.os-me td{background:rgba(255,122,0,.12)}
+.os-rec{display:flex;gap:18px;flex-wrap:wrap;margin:2px 0 12px}
+.os-rec div{display:flex;flex-direction:column}
+.os-rec .k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#999)}
+.os-rec .v{font-family:var(--slab);font-size:26px}
 .ovl{position:fixed;inset:0;background:rgba(0,0,0,.75);display:grid;place-items:center;z-index:40;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
 .modal{background:var(--surface);border-radius:12px;max-width:940px;width:100%;max-height:100%;overflow:auto;padding:18px}
 .modal-h{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-bottom:12px}
@@ -1077,7 +1084,7 @@ function viewSeason(){
   var P=REC.program||{},x=seasonRow(SEL);if(!x)return viewRecords();
   if(!DETAIL){if(!DETAIL_REQ){DETAIL_REQ=fetch('data/seasons.json').then(function(r){return r.json();}).then(function(j){DETAIL=j;if(TAB==='season')render();}).catch(function(){DETAIL={};if(TAB==='season')render();});}
     return '<div class="panel empty"><p class="note">Loading '+esc(SEL)+'…</p></div>';}
-  var D=DETAIL[SEL]||{players:[],games:[]},all=(P.seasons||[]).length?P.seasons:detailSeasons(),idx=all.map(function(q){return q.s;}).indexOf(x.s),prev=all[idx-1],next=all[idx+1];
+  opsLoad();var D=DETAIL[SEL]||{players:[],games:[]},all=(P.seasons||[]).length?P.seasons:detailSeasons(),idx=all.map(function(q){return q.s;}).indexOf(x.s),prev=all[idx-1],next=all[idx+1];
   var t=[];if(x.conf)t.push(confPill(x.conf)+'');if(x.reg)t.push(ihsaPill((x.cls?'Class '+esc(x.cls)+' ':'')+'Regional champs'));
   var gs=D.games||[],dated=gs.filter(function(g){return g.os!=null;}),opts=dated.reduce(function(a,g){return a+n(g.os);},0);
   var PR=poRounds(gs,SEL),cp=x.cls?'Class '+esc(x.cls)+' ':'';if(PR.st>=1&&!x.reg)t.push(ihsaPill(cp+'Regional champs'));if(PR.st>=2)t.push(ihsaPill(cp+'Sectional champs'));if(PR.st>=3)t.push(ihsaPill(cp+'Super-Sectional champs'));
@@ -1108,7 +1115,7 @@ function viewSeason(){
   var gw=gs.filter(function(g){return n(g.bs)>n(g.os);}).length,gl=gs.length-gw,gap=D.src==='maxpreps'&&(gw!==x.w||gl!==x.l);
   h+='<div><div class="sechead"><h2>Games</h2><p class="note">'+(gs.length?gs.length+' games on file'+(D.src==='maxpreps'?' · from MaxPreps'+(D.gsnap?' and Beecher Athletics':''):''):'')+'</p></div>'+(gap?'<p class="note" style="margin:-4px 0 8px">Results on file add up to '+gw+'–'+gl+'. The IHSA record is '+x.w+'–'+x.l+(gw<=x.w&&gl<=x.l?', so some games are missing':', so the two don’t fully match')+'.</p>':'')+(gs.length?'<div class="panel tscroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th><th class="l">Notes</th></tr></thead><tbody>'+
     gs.map(function(g,gi){var w=n(g.bs)>n(g.os),A=w?['Beecher',g.bs]:[g.opp,g.os],B=w?[g.opp,g.os]:['Beecher',g.bs];var note=[g.note,PO[gi]].filter(function(v){return v&&!/varsity game only/i.test(v);});var pid=pastReg(SEL,g,gi);
-      return '<tr><td class="l">'+(g.m?MON[g.m-1]+' '+g.d:'—')+'</td><td class="l team"><span class="tcell">'+logo(g.opp,'sm')+'<span>'+(g.ha==='A'?'@ ':g.ha==='H'?'vs ':'')+esc(g.opp)+'</span></span></td><td class="l"><span class="pill '+(w?'win':'loss')+'" style="margin-right:6px">'+(w?'W':'L')+'</span>'+esc(A[0])+' '+A[1]+', '+esc(B[0])+' '+B[1]+(g.ot?' ('+(g.ot>1?g.ot:'')+'OT)':'')+'</td><td class="l note">'+esc(note.join(' · '))+(pid?(note.length?' ':'')+'<button class="box-btn" data-box="'+esc(pid)+'" style="vertical-align:middle">Box</button>':'')+(safeUrl(g.v)?(note.length||pid?' ':'')+'<a class="watch-btn replay sm" href="'+esc(safeUrl(g.v))+'" style="display:inline-flex;vertical-align:middle" target="_blank" rel="noopener" aria-label="Watch game video">Video</a>':'')+'</td></tr>';}).join('')+'</tbody></table></div>':'<div class="panel empty"><p class="note">Game-by-game results aren’t on file for this season.</p></div>')+'</div>';
+      return '<tr><td class="l">'+(g.m?MON[g.m-1]+' '+g.d:'—')+'</td><td class="l team"><span class="tcell">'+logo(g.opp,'sm')+'<span>'+(g.ha==='A'?'@ ':g.ha==='H'?'vs ':'')+oppLink(SEL,g.opp)+'</span></span></td><td class="l"><span class="pill '+(w?'win':'loss')+'" style="margin-right:6px">'+(w?'W':'L')+'</span>'+esc(A[0])+' '+A[1]+', '+esc(B[0])+' '+B[1]+(g.ot?' ('+(g.ot>1?g.ot:'')+'OT)':'')+'</td><td class="l note">'+esc(note.join(' · '))+(pid?(note.length?' ':'')+'<button class="box-btn" data-box="'+esc(pid)+'" style="vertical-align:middle">Box</button>':'')+(safeUrl(g.v)?(note.length||pid?' ':'')+'<a class="watch-btn replay sm" href="'+esc(safeUrl(g.v))+'" style="display:inline-flex;vertical-align:middle" target="_blank" rel="noopener" aria-label="Watch game video">Video</a>':'')+'</td></tr>';}).join('')+'</tbody></table></div>':'<div class="panel empty"><p class="note">Game-by-game results aren’t on file for this season.</p></div>')+'</div>';
   return h+'</div>';
 }
 
@@ -1198,6 +1205,26 @@ function showRVCTeam(name){
   function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(e.key==='Escape')close();}
   document.addEventListener('keydown',kd);o.addEventListener('click',function(e){if(e.target===o||e.target.id==='rt-close')close();});$('rt-close').focus();}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-rvcteam]');if(b)showRVCTeam(b.dataset.rvcteam);});
+
+/* ---------- past-season opponent records + game logs (data/oppseasons.json from MaxPreps; Nathan 12/20) ---------- */
+var OPS=null,OPS_REQ=null;
+function opsLoad(){if(OPS||OPS_REQ)return;OPS_REQ=fetch('data/oppseasons.json').then(function(r){return r.json();}).then(function(j){OPS=j;if(TAB==='season')render();}).catch(function(){OPS={};});}
+function opsGet(sea,opp){return OPS&&OPS[sea]&&OPS[sea][opp]||null;}
+function oppLink(sea,opp){return opsGet(sea,opp)?'<button class="opp-lnk" data-oppsea="'+esc(sea+'|'+opp)+'">'+esc(opp)+'</button>':esc(opp);}
+function showOppSeason(key){var p=key.indexOf('|'),sea=key.slice(0,p),opp=key.slice(p+1),T=opsGet(sea,opp);if(!T)return;
+  var w=0,l=0,hw=0,hl=0,aw=0,al=0;T.g.forEach(function(x){var win=x[4]>x[5];if(win)w++;else l++;if(x[2]==='H'){if(win)hw++;else hl++;}else if(x[2]==='A'){if(win)aw++;else al++;}});
+  var rows=T.g.map(function(x){var win=x[4]>x[5],me=/^Beecher$/i.test(x[3]);
+    return '<tr'+(me?' class="os-me"':'')+'><td class="l">'+(x[0]?MON[x[0]-1]+' '+x[1]:'—')+'</td><td class="l team"><span class="tcell">'+logo(x[3],'sm')+'<span>'+(x[2]==='A'?'@ ':x[2]==='H'?'vs ':'')+esc(x[3])+'</span></span></td><td class="l"><span class="pill '+(win?'win':'loss')+'" style="margin-right:6px">'+(win?'W':'L')+'</span>'+Math.max(x[4],x[5])+'–'+Math.min(x[4],x[5])+(x[6]?' (OT)':'')+'</td></tr>';}).join('');
+  var o=document.createElement('div');o.className='ovl';
+  o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="os-h" style="max-width:640px"><div class="modal-h"><div><h3>'+esc(sea)+' Season</h3><h2 id="os-h" style="margin-top:6px;display:flex;align-items:center;gap:10px">'+logo(opp,'sm')+esc(opp)+'</h2></div><button class="btn" id="os-close">Close</button></div>'+
+    '<div class="os-rec"><div><span class="k">Record</span><span class="v num">'+w+'–'+l+'</span></div>'+((hw+hl)?'<div><span class="k">Home</span><span class="v num">'+hw+'–'+hl+'</span></div>':'')+((aw+al)?'<div><span class="k">Away</span><span class="v num">'+aw+'–'+al+'</span></div>':'')+'</div>'+
+    '<div class="tscroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    (T.g.length<15?'<p class="note" style="margin:-4px 0 10px">Only '+T.g.length+' results are on file for this team that season, so this record may be incomplete.</p>':'')+'<p class="note" style="margin-top:10px;font-size:12.5px">Results on file from MaxPreps'+(T.u?' · <a href="https://www.maxpreps.com'+esc(T.u)+esc(sea.slice(2))+'/schedule/" target="_blank" rel="noopener" style="color:var(--orange)">full schedule</a>':'')+'. Beecher games are highlighted.</p></div>';
+  document.querySelectorAll('.ovl').forEach(function(x){x.remove();});document.body.appendChild(o);
+  function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(e.key==='Escape')close();}
+  document.addEventListener('keydown',kd);o.addEventListener('click',function(e){if(e.target===o||e.target.id==='os-close')close();});document.getElementById('os-close').focus();}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-oppsea]');if(b){e.preventDefault();showOppSeason(b.getAttribute('data-oppsea'));}});
+
 
 /* ---------- career highs (boys players with 40+ varsity games; Nathan 12/18) ---------- */
 function careerHighsHTML(k){if(!DETAIL)return '';var cur=String(S.season||'').replace('–','-'),log=[];
