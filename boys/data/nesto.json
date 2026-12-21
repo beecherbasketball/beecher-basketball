@@ -1,91 +1,211 @@
 {
- "updated": "2026-12-14T09:20:00-06:00",
+ "updated": "2026-12-21T09:15:00-06:00",
  "src": "Nesto Hoops (x.com/NestoHoops)",
- "week": "2026-12-14",
+ "week": "2026-12-21",
  "ranks": {
-  "Phillips": {
+  "Staunton": {
+   "r": 1,
+   "c": "2A"
+  },
+  "Bloomington Central Catholic": {
    "r": 2,
    "c": "2A"
   },
-  "Breese Central": {
+  "Rochester": {
+   "r": 3,
+   "c": "2A"
+  },
+  "Farragut": {
+   "r": 4,
+   "c": "2A"
+  },
+  "Phillips": {
    "r": 5,
    "c": "2A"
   },
-  "Eureka": {
-   "r": 11,
+  "Nashville": {
+   "r": 6,
+   "c": "2A"
+  },
+  "Teutopolis": {
+   "r": 7,
+   "c": "2A"
+  },
+  "Breese Central": {
+   "r": 8,
+   "c": "2A"
+  },
+  "Wesclin": {
+   "r": 9,
    "c": "2A"
   },
   "Riverdale": {
-   "r": 12,
-   "c": "2A"
-  },
-  "Crane Medical": {
-   "r": 13,
-   "c": "2A"
-  },
-  "Riverton": {
-   "r": 14,
-   "c": "2A"
-  },
-  "Mendota": {
-   "r": 18,
+   "r": 10,
    "c": "2A"
   },
   "Tri-Valley": {
-   "r": 20,
+   "r": 11,
+   "c": "2A"
+  },
+  "Riverton": {
+   "r": 12,
+   "c": "2A"
+  },
+  "Illini West": {
+   "r": 13,
+   "c": "2A"
+  },
+  "Eureka": {
+   "r": 14,
+   "c": "2A"
+  },
+  "St. Anthony": {
+   "r": 15,
+   "c": "2A"
+  },
+  "Clark": {
+   "r": 16,
+   "c": "2A"
+  },
+  "Crane Medical": {
+   "r": 17,
+   "c": "2A"
+  },
+  "Marengo": {
+   "r": 18,
    "c": "2A"
   },
   "Warrensburg-Latham": {
+   "r": 19,
+   "c": "2A"
+  },
+  "Salem": {
+   "r": 20,
+   "c": "2A"
+  },
+  "Fairfield": {
    "r": 21,
    "c": "2A"
   },
-  "Taylorville": {
+  "Dyett": {
    "r": 22,
    "c": "2A"
   },
-  "Paris": {
+  "Peoria Notre Dame": {
    "r": 23,
    "c": "2A"
+  },
+  "Pontiac": {
+   "r": 24,
+   "c": "2A"
+  },
+  "Taylorville": {
+   "r": 25,
+   "c": "2A"
+  },
+  "Richwoods": {
+   "r": 1,
+   "c": "3A"
+  },
+  "Sacred Heart-Griffin": {
+   "r": 2,
+   "c": "3A"
+  },
+  "Centralia": {
+   "r": 3,
+   "c": "3A"
+  },
+  "Leo": {
+   "r": 4,
+   "c": "3A"
+  },
+  "King": {
+   "r": 5,
+   "c": "3A"
+  },
+  "Crystal Lake South": {
+   "r": 6,
+   "c": "3A"
+  },
+  "East St. Louis": {
+   "r": 7,
+   "c": "3A"
+  },
+  "Mascoutah": {
+   "r": 8,
+   "c": "3A"
   },
   "MacArthur": {
    "r": 9,
    "c": "3A"
   },
-  "Peoria": {
+  "Geneva": {
    "r": 10,
    "c": "3A"
   },
+  "Peoria": {
+   "r": 11,
+   "c": "3A"
+  },
+  "Mt. Vernon": {
+   "r": 12,
+   "c": "3A"
+  },
+  "Marmion": {
+   "r": 13,
+   "c": "3A"
+  },
   "Metamora": {
-   "r": 15,
+   "r": 14,
    "c": "3A"
   },
   "Bloomington": {
-   "r": 16,
+   "r": 15,
    "c": "3A"
   },
   "De La Salle": {
+   "r": 16,
+   "c": "3A"
+  },
+  "East Peoria": {
    "r": 17,
    "c": "3A"
   },
   "St. Francis": {
+   "r": 18,
+   "c": "3A"
+  },
+  "Wheaton Academy": {
    "r": 19,
+   "c": "3A"
+  },
+  "Lemont": {
+   "r": 20,
    "c": "3A"
   },
   "Limestone": {
    "r": 21,
    "c": "3A"
   },
-  "Wheaton Academy": {
+  "Lanphier": {
    "r": 22,
    "c": "3A"
   },
-  "Brooks": {
+  "Springfield": {
+   "r": 23,
+   "c": "3A"
+  },
+  "Perspectives-MSA": {
    "r": 24,
    "c": "3A"
   },
-  "Mahomet-Seymour": {
+  "Dunlap": {
    "r": 25,
    "c": "3A"
+  },
+  "Evanston": {
+   "r": 1,
+   "c": "4A"
   },
   "Lyons": {
    "r": 2,
@@ -95,8 +215,24 @@
    "r": 3,
    "c": "4A"
   },
+  "St. Laurence": {
+   "r": 4,
+   "c": "4A"
+  },
   "Benet Academy": {
    "r": 5,
+   "c": "4A"
+  },
+  "Glenbrook North": {
+   "r": 6,
+   "c": "4A"
+  },
+  "Bolingbrook": {
+   "r": 7,
+   "c": "4A"
+  },
+  "St. Ignatius": {
+   "r": 8,
    "c": "4A"
   },
   "DePaul College Prep": {
@@ -111,77 +247,61 @@
    "r": 11,
    "c": "4A"
   },
-  "St. Patrick": {
+  "Curie": {
+   "r": 12,
+   "c": "4A"
+  },
+  "Marist": {
+   "r": 13,
+   "c": "4A"
+  },
+  "Edwardsville": {
    "r": 14,
    "c": "4A"
   },
-  "Homewood-Flossmoor": {
+  "Rich Township": {
    "r": 15,
    "c": "4A"
   },
-  "Brother Rice": {
+  "Burlington Central": {
+   "r": 16,
+   "c": "4A"
+  },
+  "St. Patrick": {
    "r": 17,
+   "c": "4A"
+  },
+  "Belleville West": {
+   "r": 18,
    "c": "4A"
   },
   "York": {
    "r": 19,
    "c": "4A"
   },
-  "Rich Township": {
+  "Buffalo Grove": {
+   "r": 20,
+   "c": "4A"
+  },
+  "Homewood-Flossmoor": {
    "r": 21,
    "c": "4A"
   },
-  "Chicago Marshall": {
-   "r": 1,
-   "c": "1A"
+  "Kenwood": {
+   "r": 22,
+   "c": "4A"
   },
-  "Ridgeview": {
-   "r": 6,
-   "c": "1A"
+  "Loyola": {
+   "r": 23,
+   "c": "4A"
   },
-  "East Dubuque": {
-   "r": 7,
-   "c": "1A"
-  },
-  "Orion": {
-   "r": 13,
-   "c": "1A"
-  },
-  "Tuscola": {
-   "r": 14,
-   "c": "1A"
-  },
-  "Marian Central Catholic": {
-   "r": 16,
-   "c": "1A"
-  },
-  "St. Francis de Sales": {
-   "r": 17,
-   "c": "1A"
-  },
-  "Galena": {
-   "r": 18,
-   "c": "1A"
-  },
-  "Newman": {
-   "r": 19,
-   "c": "1A"
-  },
-  "LeRoy": {
-   "r": 20,
-   "c": "1A"
-  },
-  "Pecatonica": {
-   "r": 21,
-   "c": "1A"
-  },
-  "Wells": {
+  "New Trier": {
    "r": 24,
-   "c": "1A"
+   "c": "4A"
   },
-  "St. Thomas More": {
+  "Mt. Carmel": {
    "r": 25,
-   "c": "1A"
+   "c": "4A"
   }
  }
 }
