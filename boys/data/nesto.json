@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:15:00-06:00",
+ "updated": "2026-12-21T09:25:00-06:00",
  "src": "Nesto Hoops (x.com/NestoHoops)",
  "week": "2026-12-21",
  "ranks": {
@@ -302,6 +302,106 @@
   "Mt. Carmel": {
    "r": 25,
    "c": "4A"
+  },
+  "Chicago Marshall": {
+   "r": 1,
+   "c": "1A"
+  },
+  "Sparta": {
+   "r": 2,
+   "c": "1A"
+  },
+  "Brown County": {
+   "r": 3,
+   "c": "1A"
+  },
+  "Goreville": {
+   "r": 4,
+   "c": "1A"
+  },
+  "Calhoun": {
+   "r": 5,
+   "c": "1A"
+  },
+  "Ridgeview": {
+   "r": 6,
+   "c": "1A"
+  },
+  "Waltonville": {
+   "r": 7,
+   "c": "1A"
+  },
+  "Griggsville-Perry": {
+   "r": 8,
+   "c": "1A"
+  },
+  "Athens": {
+   "r": 9,
+   "c": "1A"
+  },
+  "Orion": {
+   "r": 10,
+   "c": "1A"
+  },
+  "Woodlawn": {
+   "r": 11,
+   "c": "1A"
+  },
+  "East Dubuque": {
+   "r": 12,
+   "c": "1A"
+  },
+  "Pecatonica": {
+   "r": 13,
+   "c": "1A"
+  },
+  "Galena": {
+   "r": 14,
+   "c": "1A"
+  },
+  "Dieterich": {
+   "r": 15,
+   "c": "1A"
+  },
+  "St. Francis de Sales": {
+   "r": 16,
+   "c": "1A"
+  },
+  "Illini Bluffs": {
+   "r": 17,
+   "c": "1A"
+  },
+  "Wells": {
+   "r": 18,
+   "c": "1A"
+  },
+  "Newman": {
+   "r": 19,
+   "c": "1A"
+  },
+  "Marian Central Catholic": {
+   "r": 20,
+   "c": "1A"
+  },
+  "Marquette": {
+   "r": 21,
+   "c": "1A"
+  },
+  "Cairo": {
+   "r": 22,
+   "c": "1A"
+  },
+  "Norris City-Omaha-Enfield": {
+   "r": 23,
+   "c": "1A"
+  },
+  "Annawan": {
+   "r": 24,
+   "c": "1A"
+  },
+  "New Berlin": {
+   "r": 25,
+   "c": "1A"
   }
  }
 }
