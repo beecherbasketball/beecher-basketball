@@ -1253,7 +1253,7 @@ function loadDetail(cb){if(DETAIL){cb&&cb();return;}if(!DETAIL_REQ){DETAIL_REQ=f
 var ALUM=null;
 function alumIndex(){if(ALUM||!DETAIL)return ALUM;ALUM={};var tot={};
   Object.keys(DETAIL).forEach(function(sk){(DETAIL[sk].players||[]).forEach(function(p){var k=norm(p.name);k=AL_ALIAS[k]||k;(tot[k]=tot[k]||[]).push({s:sk,p:p});});});
-  ((REC.program||{}).career||[]).forEach(function(c){var k=norm(c.name),rows=tot[k];if(!rows)return;var sum=rows.reduce(function(a,r){return a+n(r.p.pts);},0);if(Math.abs(sum-c.pts)<=3)ALUM[k]={name:c.name,yr:c.yr,rows:rows};});
+  ((REC.program||{}).career||[]).forEach(function(c){var k=norm(c.name),rows=tot[k];if(!rows)return;var sum=rows.reduce(function(a,r){return a+n(r.p.pts);},0);if(Math.abs(sum-c.pts)<=15)ALUM[k]={name:c.name,yr:c.yr,rows:rows,pts:c.pts,g:c.g};});
   return ALUM;}
 function hlink(name){if(rosterP(name))return plink(name);var A=alumIndex(),k=norm(name);return A&&A[k]?'<button class="plink" data-alum="'+esc(A[k].name)+'">'+esc(name)+'</button>':esc(name);}
 function careerHighsHTML(name){var h=(((REC.program||{}).highs||{}).list||[]).filter(function(x){return norm(x.name)===norm(name);})[0];if(!h)return '';
@@ -1271,8 +1271,10 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
   function v(x){return x==null?'—':x;}
   var body=rows.map(function(r){var p=r.p;['g','pts','p3','ftm','fta'].forEach(function(c){T[c]+=n(p[c]);});['fgm','fga','reb','ast','stl'].forEach(function(c){if(p[c]!=null){T[c]+=n(p[c]);has[c]=1;}});if(p.p3a!=null){T.p3m+=n(p.p3);T.p3a+=n(p.p3a);}
     return '<tr><td class="l team"><button class="plink" data-season="'+esc(r.s)+'">'+esc(r.s)+'</button></td><td>'+n(p.g)+'</td><td><b>'+n(p.pts)+'</b></td><td>'+(p.g?one(n(p.pts)/p.g):'—')+'</td><td>'+(p.fga!=null?p.fgm+'-'+p.fga:'—')+'</td><td>'+(p.fga?pct(n(p.fgm),p.fga):'—')+'</td><td>'+(p.p3a!=null?n(p.p3)+'-'+p.p3a:n(p.p3))+'</td><td>'+(p.p3a?pct(n(p.p3),p.p3a):'—')+'</td><td>'+n(p.ftm)+'-'+n(p.fta)+'</td><td>'+pct(n(p.ftm),n(p.fta))+'</td><td>'+v(p.reb)+'</td><td>'+v(p.ast)+'</td><td>'+v(p.stl)+'</td></tr>';}).join('');
+  /* career points always match the site's career list, games too when the seasons don't add up; RPG/APG use the season games (Nathan 12/21) */
+  var SG=T.g;if(a.pts!=null&&a.pts!==T.pts){T.pts=a.pts;if(a.g)T.g=a.g;}
   var car=((REC.program||{}).career||[]),rank=1+car.filter(function(c){return c.pts>T.pts;}).length;
-  var bar=[[T.g?one(T.pts/T.g):'—','PPG'],[T.pts,'PTS'],[T.g,'GP']];if(has.reb)bar.push([one(T.reb/T.g),'RPG']);if(has.ast)bar.push([one(T.ast/T.g),'APG']);bar.push([T.p3,'3PM'],[pct(T.ftm,T.fta),'FT%']);
+  var bar=[[T.g?one(T.pts/T.g):'—','PPG'],[T.pts,'PTS'],[T.g,'GP']];if(has.reb)bar.push([one(T.reb/SG),'RPG']);if(has.ast)bar.push([one(T.ast/SG),'APG']);bar.push([T.p3,'3PM'],[pct(T.ftm,T.fta),'FT%']);
   var alu=((REC.program||{}).alumni||[]).filter(function(x){return norm(x.stats||x.name)===norm(a.name);})[0];
   /* school Wall of Fame: photo when the alumni list has none, plus basketball honors only (Nathan 12/21) */
   var hof=((REC.program||{}).hof||{})[norm(a.name)]||{},ph=(alu&&alu.photo)||hof.p,ayr=a.yr||hof.yr;
