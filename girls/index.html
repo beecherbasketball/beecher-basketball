@@ -814,8 +814,8 @@ function viewSchedule(){
   var fins=G.filter(isFinal),pf=fins.reduce(function(s,g){return s+n(g.bs);},0),pa=fins.reduce(function(s,g){return s+n(g.os);},0);
   var streak='—';if(fins.length){var lw=won(fins[fins.length-1]),k=0;for(var i=fins.length-1;i>=0&&won(fins[i])===lw;i--)k++;streak=(lw?'W':'L')+k;}
   var h='<div class="stack"><div class="rec-strip">'+
-    '<div class="tile"><span class="k">Streak</span><span class="v num">'+streak+'</span><span class="s">'+r.w+'–'+r.l+' overall</span></div>'+
-    '<div class="tile"><span class="k">RVC games left</span><span class="v num">'+confLeft+'</span><span class="s">'+conf.w+'–'+conf.l+' in conference</span></div>'+
+    '<div class="tile"><span class="k">Overall</span><span class="v num">'+r.w+'–'+r.l+'</span><span class="s">Streak '+streak+'</span></div>'+
+    '<div class="tile"><span class="k">RVC</span><span class="v num">'+conf.w+'–'+conf.l+'</span><span class="s">'+confLeft+' conference game'+(confLeft===1?'':'s')+' left</span></div>'+
     '<div class="tile"><span class="k">Points per game</span><span class="v num">'+(fins.length?one(pf/fins.length):'—')+'</span><span class="s">Allowing '+(fins.length?one(pa/fins.length):'—')+'</span></div></div>';
   h+='<div class="dash"><aside class="dash-side">'+(typeof xFeed==='function'?xFeed():'')+sideExtras()+'</aside><div class="dash-main">';
   h+='<div><div class="sechead"><h2>Schedule &amp; Results</h2><p class="note">Box opens stats and a recap. Watch and Replay open Hudl.</p></div>';
