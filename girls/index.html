@@ -998,24 +998,7 @@ function viewRecords(){
   h+='<div><div class="sechead"><h2>Fall Classic Records</h2><p class="note">'+esc(F.scope||'')+'</p></div><div style="max-width:720px"><div><h3 style="margin-bottom:8px">Career points</h3><div class="panel tscroll"><table><tbody>'+fcs.map(frow).join('')+(fcb.length?'<tr><td colspan="3" class="l note" style="background:var(--surface-2)">Active players</td></tr>'+fcb.map(frow).join(''):'')+'</tbody></table></div></div>'+
     '</div></div>';
   parts.fc=h.slice(hs);h=h.slice(0,hs);
-  /* individual season & game records, transcribed as printed in the Beecher record book */
-  var IND=[['Individual Season Records',[
-    ['Most Points',[['Cathy Burkart','1997-98','644','23.9/g'],['Taylor Johnson','2016-17','589','18.4/g'],['Cathy Burkart','1998-99','586','21.7/g'],['Taylor Johnson','2015-16','546','17.1/g'],['Abby Shepard','2021-22','507','16.9/g']]],
-    ['Most Rebounds',[['Amari Griffin','2008-09','348','12.4/g'],['Cathy Burkart','1997-98','345','12.8/g'],['Amari Griffin','2010-11','331','11.8/g'],['Amari Griffin','2011-12','315','11.3/g'],['Jill Jacobson','2006-07','309','10.7/g']]],
-    ['Most Assists',[['Becky Pattenaude','1997-98','144','4.9/g'],['Becky Pattenaude','1996-97','124','4.6/g'],['Abby Shepard','2021-22','100','3.3/g'],['Taylor Johnson','2015-16','94','2.9/g'],['Margaret Landis','2019-20','89','3.1/g']]],
-    ['Most Steals',[['Taylor Johnson','2015-16','155','4.8/g'],['Margaret Landis','2019-20','143','4.9/g'],['Julie Schmidt','2002-03','138','4.9/g'],['Deena Johnson','1991-92','136','5.7/g'],['Taylor Johnson','2016-17','130','4.1/g']]],
-    ['Best Freethrow % (min. 30 FTA)',[['Danielle Snuckel','2014-15','88.1%'],['Abby Shepard','2020-21','79.6%'],['Taylor Johnson','2016-17','78.7%'],['Danielle Snuckel','2013-14','78.6%'],['Abby Shepard','2019-20','77.6%']]],
-    ['Best Field Goal % (min. 30 FGM)',[['Cathy Burkart','1998-99','62.8%'],['Cathy Burkart','1997-98','59.9%'],['Rhiannon Saller','2021-22','54.6%'],['Amari Griffin','2009-10','54.6%'],['Taylor Johnson','2014-15','53.0%']]],
-    ['Most 3pt. Goals Made',[['Kate Ranger','2016-17','85'],['Kate Ranger','2015-16','77'],['Kim Wilkoz','2008-09','56'],['Abby Shepard','2021-22','54'],['Morgan McDermott','2021-22','47']]]]],
-   ['Individual Game Records',[
-    ['Most Points',[['Cathy Burkart','96-97 & 98-99','39'],['Lori Bakhaus','1987-88','38'],['Abby Shepard','2021-22','32'],['Taylor Johnson','2 times','31'],['Kate Ranger','2015-16','26']]],
-    ['Most Rebounds',[['Cathy Burkart','1996-97','24'],['Cathy Burkart','1997-98','23'],['Amari Griffin','2008-09','23'],['Aylin Lagunas','2024-25','19'],['Allie Johnson','2026-27','19'],['Evelyn Jablonski','2 Times','18']]],
-    ['Most Assists',[['Becky Pattenaude','1997-98','12'],['Paige Wehling','2010-11','10'],['Kate Landis','2015-16','9'],['Cheyanna Stluka','2020-21','9'],['Emma Tiltges','2023-2024','9']]],
-    ['Blocks',[['Amari Griffin','2010-11','8']]],
-    ['Most Steals',[['Deena Johnson','1991-92','15'],['Emily Landis','2013-14','13'],['Sam Pilbeam','2014-15','12'],['Taylor Johnson','2015-16','11'],['Abby Shepard','2019-20','11']]],
-    ['Most Free-throws Shot',[['Kelly Harless','1989-90','17']]],
-    ['Most Free-throws Made',[['Kari Koenning','1992-93','14-14']]],
-    ['Most 3pt Goals Made',[['Kim Wilkoz','2008-09','6'],['Kate Ranger','5 games, 15-17','6'],['Yadi Barraza','2016-17','5'],['Abby Shepard','3 games 18-22','5']]]]]];
+  var IND=indRecs();
   parts.ind=IND.map(function(S2){return '<div><div class="sechead"><h2>'+esc(S2[0])+'</h2><p class="note">From the Beecher record book</p></div><div class="leaders" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">'+
     S2[1].map(function(L){return '<div class="panel" style="padding:12px 14px"><h3 style="margin-bottom:6px">'+esc(L[0])+'</h3><table><tbody>'+
       L[1].map(function(x){return '<tr><td class="l" style="white-space:normal">'+hlink(x[0])+' <span class="note">('+esc(x[1])+')</span></td><td style="white-space:nowrap"><b>'+esc(x[2])+'</b>'+(x[3]?' <span class="note">('+esc(x[3])+')</span>':'')+'</td></tr>';}).join('')+'</tbody></table></div>';}).join('')+'</div></div>';}).join('');
@@ -1268,6 +1251,42 @@ function careerHighsHTML(name){var h=(((REC.program||{}).highs||{}).list||[]).fi
   var rows=L.filter(function(c){return h[c[0]]&&h[c[0]][0]!=null;}).map(function(c){var x=h[c[0]];return '<tr><td class="l">'+c[1]+'</td><td><b>'+x[0]+'</b></td><td class="l" style="white-space:normal">'+when(x)+'</td></tr>';}).join('');
   if(!rows)return '';
   return '<h3 style="margin:16px 0 8px">Career highs</h3><div class="panel tscroll"><table><thead><tr><th class="l">Stat</th><th>High</th><th class="l">Game</th></tr></thead><tbody>'+rows+'</tbody></table></div>';}
+/* individual season & game records, transcribed as printed in the Beecher record book */
+function indRecs(){return [['Individual Season Records',[
+    ['Most Points',[['Cathy Burkart','1997-98','644','23.9/g'],['Taylor Johnson','2016-17','589','18.4/g'],['Cathy Burkart','1998-99','586','21.7/g'],['Taylor Johnson','2015-16','546','17.1/g'],['Abby Shepard','2021-22','507','16.9/g']]],
+    ['Most Rebounds',[['Amari Griffin','2008-09','348','12.4/g'],['Cathy Burkart','1997-98','345','12.8/g'],['Amari Griffin','2010-11','331','11.8/g'],['Amari Griffin','2011-12','315','11.3/g'],['Jill Jacobson','2006-07','309','10.7/g']]],
+    ['Most Assists',[['Becky Pattenaude','1997-98','144','4.9/g'],['Becky Pattenaude','1996-97','124','4.6/g'],['Abby Shepard','2021-22','100','3.3/g'],['Taylor Johnson','2015-16','94','2.9/g'],['Margaret Landis','2019-20','89','3.1/g']]],
+    ['Most Steals',[['Taylor Johnson','2015-16','155','4.8/g'],['Margaret Landis','2019-20','143','4.9/g'],['Julie Schmidt','2002-03','138','4.9/g'],['Deena Johnson','1991-92','136','5.7/g'],['Taylor Johnson','2016-17','130','4.1/g']]],
+    ['Best Freethrow % (min. 30 FTA)',[['Danielle Snuckel','2014-15','88.1%'],['Abby Shepard','2020-21','79.6%'],['Taylor Johnson','2016-17','78.7%'],['Danielle Snuckel','2013-14','78.6%'],['Abby Shepard','2019-20','77.6%']]],
+    ['Best Field Goal % (min. 30 FGM)',[['Cathy Burkart','1998-99','62.8%'],['Cathy Burkart','1997-98','59.9%'],['Rhiannon Saller','2021-22','54.6%'],['Amari Griffin','2009-10','54.6%'],['Taylor Johnson','2014-15','53.0%']]],
+    ['Most 3pt. Goals Made',[['Kate Ranger','2016-17','85'],['Kate Ranger','2015-16','77'],['Kim Wilkoz','2008-09','56'],['Abby Shepard','2021-22','54'],['Morgan McDermott','2021-22','47']]]]],
+   ['Individual Game Records',[
+    ['Most Points',[['Cathy Burkart','96-97 & 98-99','39'],['Lori Bakhaus','1987-88','38'],['Abby Shepard','2021-22','32'],['Taylor Johnson','2 times','31'],['Kate Ranger','2015-16','26']]],
+    ['Most Rebounds',[['Cathy Burkart','1996-97','24'],['Cathy Burkart','1997-98','23'],['Amari Griffin','2008-09','23'],['Aylin Lagunas','2024-25','19'],['Allie Johnson','2026-27','19'],['Evelyn Jablonski','2 Times','18']]],
+    ['Most Assists',[['Becky Pattenaude','1997-98','12'],['Paige Wehling','2010-11','10'],['Kate Landis','2015-16','9'],['Cheyanna Stluka','2020-21','9'],['Emma Tiltges','2023-2024','9']]],
+    ['Blocks',[['Amari Griffin','2010-11','8']]],
+    ['Most Steals',[['Deena Johnson','1991-92','15'],['Emily Landis','2013-14','13'],['Sam Pilbeam','2014-15','12'],['Taylor Johnson','2015-16','11'],['Abby Shepard','2019-20','11']]],
+    ['Most Free-throws Shot',[['Kelly Harless','1989-90','17']]],
+    ['Most Free-throws Made',[['Kari Koenning','1992-93','14-14']]],
+    ['Most 3pt Goals Made',[['Kim Wilkoz','2008-09','6'],['Kate Ranger','5 games, 15-17','6'],['Yadi Barraza','2016-17','5'],['Abby Shepard','3 games 18-22','5']]]]]];}
+/* honors-only cards: every stat on file from the career leaders and the record book (Nathan 12/21) */
+function fileStats(name){var k=norm(name),bar=[],S={},g=[],cols=[];
+  var C={'Rebounds':'REB','Assists':'AST','Steals':'STL','3-pointers made':'3PM'};
+  ((REC.program||{}).leaders||[]).forEach(function(L){var x=(L.list||[]).filter(function(y){return norm(y.name)===k;})[0];if(!x)return;var p=/^(FG|FT)%/.exec(L.cat);bar.push([p?one(x.v)+'%':n(x.v).toLocaleString('en-US'),p?p[1]+'%':C[L.cat]||esc(L.cat)]);});
+  var SC=[['Most Points','PTS','PPG'],['Most Rebounds','REB','RPG'],['Most Assists','AST','APG'],['Most Steals','STL','SPG'],['Best Field Goal % (min. 30 FGM)','FG%'],['Best Freethrow % (min. 30 FTA)','FT%'],['Most 3pt. Goals Made','3PM']];
+  var GC={'Most Free-throws Shot':'Free throws shot','Most Free-throws Made':'Free throws made','Most 3pt Goals Made':'3-pointers made'},R=indRecs();
+  SC.forEach(function(c){(R[0][1].filter(function(L){return L[0]===c[0];})[0]||[0,[]])[1].forEach(function(x){if(norm(x[0])!==k)return;var s=S[x[1]]=S[x[1]]||{};
+    s[c[1]]=x[2];if(c[2]&&x[3])s[c[2]]=x[3].replace('/g','');});});
+  Object.keys(DETAIL||{}).forEach(function(sk){(DETAIL[sk].players||[]).forEach(function(p){if(norm(p.name)!==k)return;var s=S[sk]=S[sk]||{};
+    [['g','GP'],['pts','PTS'],['p3','3PM'],['reb','REB'],['ast','AST'],['stl','STL']].forEach(function(c){if(p[c[0]]!=null&&s[c[1]]==null)s[c[1]]=n(p[c[0]]);});
+    if(p.fga)s['FG%']=pct(n(p.fgm),p.fga);if(p.fta)s['FT%']=pct(n(p.ftm),p.fta);
+    if(p.g)[['pts','PPG'],['reb','RPG'],['ast','APG'],['stl','SPG']].forEach(function(c){if(p[c[0]]!=null)s[c[1]]=one(n(p[c[0]])/p.g);});});});
+  cols=['GP','PTS','PPG','FG%','3PM','FT%','REB','RPG','AST','APG','STL','SPG'].filter(function(c){return Object.keys(S).some(function(s){return S[s][c]!=null;});});
+  R[1][1].forEach(function(L){L[1].forEach(function(x){if(norm(x[0])===k)g.push([GC[L[0]]||L[0].replace(/^Most /,''),x[2],x[1]]);});});
+  var ks=Object.keys(S).sort(),t='';
+  if(ks.length)t+='<h3 style="margin:16px 0 8px">Season stats on file</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th>'+cols.map(function(c){return '<th>'+c+'</th>';}).join('')+'</tr></thead><tbody>'+ks.map(function(s){return '<tr><td class="l team">'+esc(s)+'</td>'+cols.map(function(c){return '<td>'+(S[s][c]==null?'—':esc(S[s][c]))+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
+  if(g.length)t+='<h3 style="margin:16px 0 8px">Best games on file</h3><div class="panel tscroll"><table><thead><tr><th class="l">Stat</th><th>Total</th><th class="l">Season</th></tr></thead><tbody>'+g.map(function(x){return '<tr><td class="l">'+esc(x[0])+'</td><td><b>'+esc(x[1])+'</b></td><td class="l">'+esc(x[2])+'</td></tr>';}).join('')+'</tbody></table></div>';
+  return {bar:bar,html:t};}
 function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a)return;
   var rows=a.rows.slice().sort(function(x,y){return x.s.localeCompare(y.s);}),T={g:0,pts:0,p3:0,ftm:0,fta:0,fgm:0,fga:0,reb:0,ast:0,stl:0,p3m:0,p3a:0},has={};
   function v(x){return x==null?'—':x;}
@@ -1276,7 +1295,7 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
   /* career points always match the site's career list, games too when the seasons don't add up; RPG/APG use the season games (Nathan 12/21) */
   var SG=T.g;if(a.pts!=null&&a.pts!==T.pts){T.pts=a.pts;if(a.g)T.g=a.g;}
   var car=((REC.program||{}).career||[]),rank=1+car.filter(function(c){return c.pts>T.pts;}).length;
-  var bar=[[T.g?one(T.pts/T.g):'—','PPG'],[T.pts,'PTS'],[T.g,'GP']];if(has.reb)bar.push([one(T.reb/SG),'RPG']);if(has.ast)bar.push([one(T.ast/SG),'APG']);bar.push([T.p3,'3PM'],[pct(T.ftm,T.fta),'FT%']);if(!rows.length)bar=a.pts!=null?[[a.pts,'PTS']]:[];
+  var bar=[[T.g?one(T.pts/T.g):'—','PPG'],[T.pts,'PTS'],[T.g,'GP']];if(has.reb)bar.push([one(T.reb/SG),'RPG']);if(has.ast)bar.push([one(T.ast/SG),'APG']);bar.push([T.p3,'3PM'],[pct(T.ftm,T.fta),'FT%']);var fs=rows.length?null:fileStats(a.name);if(fs)bar=(a.pts!=null?[[a.pts.toLocaleString('en-US'),'PTS']]:[]).concat(fs.bar);
   var alu=((REC.program||{}).alumni||[]).filter(function(x){return norm(x.stats||x.name)===norm(a.name);})[0];
   /* school Wall of Fame: photo when the alumni list has none, plus basketball honors only (Nathan 12/21) */
   var hof=((REC.program||{}).hof||{})[norm(a.name)]||{},ph=(alu&&alu.photo)||hof.p,ayr=a.yr||hof.yr;
@@ -1284,7 +1303,7 @@ function showAlum(name){var A=alumIndex();if(!A)return;var a=A[norm(name)];if(!a
   o.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="al-h"><div class="modal-h"><div style="display:flex;gap:14px;align-items:center">'+(ph?'<img class="al-ph" src="img/alumni/'+esc(ph)+'" alt="'+esc(alu?alu.name:a.name)+'">':'')+'<div><h3>Class of '+esc(a.yr)+(rank<=10?' · #'+rank+' in career points':'')+'</h3><h2 id="al-h" style="margin-top:6px'+(/\S{12,}/.test(a.name)?';font-size:17px':'')+'">'+esc(alu?alu.name:a.name)+'</h2>'+(alu?'<div class="note" style="margin-top:4px">'+alu.colleges.map(function(x){return esc(typeof x=='string'?x:x.n);}).join(' · ')+'</div>':'')+'</div></div><button class="btn" id="al-close">Close</button></div>'+
     (bar.length?'<div class="pl-bar">':'<div>')+bar.map(function(c){return '<div><b class="num">'+c[0]+'</b><span>'+c[1]+'</span></div>';}).join('')+'</div>'+
     (hof.h?'<h3 style="margin:16px 0 8px">Basketball honors</h3><div class="panel tscroll"><table><tbody>'+hof.h.map(function(x){return '<tr><td class="l team" style="white-space:normal">'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>';}).join('')+'</tbody></table></div>':'')+
-    (!rows.length?'<p class="note" style="margin-top:10px;font-size:12.5px">Season stats from these years aren’t on file.</p>':'<h3 style="margin:16px 0 8px">Career stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th><th>GP</th><th>PTS</th><th>PPG</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>REB</th><th>AST</th><th>STL</th></tr></thead><tbody>'+body+
+    (fs?fs.html+'<p class="note" style="margin-top:10px;font-size:12.5px">'+(fs.bar.length||fs.html?'From the Beecher record book, stat sheets and career lists. — means that stat isn’t on file.':'Season stats from these years aren’t on file.')+'</p>':'<h3 style="margin:16px 0 8px">Career stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">Season</th><th>GP</th><th>PTS</th><th>PPG</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>REB</th><th>AST</th><th>STL</th></tr></thead><tbody>'+body+
     '<tr class="tot"><td class="l">Career</td><td>'+T.g+'</td><td>'+T.pts+'</td><td>'+(T.g?one(T.pts/T.g):'—')+'</td><td>'+(has.fga?T.fgm+'-'+T.fga:'—')+'</td><td>'+(T.fga?pct(T.fgm,T.fga):'—')+'</td><td>'+(T.p3a&&T.p3m===T.p3?T.p3+'-'+T.p3a:T.p3)+'</td><td>'+(T.p3a?pct(T.p3m,T.p3a):'—')+'</td><td>'+T.ftm+'-'+T.fta+'</td><td>'+pct(T.ftm,T.fta)+'</td><td>'+(has.reb?T.reb:'—')+'</td><td>'+(has.ast?T.ast:'—')+'</td><td>'+(has.stl?T.stl:'—')+'</td></tr></tbody></table></div>'+
     '<p class="note" style="margin-top:6px;font-size:12.5px">Varsity seasons from the program’s stat sheets. Tap a season to open it. — means that stat wasn’t kept that year.</p>')+careerHighsHTML(a.name)+'</div>';
   document.querySelectorAll('.ovl').forEach(function(x){x.remove();});document.body.appendChild(o);
