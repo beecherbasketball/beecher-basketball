@@ -747,6 +747,7 @@ function matchup(g,big){
     var lead=Number(o[0][1])>Number(o[1][1]);return '<span class="next-rows">'+[0,1].map(function(i){return '<span class="next-row'+(i===0&&lead?' lead':'')+'">'+logo(o[i][0])+'<span class="nm">'+hTeam(o[i][0])+'</span>'+(fin&&o[i][0]==='Beecher'&&won(g)?'<span class="res-big win">W</span>':'')+recTag(o[i][0],g)+'<b class="next-sc">'+esc(o[i][1])+'</b></span>';}).join('')+'</span>';}
   return '<span class="next-side">'+logo('Beecher')+'<span>'+hTeam('Beecher')+recTag('Beecher',g)+'</span></span><span class="vs">'+(g.ha==='A'?'at':'vs')+'</span><span class="next-side">'+logo(g.opp)+'<span>'+hTeam(g.opp)+recTag(g.opp,g)+'</span></span>';
 }
+function sameDay(g){return G.filter(function(x){return x!==g&&x.date===g.date&&!isFinal(x)&&!liveOf(x);});}
 function nextCard(){
   var b=boardGame();if(!b)return '';var g=b.g,L=liveOf(g),fin=isFinal(g),u=streamFor(g);
   var gdT=/(\d+):?\d*\s*(AM|PM)/i.exec(String(g.time||'')),gdN=gdT&&/PM/i.test(gdT[2])&&+gdT[1]>=5&&+gdT[1]<12;
@@ -755,7 +756,9 @@ function nextCard(){
   var acts='';
   if(fin){acts='<div class="next-acts">'+((g.box&&(g.box.b||[]).length)?'<button class="btn next-boxbtn" data-box="'+esc(g.id)+'">Box score</button>':'')+'<a class="watch-btn replay" href="'+esc(u||HUDL)+'" target="_blank" rel="noopener">Watch replay</a></div>';}
   else if(u||(previewLive(g)&&!L))acts='<div class="next-acts">'+(previewLive(g)&&!L?'<button class="btn next-boxbtn" data-preview="'+esc(g.id)+'">Preview</button>':'')+(u?'<a class="watch-btn" href="'+esc(u)+'" target="_blank" rel="noopener">Watch live on '+(/youtube\.com/i.test(u)?'YouTube':'Hudl')+'</a>':'')+'</div>';
-  var nx='';if(b.k==='last'&&b.next){var x=b.next;nx='<div class="next-gym" style="border-top:1px solid var(--line);padding-top:8px">Next: <b>'+esc(dlabel(x))+' · '+esc(x.time)+'</b> · '+esc(opp(x))+(recOf(x.opp,x)?' ('+esc(recOf(x.opp,x))+')':'')+(x.event?' · '+esc(x.event):'')+'</div>';}
+  var nx='';if(b.k==='last'&&b.next){nx=[b.next].concat(sameDay(b.next)).map(function(x){return '<div class="next-gym" style="border-top:1px solid var(--line);padding-top:8px">Next: <b>'+esc(dlabel(x))+' · '+esc(x.time)+'</b> · '+esc(opp(x))+(recOf(x.opp,x)?' ('+esc(recOf(x.opp,x))+')':'')+(x.event?' · '+esc(x.event):'')+(previewLive(x)?' <button class="box-btn" data-preview="'+esc(x.id)+'">Preview</button>':'')+'</div>';}).join('');}
+  /* same-day doubleheader: show the other game(s) that day too, each with its preview (Nathan 12/21) */
+  else if(!fin&&!L){nx=sameDay(g).map(function(x){var u2=streamFor(x);return '<div class="next-gym" style="border-top:1px solid var(--line);padding-top:10px;margin-top:10px"><b>'+esc(x.time)+'</b> · '+esc(x.loc||haLabel(x))+'</div><div class="next-m">'+matchup(x)+'</div>'+((previewLive(x)||u2)?'<div class="next-acts">'+(previewLive(x)?'<button class="btn next-boxbtn" data-preview="'+esc(x.id)+'">Preview</button>':'')+(u2?'<a class="watch-btn" href="'+esc(u2)+'" target="_blank" rel="noopener">Watch live on '+(/youtube\.com/i.test(u2)?'YouTube':'Hudl')+'</a>':'')+'</div>':'');}).join('');}
   return '<div class="next'+(L?' is-live':'')+(b.k==='today'?' is-today':'')+'"><div class="next-k">'+head+'<span>'+esc(dlabel(g))+(g.event?' · '+esc(g.event):'')+'</span>'+(L?'<small class="next-fine">Live score updates every few minutes during the game</small>':'')+'</div>'+
     '<div class="next-gym">'+status+esc(g.loc||haLabel(g))+'</div><div class="next-m">'+matchup(g)+'</div>'+acts+nx+
     '<a class="next-hudl" href="'+esc(HUDL)+'" target="_blank" rel="noopener"><img class="hudl-ico" src="img/hudl.jpg" alt="">Watch the Bobcats on Hudl</a>'+socialRow()+'</div>';
