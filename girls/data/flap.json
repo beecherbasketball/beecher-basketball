@@ -1,47 +1,41 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-20T09:30:00-06:00",
- "days": [
-  {
-   "date": "2026-12-19",
-   "games": [
-    {
-     "a": "Joliet Catholic",
-     "as": 52,
-     "b": "LaSalle-Peru",
-     "bs": 24,
-     "neutral": true,
-     "ot": false
-    },
-    {
-     "a": "Wilmington",
-     "as": 70,
-     "b": "Marquette",
-     "bs": 46,
-     "home": "Marquette",
-     "ot": false
-    },
-    {
-     "a": "Martinsville",
-     "as": 61,
-     "b": "St. Anne/Donovan",
-     "bs": 16,
-     "ot": false
-    },
-    {
-     "a": "Illinois Valley Central",
-     "as": 38,
-     "b": "Joliet Catholic",
-     "bs": 36,
-     "neutral": true,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-21T09:25:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-20",
-  "games": []
+  "date": "2026-12-21",
+  "games": [
+   {
+    "a": "Joliet Catholic",
+    "b": "Pontiac",
+    "time": "3:00 PM"
+   },
+   {
+    "a": "Momence",
+    "b": "Tri-Point",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Momence",
+    "b": "Gardner-South Wilmington",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Illinois Lutheran",
+    "b": "Grant Park",
+    "time": "5:30 PM"
+   },
+   {
+    "a": "Lexington",
+    "b": "St. Anne/Donovan",
+    "time": "6:00 PM"
+   },
+   {
+    "a": "Crete-Monee",
+    "b": "Bishop McNamara",
+    "time": "7:00 PM"
+   }
+  ]
  }
 }
