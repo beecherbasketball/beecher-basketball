@@ -1,26 +1,39 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-21T09:25:00-06:00",
- "days": [],
+ "updated": "2026-12-21T17:46:54-06:00",
+ "days": [
+  {
+   "date": "2026-12-21",
+   "games": [
+    {
+     "a": "Joliet Catholic",
+     "as": 67,
+     "b": "Pontiac",
+     "bs": 29
+    },
+    {
+     "a": "Momence",
+     "as": 0,
+     "b": "Gardner-South Wilmington",
+     "bs": 18,
+     "live": true,
+     "clock": "Q1 2:42"
+    },
+    {
+     "a": "Illinois Lutheran",
+     "as": 11,
+     "b": "Grant Park",
+     "bs": 15,
+     "live": true,
+     "clock": "Q1 0:58"
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-21",
   "games": [
-   {
-    "a": "Joliet Catholic",
-    "b": "Pontiac",
-    "time": "3:00 PM"
-   },
-   {
-    "a": "Momence",
-    "b": "Gardner-South Wilmington",
-    "time": "5:30 PM"
-   },
-   {
-    "a": "Illinois Lutheran",
-    "b": "Grant Park",
-    "time": "5:30 PM"
-   },
    {
     "a": "Lexington",
     "b": "St. Anne/Donovan",
