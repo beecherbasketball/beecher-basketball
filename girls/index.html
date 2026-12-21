@@ -726,7 +726,7 @@ function ihsaPill(t){return '<span class="pill win" style="white-space:nowrap"><
 function isActive(name){var x=norm(name);return (R.players||[]).some(function(p){return norm(p.name)===x;});}
 
 /* ---------- views ---------- */
-var TAB='schedule',TABS=[['schedule','Schedule'],['stats','Stats'],['roster','Roster'],['rvc','RVC'],['teamstats','Team Stats'],['records','Record Book'],['jv','JV']];
+var TAB='schedule',TABS=[['schedule','Schedule'],['stats','Stats'],['roster','Roster'],['rvc','RVC'],['records','History'],['jv','JV']];
 var RSUB='records',SEL=null,DETAIL=null,DETAIL_REQ=null;
 var JV=S.jv||{},JG=(JV.games||[]).slice().sort(function(a,b){return start(a)-start(b);});
 function heroW(){var b=boardGame();return b&&b.k==='last'&&won(b.g)?'<span class="res-big win hero-w">W</span>':'';}
@@ -761,16 +761,16 @@ function nextCard(){
   var nx='';if(b.k==='last'&&b.next){var x=b.next;nx='<div class="next-gym" style="border-top:1px solid var(--line);padding-top:8px">Next: <b>'+esc(dlabel(x))+' · '+esc(x.time)+'</b> · '+esc(opp(x))+(recOf(x.opp,x)?' ('+esc(recOf(x.opp,x))+')':'')+(x.event?' · '+esc(x.event):'')+'</div>';}
   return '<div class="next'+(L?' is-live':'')+(b.k==='today'?' is-today':'')+'"><div class="next-k">'+head+'<span>'+esc(dlabel(g))+(g.event?' · '+esc(g.event):'')+'</span>'+(L?'<small class="next-fine">Live score updates every few minutes during the game</small>':'')+'</div>'+
     '<div class="next-gym">'+status+esc(g.loc||haLabel(g))+'</div><div class="next-m">'+matchup(g)+'</div>'+acts+nx+
-    '<a class="next-hudl" href="'+esc(HUDL)+'" target="_blank" rel="noopener"><img class="hudl-ico" src="img/hudl.jpg" alt="">Watch the Bobcats on Hudl</a>'+socialRow()+'</div>';
+    '<a class="next-hudl" href="'+esc(HUDL)+'" target="_blank" rel="noopener"><img class="hudl-ico" src="img/hudl.jpg" alt="">Watch the Bobcats on Hudl</a></div>';
 }
 function header(){
   var r=record(),c=record(function(g){return g.conf;}),anyConf=G.some(function(g){return g.conf;});
   return '<header class="hero"><div class="wrap hero-in'+(TAB==='season'?' solo':'')+'">'+
     (TAB==='season'?'':TAB==='jv'?'<figure class="hero-art"><img src="img/jv-team.jpg" alt="Beecher JV girls basketball team photo" width="834" height="606" style="aspect-ratio:834/606"></figure>':'<figure class="hero-art"><img src="img/team.jpg" alt="The 2026–27 Beecher varsity girls basketball team" width="1100" height="641"></figure>')+
-    '<div class="hero-info"><div class="brand"><img src="img/logos/beecher.webp" alt="" width="64" height="64"><div><div class="eyebrow">Varsity Girls Basketball · '+esc(S.season||'')+'</div><h1 class="hero-title">Beecher Bobcats</h1></div></div>'+
+    '<div class="hero-info">'+'<div class="team-sw" role="navigation" aria-label="Teams"><button data-tab="schedule"'+(TAB!=='jv'?' aria-current="page"':'')+'>Girls</button><button data-tab="jv"'+(TAB==='jv'?' aria-current="page"':'')+'>Girls JV</button><a href="../boys/#team">Boys →</a></div>'+'<div class="brand"><img src="img/logos/beecher.webp" alt="" width="64" height="64"><div><div class="eyebrow">Varsity Girls Basketball · '+esc(S.season||'')+'</div><h1 class="hero-title">Beecher Bobcats</h1></div></div>'+
     '<div class="meta rec-hero" aria-label="Record"><span class="rh rh-main"><b class="num">'+r.w+'–'+r.l+'</b><i>Overall</i></span>'+(anyConf?'<span class="rh"><img src="img/logos/rvc.webp" alt="" width="30" height="30"><b class="num">'+c.w+'–'+c.l+'</b><i>RVC</i></span>':(R.conf?'<span class="rh"><img src="img/logos/rvc.webp" alt="" width="30" height="30"><i>'+esc(R.conf)+' Conference</i></span>':''))+'</div>'+
-    '<button class="wk-hero" data-tab="peotone" aria-label="Peotone Winter Classic holiday tournament: bracket and team previews, Dec. 28 to 30 at Peotone High School"><img src="img/logos/peotone-wc.webp" alt="" width="240" height="240"><span class="wk-hero-t"><b>Holiday tournament</b><strong>Peotone Winter Classic</strong><em>Dec. 28–30 · Peotone High School</em><span class="wk-hero-g">Dec. 28: vs. Reed-Custer 10 a.m.</span><span class="wk-hero-c">Click here for bracket & previews →</span></span></button>'+'<a class="next-hudl hero-hudl" href="'+esc(HUDL)+'" target="_blank" rel="noopener"><img class="hudl-ico" src="img/hudl.jpg" alt="">Watch the Bobcats on Hudl</a>'+nextCard()+'</div></div>'+
-    '<nav class="navband"><div class="wrap"><div class="tabs" role="tablist" aria-label="Sections">'+TABS.filter(function(t){return t[0]!=='jv';}).map(function(t){return '<button role="tab" data-tab="'+t[0]+'" aria-selected="'+(TAB===t[0]||(TAB==='season'&&t[0]==='records'))+'">'+t[1]+'</button>';}).join('')+'</div></div></nav>'+tickerBar()+'</header>';
+    '<button class="wk-hero" data-tab="peotone" aria-label="Peotone Winter Classic holiday tournament: bracket and team previews, Dec. 28 to 30 at Peotone High School"><img src="img/logos/peotone-wc.webp" alt="" width="240" height="240"><span class="wk-hero-t"><b>Holiday tournament</b><strong>Peotone Winter Classic</strong><em>Dec. 28–30 · Peotone High School</em><span class="wk-hero-g">Dec. 28: vs. Reed-Custer 10 a.m.</span><span class="wk-hero-c">Click here for bracket & previews →</span></span></button>'+'<a class="next-hudl hero-hudl" href="'+esc(HUDL)+'" target="_blank" rel="noopener"><img class="hudl-ico" src="img/hudl.jpg" alt="">Watch the Bobcats on Hudl</a>'+nextCard()+'</div></div></header><div id="nav-anchor"></div>'+
+    '<nav class="navband"><div class="wrap"><div class="tabs" role="tablist" aria-label="Sections">'+TABS.filter(function(t){return t[0]!=='jv';}).map(function(t){return '<button role="tab" data-tab="'+t[0]+'" aria-selected="'+(TAB===t[0]||(TAB==='season'&&t[0]==='records'))+'">'+t[1]+'</button>';}).join('')+'</div></div></nav>'+tickerBar();
 }
 var SOCIAL=[['ig','@bhsgirls_bball','https://www.instagram.com/bhsgirls_bball/'],['ig','@beecher200usports','https://www.instagram.com/beecher200usports/'],['fb','Beecher 200U Sports','https://www.facebook.com/Beecher200USports']];
 function socialRow(){return '<div class="soc"><span class="soc-k">Follow</span><button class="soc-a soc-jv" data-tab="jv" aria-label="JV schedule and roster">JV team</button><a class="soc-a" href="../boys/#team" aria-label="Beecher Boys Basketball site"><img src="img/logos/beecher.webp" alt="" width="16" height="16" style="border-radius:4px;background:#fff"><span>Beecher Boys Basketball</span></a>'+SOCIAL.map(function(x){return '<a class="soc-a" href="'+x[2]+'" target="_blank" rel="noopener" aria-label="'+(x[0]=='ig'?'Instagram':'Facebook')+' '+x[1]+'">'+(x[0]=='ig'?'<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1\" fill=\"currentColor\"/></svg>':'<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z\"/></svg>')+'<span>'+x[1]+'</span></a>';}).join('')+'</div>';}
@@ -814,8 +814,8 @@ function viewSchedule(){
   var fins=G.filter(isFinal),pf=fins.reduce(function(s,g){return s+n(g.bs);},0),pa=fins.reduce(function(s,g){return s+n(g.os);},0);
   var streak='—';if(fins.length){var lw=won(fins[fins.length-1]),k=0;for(var i=fins.length-1;i>=0&&won(fins[i])===lw;i--)k++;streak=(lw?'W':'L')+k;}
   var h='<div class="stack"><div class="rec-strip">'+
-    '<div class="tile"><span class="k">Overall</span><span class="v num">'+r.w+'–'+r.l+'</span><span class="s">Streak '+streak+'</span></div>'+
-    '<div class="tile"><span class="k">RVC</span><span class="v num">'+conf.w+'–'+conf.l+'</span><span class="s">'+confLeft+' conference game'+(confLeft===1?'':'s')+' left</span></div>'+
+    '<div class="tile"><span class="k">Streak</span><span class="v num">'+streak+'</span><span class="s">'+r.w+'–'+r.l+' overall</span></div>'+
+    '<div class="tile"><span class="k">RVC games left</span><span class="v num">'+confLeft+'</span><span class="s">'+conf.w+'–'+conf.l+' in conference</span></div>'+
     '<div class="tile"><span class="k">Points per game</span><span class="v num">'+(fins.length?one(pf/fins.length):'—')+'</span><span class="s">Allowing '+(fins.length?one(pa/fins.length):'—')+'</span></div></div>';
   h+='<div class="dash"><aside class="dash-side">'+(typeof xFeed==='function'?xFeed():'')+sideExtras()+'</aside><div class="dash-main">';
   h+='<div><div class="sechead"><h2>Schedule &amp; Results</h2><p class="note">Box opens stats and a recap. Watch and Replay open Hudl.</p></div>';
@@ -823,10 +823,16 @@ function viewSchedule(){
   h+=monthBlocks(G);
   return h+'</div></div></div></div>';
 }
+var MOPEN={};
+document.addEventListener('toggle',function(e){var d=e.target;if(!d.classList||!d.classList.contains('mfold'))return;MOPEN[d.dataset.mk]=d.open;var t=d.querySelector('.mf-t');if(t)t.textContent=(d.open?'Hide':'Show')+' results';},true);
 function monthBlocks(list){
   var months=[],h='';list.forEach(function(g){var k=g.date.slice(0,7);var m=months[months.length-1];if(!m||m.k!==k)months.push(m={k:k,games:[]});m.games.push(g);});
+  var td=ctToday(),tk=td.slice(0,7);
   months.forEach(function(m){var d=dparts(m.games[0]);var w=0,l=0;m.games.forEach(function(g){if(isFinal(g)){if(won(g))w++;else l++;}});
-    h+='<div class="month"><div class="month-h"><b>'+d.monL+'</b><span>'+d.year+' · '+m.games.length+' game'+(m.games.length>1?'s':'')+(w+l?' · '+w+'–'+l:'')+'</span></div><div class="panel glist">'+m.games.map(gameCard).join('')+'</div></div>';});
+    var done=m.k<tk&&m.games.every(function(g){return isFinal(g)||g.date<td;}),mk=(list===G?'v':'j')+m.k,open=!done||MOPEN[mk];
+    var hd='<b>'+d.monL+'</b><span>'+d.year+' · '+m.games.length+' game'+(m.games.length>1?'s':'')+(w+l?' · '+w+'–'+l:'')+'</span>';
+    h+=done?'<details class="month mfold" data-mk="'+mk+'"'+(open?' open':'')+'><summary class="month-h">'+hd+'<em class="mf-t">'+(open?'Hide':'Show')+' results</em></summary><div class="panel glist">'+m.games.map(gameCard).join('')+'</div></details>'
+      :'<div class="month"><div class="month-h">'+hd+'</div><div class="panel glist">'+m.games.map(gameCard).join('')+'</div></div>';});
   return h;
 }
 function viewJV(){
@@ -1025,9 +1031,9 @@ function viewRecords(){
         (a.stat?'<div class="alum-st"><span class="note">'+esc(a.stat.season)+' · '+esc(a.stat.school)+'</span><div>'+a.stat.items.map(function(i){return '<span><b>'+esc(i[1])+'</b> '+esc(i[0])+'</span>';}).join('')+'</div></div>':'')+
         (a.note?'<div class="note alum-nt">'+esc(a.note)+'</div>':'')+
         (hasCar?'<button class="box-btn" data-alum="'+esc(hasCar.name)+'">Beecher career stats ›</button>':'')+'</div></div>';}).join('')+'</div></div>';
-  var SUBS=[['records','Records'],['seasons','Seasons'],['ind','Individual'],['honors','Coaches & Honors'],['alumni','Alumni']];
+  var SUBS=[['records','Records'],['seasons','Seasons'],['teamstats','Team Stats'],['ind','Individual'],['honors','Coaches & Honors'],['alumni','Alumni']];
   h+='<div class="subnav" role="tablist">'+SUBS.map(function(x){return '<button role="tab" data-rsub="'+x[0]+'" aria-selected="'+(RSUB===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>';
-  return h+'<div class="stack">'+(RSUB==='records'?NOTE:'')+(parts[RSUB]||parts.records)+'</div></div>';
+  return h+'<div class="stack">'+(RSUB==='records'?NOTE:'')+(RSUB==='teamstats'?viewTeamStats():(parts[RSUB]||parts.records))+'</div></div>';
 }
 
 
@@ -1511,7 +1517,7 @@ function teamSeasonRows(){
   return out;}
 function bxPts(k){var t=0;boxed().forEach(function(g){var B=g.box.b||[];if(k&&!B.some(function(p){return p[k]!=null;}))return;B.forEach(function(p){t+=n(p.pts);});});return t;}
 function viewTeamStats(){
-  if(!DETAIL){loadDetail(function(){if(TAB==='teamstats')render();});return '<div class="panel empty"><b>Loading team stats…</b></div>';}
+  if(!DETAIL){loadDetail(function(){if(TAB==='records')render();});return '<div class="panel empty"><b>Loading team stats…</b></div>';}
   var rows=teamSeasonRows(),hasTO=rows.some(function(r){return r.tpg!=null;});
   function f1(v){return v==null?'—':one(v);}function fp(v){return v==null?'—':(v*100).toFixed(1)+'%';}
   function ma(m,a){return m==null||a==null?'—':one(m)+'-'+one(a);}
@@ -1624,7 +1630,7 @@ function render(){
   var body=TAB==='stats'?viewStats():TAB==='teamstats'?viewTeamStats():TAB==='roster'?viewRoster():TAB==='rvc'?viewRVC():TAB==='area'?viewArea():TAB==='peotone'?viewPeotone():TAB==='records'?viewRecords():TAB==='season'?viewSeason():TAB==='jv'?viewJV():(viewSchedule()+viewTDIH());
   $('app').innerHTML=header()+'<main class="wrap" id="main">'+body+'</main>'+footer();
 }
-function setTab(t){if(t==='stats'&&TAB!=='stats')statSort={key:'no',dir:1};TAB=t;try{history.replaceState(null,'','#'+(t==='season'?'season-'+SEL:t==='records'&&RSUB!=='records'?'records-'+RSUB:t));}catch(e){}render();var pt=t==='peotone'&&document.getElementById('pw-top');if(pt)pt.scrollIntoView({block:'start'});else window.scrollTo(0,0);}
+function setTab(t){if(t==='teamstats'){RSUB='teamstats';t='records';}if(t==='stats'&&TAB!=='stats')statSort={key:'no',dir:1};TAB=t;try{history.replaceState(null,'','#'+(t==='season'?'season-'+SEL:t==='records'&&RSUB!=='records'?'records-'+RSUB:t));}catch(e){}render();var pt=t==='peotone'&&document.getElementById('pw-top');if(pt)pt.scrollIntoView({block:'start'});else navTop();}
 function openSeason(k){document.querySelectorAll('.ovl').forEach(function(x){x.remove();});SEL=k;setTab('season');}
 document.addEventListener('click',function(e){
   var el=e.target.closest('[data-svh],[data-statsea],[data-tab],[data-box],[data-sort],[data-tsort],[data-season],[data-rsub],[data-player],[data-alum],[data-preview]');if(!el)return;
@@ -1640,18 +1646,46 @@ document.addEventListener('click',function(e){
   if(el.dataset.tsort){var tk=el.dataset.tsort;tsSort=tsSort.key===tk?{key:tk,dir:-tsSort.dir}:{key:tk,dir:-1};render();return;}
   if(el.dataset.sort){var k=el.dataset.sort;statSort=statSort.key===k?{key:k,dir:-statSort.dir}:{key:k,dir:(k==='name'||k==='no')?1:-1};render();}
 });
-function fromHash(){var h=(location.hash||'').replace('#','');var rs=/^records-(seasons|honors|alumni|fc|ind)$/.exec(h);if(rs){RSUB=rs[1];TAB='records';return;}if(h==='records')RSUB='records';var m=/^season-(\d{4}-\d\d)$/.exec(h);if(m&&seasonRow(m[1])){SEL=m[1];TAB='season';return;}TAB=(h==='peotone'||TABS.some(function(t){return t[0]===h;}))?h:'schedule';}
+function fromHash(){var h=(location.hash||'').replace('#','');if(h==='teamstats')h='records-teamstats';var rs=/^records-(seasons|teamstats|honors|alumni|fc|ind)$/.exec(h);if(rs){RSUB=rs[1];TAB='records';return;}if(h==='records')RSUB='records';var m=/^season-(\d{4}-\d\d)$/.exec(h);if(m&&seasonRow(m[1])){SEL=m[1];TAB='season';return;}TAB=(h==='peotone'||TABS.some(function(t){return t[0]===h;}))?h:'schedule';}
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.dataset&&(e.target.dataset.season||e.target.dataset.svh)){e.target.click();}});
 window.addEventListener('hashchange',function(){fromHash();render();});
 addAreaTab();fromHash();render();
 loadDetail(function(){if(TAB==='records'||TAB==='season'||TAB==='schedule')render();});
 setInterval(function(){if(!document.querySelector('.ovl'))render();},60000);
+/* tab bar: show swipe hint and keep the open tab in view (Nathan 12/21) */
+function navTop(){var a=document.getElementById('nav-anchor');if(!a){window.scrollTo(0,0);return;}var y=a.getBoundingClientRect().top+window.scrollY;if(window.scrollY>y)window.scrollTo(0,y);}
+function navHint(){var n=document.querySelector('.navband'),t=n&&n.querySelector('.tabs');if(!t)return;
+  var sel=t.querySelector('[aria-selected="true"]');if(sel&&!t._bbSel){var r=sel.offsetLeft+sel.offsetWidth-t.clientWidth;if(r>0)t.scrollLeft=r+24;}t._bbSel=1;
+  var u=function(){n.classList.toggle('more-r',t.scrollLeft+t.clientWidth<t.scrollWidth-4);};u();t.addEventListener('scroll',u,{passive:true});}
+(function(){var _r=render;render=function(){var y=_r.apply(this,arguments);try{navHint();}catch(e){}return y;};try{navHint();}catch(e){}addEventListener('resize',function(){try{navHint();}catch(e){}});})();
 })();
 </script>
 </body></html>
 
 <script>/*team-link-guard: keeps Boys/Girls links working on claude.ai even if an app build is published*/(function(){if(/github\.io$/.test(location.hostname))return;var A="https://claude.ai/"+"artifact/",U={boys:A+"GpEruM3HTegj9HqyWsLtkx",girls:A+"Q1JxyCX6tYHBUrqiucjk8o"};document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;var m=/^\.\.\/(boys|girls)\/(#.*)?$/.exec(a.getAttribute("href")||"");if(!m)return;a.setAttribute("href",U[m[1]]+(m[2]||""));a.setAttribute("target","_top");a.removeAttribute("rel")},true)})();</script><script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.more-btn');if(!b)return;var w=b.parentNode,o=!w.classList.contains('xopen');w.classList.toggle('xopen',o);b.setAttribute('aria-expanded',String(o));b.textContent=o?'Show less ▴':'Show top 20 ▾';});</script>
-<!--swipe--><style>#bbSw{position:fixed;left:0;top:50%;z-index:10002;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#000;border:2px solid #f26a1b;display:grid;place-items:center;transform:translateX(-60px);opacity:0;pointer-events:none}#bbSw svg{width:20px;height:20px;color:#f26a1b}#bbSw.go{background:#f26a1b}#bbSw.go svg{color:#000}</style>
+<style id="org-css">
+/* site organization (Nathan 12/21): sticky tab bar, team switch, folded months */
+html .navband{position:sticky;top:0;z-index:60}
+.navband .wrap{position:relative}
+.navband .wrap::after{content:"";position:absolute;top:5px;right:0;bottom:0;width:42px;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,0),#000 85%);opacity:0;transition:opacity .2s}
+.navband .wrap::before{content:"›";position:absolute;right:4px;top:50%;transform:translateY(-45%);z-index:2;color:#F27A2C;font:900 26px/1 system-ui,sans-serif;pointer-events:none;opacity:0;transition:opacity .2s}
+.navband.more-r .wrap::after,.navband.more-r .wrap::before{opacity:1}
+#nav-anchor{height:0}
+.team-sw{display:inline-flex;width:max-content;max-width:100%;justify-self:start;align-self:flex-start;gap:0;margin:0 0 12px;border:2px solid #000;border-radius:999px;overflow:hidden;background:#000;box-shadow:2px 2px 0 rgba(0,0,0,.35)}
+.team-sw button,.team-sw a{appearance:none;border:0;background:transparent;color:#E8DCCB;font:800 13px/1 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:8px 14px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.team-sw [aria-current="page"]{background:#F27A2C;color:#000}
+.team-sw a{border-left:1px solid #333}
+.team-sw button:hover,.team-sw a:hover{color:#fff}
+.team-sw [aria-current="page"]:hover{color:#000}
+@media (max-width:420px){.team-sw button,.team-sw a{padding:7px 10px;font-size:12px;letter-spacing:.02em}}
+details.mfold>summary{cursor:pointer;list-style:none}
+details.mfold>summary::-webkit-details-marker{display:none}
+details.mfold:not([open])>summary{margin-bottom:0}
+.mf-t{margin-left:auto;font-style:normal;font-family:var(--label);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#F27A2C;white-space:nowrap}
+.mf-t::after{content:" ▾"}
+details.mfold[open] .mf-t::after{content:" ▴"}
+.month+details.mfold,details.mfold+.month,details.mfold+details.mfold{margin-top:18px}
+</style><!--swipe--><style>#bbSw{position:fixed;left:0;top:50%;z-index:10002;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#000;border:2px solid #f26a1b;display:grid;place-items:center;transform:translateX(-60px);opacity:0;pointer-events:none}#bbSw svg{width:20px;height:20px;color:#f26a1b}#bbSw.go{background:#f26a1b}#bbSw.go svg{color:#000}</style>
 <div id="bbSw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>{
 /* deep links from alerts: ?p=<game id> (or #preview-<id>) opens that preview; ?tab=<name> opens that tab */
