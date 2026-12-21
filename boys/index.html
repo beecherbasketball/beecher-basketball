@@ -1603,7 +1603,7 @@ function navHint(){var n=document.querySelector('.navband'),t=n&&n.querySelector
 </script>
 <script>/*team-link-guard: keeps Boys/Girls links working on claude.ai even if an app build is published*/(function(){if(/github\.io$/.test(location.hostname))return;var A="https://claude.ai/"+"artifact/",U={boys:A+"GpEruM3HTegj9HqyWsLtkx",girls:A+"Q1JxyCX6tYHBUrqiucjk8o"};document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;var m=/^\.\.\/(boys|girls)\/(#.*)?$/.exec(a.getAttribute("href")||"");if(!m)return;a.setAttribute("href",U[m[1]]+(m[2]||""));a.setAttribute("target","_top");a.removeAttribute("rel")},true)})();</script><style id="org-css">
 /* site organization (Nathan 12/21): sticky tab bar, team switch, folded months */
-html .navband{position:sticky;top:0;z-index:60}
+html .navband{position:sticky;top:0;z-index:30}
 .navband .wrap{position:relative}
 .navband .wrap::after{content:"";position:absolute;top:5px;right:0;bottom:0;width:42px;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,0),#000 85%);opacity:0;transition:opacity .2s}
 .navband .wrap::before{content:"›";position:absolute;right:4px;top:50%;transform:translateY(-45%);z-index:2;color:#F27A2C;font:900 26px/1 system-ui,sans-serif;pointer-events:none;opacity:0;transition:opacity .2s}
