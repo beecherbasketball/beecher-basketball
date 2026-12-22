@@ -1499,7 +1499,7 @@ var PSG='girls';
 /* Two classes: PSA/PTA hold each class's data, PSC is the class shown (opens on 2A), PS is PSA[PSC]. IHSA names are unique across classes, so psFind and psTeam search both. */
 var PSC='2A',PSA={},PTA={},PS=null,PS_REQ={},PSF={'2A':['postseason','postteams','post-logos'],'1A':['postseason1a','postteams1a','post-logos-1a']};
 function psLoad(){Object.keys(PSF).forEach(function(c){if(PS_REQ[c])return;PS_REQ[c]=true;
-  fetch('data/'+PSF[c][0]+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j)return;j.ss.forEach(function(S){S.sec.forEach(function(s){s.sub.forEach(function(b){b.t.forEach(function(r){r.c=c;});});});});PSA[c]=j;PS=PSA[PSC]||null;rkFill();if(/^(postseason|peotone|warkins)$/.test(TAB)&&!document.querySelector('.ovl'))render();}).catch(function(){PS_REQ[c]=false;});});}
+  fetch('data/'+PSF[c][0]+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j)return;j.ss.forEach(function(S){S.sec.forEach(function(s){s.sub.forEach(function(b){b.t.forEach(function(r){r.c=c;});});});});PSA[c]=j;PS=PSA[PSC]||null;rkFill();if(/^(postseason|peotone|warkins|area)$/.test(TAB)&&!document.querySelector('.ovl'))render();}).catch(function(){PS_REQ[c]=false;});});}
 psLoad();
 function ptLoad(c,cb){if(PTA[c]){if(cb)cb();return;}fetch('data/'+PSF[c][1]+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams)PTA[c]=j;if(cb&&PTA[c])cb();}).catch(function(){});}
 function addPostTab(){var i=-1;TABS.forEach(function(t,j){if(t[0]==='rvc')i=j;});if(!TABS.some(function(t){return t[0]==='postseason';}))TABS.splice(i<0?TABS.length:i+1,0,['postseason','Postseason']);}
@@ -1508,6 +1508,10 @@ addPostTab();
 function psLogo(r,cls){if(!r||!r.lg)return '<span class="tlogo blank '+cls+'" aria-hidden="true">'+esc(String(r?r.n:'?').charAt(0))+'</span>';var i=r.lg-1,x=i%14,y=Math.floor(i/14),R=PSA[r.c].rows;return '<span class="tlogo '+cls+'" aria-hidden="true" style="background:#fff url(img/'+PSF[r.c][2]+'.webp) '+(x/13*100).toFixed(3)+'% '+(R>1?y/(R-1)*100:0).toFixed(3)+'%/1400% auto"></span>';}
 function psAny(ok){var o=null;Object.keys(PSA).forEach(function(c){var P=PSA[c];P.ss.forEach(function(S){S.sec.forEach(function(s){s.sub.forEach(function(b){b.t.forEach(function(r){if(!o&&ok(r))o={r:r,b:b,s:s,S:S,P:P};});});});});});return o;}
 function psFind(name){return psAny(function(r){return r.n===name;});}
+/* Area Scores names (Nathan 12/22: every 1A and 2A team there opens its card). data/postnames.json = MaxPreps school name -> IHSA name, built by flapjacks/postseason/names.py; names shared by two Illinois schools are left out so a tap never opens the wrong team. */
+var PNM=null;
+fetch('data/postnames.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j)return;PNM=j;if(TAB==='area'&&!document.querySelector('.ovl'))render();}).catch(function(){});
+function psName(t){if(!PNM||!t)return null;var n=PNM[t],k=rtKey(t),c=rtCan(t);if(!n)for(var x in PNM)if(rtKey(x)===k||rtCan(x)===c){n=PNM[x];break;}return n?psFind(n):null;}
 function psAvg(v){return v==null?'—':(v%1?v.toFixed(1):String(v));}
 function psOpen(name){if(name==='Beecher'){showRVCTeam('Beecher');return;}
   var f=psFind(name),c=f&&f.r.c;if(!f)return;
@@ -1570,7 +1574,8 @@ function viewArea(){
   if(A.upcoming&&A.upcoming.date&&!SC[A.upcoming.date])SC[A.upcoming.date]=A.upcoming.games||[];
   function pk(a,b){return [slug(cn(a)),slug(cn(b))].sort().join('|');}
   function lg(t,at){return (String(shortN(t)).length+(at?3:0))>13?' class="lng"':'';}
-  function arL(t,inner){return ((typeof rtFind==='function'&&rtFind(t))?'<button class="plink" data-rvcteam="'+esc(t)+'">'+inner+'</button>':inner)+(typeof nrTag==='function'?nrTag(t):'');}
+  function arL(t,inner){var P=isBch(t)||rtFind(t,1)?null:psName(t);return (P?'<button class="plink" data-psteam="'+esc(P.r.n)+'">'+inner+'</button>':isBch(t)||rtFind(t)?'<button class="plink" data-rvcteam="'+esc(t)+'">'+inner+'</button>':inner)+(typeof nrTag==='function'?nrTag(t):'');}
+  function arLogo(t){var k=slug(t),P=LOGOS[ALIAS[k]||k]?null:psName(t);return P&&P.r.lg?psLogo(P.r,'sm'):logo(t,'sm');}
   var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Area teams plus Beecher opponents · Scores update a few times per night · Resets every Monday morning</p></div>',any=0,TB=[],PB=[],FB=[];
   for(var i=0;i<6;i++){var dt=new Date(Date.UTC(q[0],q[1]-1,q[2]+i)),ds=dt.toISOString().slice(0,10),res=R[ds]||[],done={};
     res.forEach(function(g){done[pk(g.a,g.b)]=1;});
@@ -1578,15 +1583,15 @@ function viewArea(){
     if(ds<today)sc=[];
     var cnt=res.length+sc.length;if(!cnt)continue;any=1;
     var cards=res.filter(function(g){return !g.live;}).concat(res.filter(function(g){return g.live;})).map(function(g){var a=cn(g.a),b=cn(g.b),live=g.live,w=n(g.as)>=n(g.bs),X=live||w?[a,g.as]:[b,g.bs],Y=live||w?[b,g.bs]:[a,g.as];var hm=g.home?cn(g.home):(live?b:null);if(hm&&X[0]===hm){var T_=X;X=Y;Y=T_;}
-      return '<div class="sb"><span class="sb-w'+(live||n(X[1])<n(Y[1])?'':' sb-win')+'">'+logo(X[0],'sm')+'<b'+lg(X[0],hm===X[0])+'>'+(hm===X[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(X[0],esc(shortN(X[0])))+'</b><b class="num">'+esc(X[1]==null?'–':X[1])+'</b></span><span class="sb-w'+(!live&&n(Y[1])>n(X[1])?' sb-win':'')+'">'+logo(Y[0],'sm')+'<b'+lg(Y[0],hm===Y[0])+'>'+(hm===Y[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(Y[0],esc(shortN(Y[0])))+'</b><b class="num">'+esc(Y[1]==null?'–':Y[1])+'</b></span>'+
+      return '<div class="sb"><span class="sb-w'+(live||n(X[1])<n(Y[1])?'':' sb-win')+'">'+arLogo(X[0])+'<b'+lg(X[0],hm===X[0])+'>'+(hm===X[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(X[0],esc(shortN(X[0])))+'</b><b class="num">'+esc(X[1]==null?'–':X[1])+'</b></span><span class="sb-w'+(!live&&n(Y[1])>n(X[1])?' sb-win':'')+'">'+arLogo(Y[0])+'<b'+lg(Y[0],hm===Y[0])+'>'+(hm===Y[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(Y[0],esc(shortN(Y[0])))+'</b><b class="num">'+esc(Y[1]==null?'–':Y[1])+'</b></span>'+
         '<span class="sb-m"><span class="sb-tag'+(live?' rvc':'')+'">'+arTag(live?(g.clock?esc(g.clock):'Live'):g.ot?'Final/OT':'Final',arWatch(g,ds,!live),live)+'</span></span></div>';})
       .concat(sc.map(function(g){var a=cn(g.a),b=cn(g.b);
-      return '<div class="sb"><span class="sb-w">'+logo(a,'sm')+'<span'+lg(a,0)+'>'+arL(a,esc(shortN(a)))+'</span></span><span class="sb-w">'+logo(b,'sm')+'<span'+lg(b,1)+'>at '+arL(b,esc(shortN(b)))+'</span></span><span class="sb-m"><span class="sb-tag">'+arTag(esc(g.time||'TBA'),arWatch(g,ds,0),1)+'</span></span></div>';}));
+      return '<div class="sb"><span class="sb-w">'+arLogo(a)+'<span'+lg(a,0)+'>'+arL(a,esc(shortN(a)))+'</span></span><span class="sb-w">'+arLogo(b)+'<span'+lg(b,1)+'>at '+arL(b,esc(shortN(b)))+'</span></span><span class="sb-m"><span class="sb-tag">'+arTag(esc(g.time||'TBA'),arWatch(g,ds,0),1)+'</span></span></div>';}));
     var blk='<div class="month"><div class="month-h"><b style="font-size:17px">'+(ds===today?'Today · ':'')+DOW[dt.getUTCDay()]+', '+MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+'</b><span>'+(res.length?res.length+' final'+(res.length>1?'s':''):'')+(res.length&&sc.length?' · ':'')+(sc.length?sc.length+' scheduled':'')+'</span></div><div class="panel sbgrid">'+cards.join('')+'</div></div>';
     if(ds===today)TB.push(blk);else if(ds<today)PB.unshift(blk);else FB.push(blk);}
   h+=TB.join('')+PB.join('')+(FB.length?'<div class="sechead" style="margin-top:10px"><h2 style="font-size:22px">Coming up this week</h2></div>'+FB.join(''):'');
   if(!any)h+='<div class="panel empty"><b>No area games yet this week</b><p class="note">Scores post after games each night.</p></div>';
-  h+='<p class="note" style="margin-top:6px;font-size:12.5px">Scores and schedules from '+esc(A.src||'MaxPreps')+(A.updated?' as of '+esc(fmtUpd(A.updated)):'')+'. Home team listed second (vs = neutral site), winner in yellow. Tap an underlined team for its game log.</p>';
+  h+='<p class="note" style="margin-top:6px;font-size:12.5px">Scores and schedules from '+esc(A.src||'MaxPreps')+(A.updated?' as of '+esc(fmtUpd(A.updated)):'')+'. Home team listed second (vs = neutral site), winner in yellow. Tap an underlined team for its card.</p>';
   return h+'</div></div>';
 }
 function viewAreaOld(){
