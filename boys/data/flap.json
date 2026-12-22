@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T17:51:04-06:00",
+ "updated": "2026-12-22T17:52:37-06:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -21,6 +21,14 @@
      "bs": 32,
      "live": true,
      "clock": "Q4 6:37"
+    },
+    {
+     "a": "Fulton",
+     "as": 21,
+     "b": "Stockton",
+     "bs": 7,
+     "live": true,
+     "clock": "Q2 2:06"
     }
    ]
   }
@@ -32,11 +40,6 @@
     "a": "Bishop McNamara",
     "b": "Clifton Central",
     "time": "7:30 PM"
-   },
-   {
-    "a": "Fulton",
-    "b": "Stockton",
-    "time": "5:30 PM"
    },
    {
     "a": "St. Bede",
