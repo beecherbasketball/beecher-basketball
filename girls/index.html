@@ -152,7 +152,7 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:520px){.ps-sec{padding:10px 8px}.ps-sub th,.ps-sub td{padding:7px 4px;font-size:14px}}
 .pl-bar.rk{border-color:#5A4A1A;background:linear-gradient(90deg,#1E1808,#16120E)}
 .pl-bar.rk>div.rk-mp b{color:#FFD25A!important}.pl-bar.rk>div.rk-alt b{color:#7FD1FF!important}.pl-bar.rk>div b small{color:var(--muted)!important}.pl-bar.rk span{text-align:center}
-.pl-bar.rk.rk-sosbar{display:flex;justify-content:center;width:fit-content;margin:6px auto 0}.pl-bar.rk.rk-sosbar>div{padding:5px 16px}.pl-bar.rk.rk-sosbar b{font-size:15px}.pl-bar.rk.rk-sosbar b small{font-size:8.5px}.pl-bar.rk.rk-sosbar span{font-size:8px}
+.pl-bar.rk>div{align-content:start}.pl-bar.rk em.rk-sosln{display:block;font-style:normal;font-size:10px;font-weight:700;letter-spacing:1px;margin-top:4px;text-align:center}.pl-bar.rk>div.rk-mp em.rk-sosln{color:#FFD25A}.pl-bar.rk>div.rk-alt em.rk-sosln{color:#7FD1FF}
 .rk-line{margin:8px 0 0;font-size:12.5px}
 /* projected bracket */
 .ps-sub h4{display:flex;align-items:center;justify-content:space-between;gap:8px}.ps .btn.br-btn{background:var(--orange)!important;border-color:var(--orange)!important;color:#000!important}.ps-sub h4 .br-btn{padding:5px 10px;font-size:13px;letter-spacing:0;text-transform:none;white-space:nowrap}
@@ -1129,7 +1129,7 @@ function sthGet(name){var T=(typeof ST!=='undefined'&&ST)||{};if(T[name])return 
 /* ---------- Rank bar: the ONE place that draws class ranks, used by every team card (Nathan 12/21: same colors on all cards, and no projected seed on cards, it stays in the Postseason tab; Nathan 12/22: no sectional on cards either).
    Order: MaxPreps (gold), MaxPreps SOS (gold), Small Town Hoops (blue).
    Class 2A and 1A teams use data/postseason.json and postseason1a.json, so a card matches the Postseason tab. 1A refreshes Sundays only, so when mprank.json is newer (Thursday to Sunday) a regular 1A card uses it. Other classes use mprank.json and sth.json. ---------- */
-function rkWrap(h){var a=h.split(/(?=<div class="rk-)/),m='',x='';a.forEach(function(t){if(/ SOS<\/span>/.test(t))x+=t;else m+=t;});return (m?'<div class="pl-bar rk">'+m+'</div>':'')+(x?'<div class="pl-bar rk rk-sosbar">'+x+'</div>':'');}
+function rkWrap(h){var a=h.split(/(?=<div class="rk-)/),m=[],x=[];a.forEach(function(t){if(/ SOS<\/span>/.test(t))x.push(t);else if(t)m.push(t);});if(!m.length){m=x;x=[];}x.forEach(function(t){var n=(t.match(/#([^<]*)/)||[])[1]||'',o=(t.match(/<small>([^<]*)<\/small>/)||[])[1]||'',src=/NESTO/.test(t)?'NESTO':'MAXPREPS',j=0;m.forEach(function(u,k){if(u.indexOf(src)>-1&&!j)j=k+1;});j=(j||1)-1;m[j]=m[j].replace(/<\/div>$/,'<em class="rk-sosln">SOS #'+n+(o?' '+o:'')+'</em></div>');});return m.length?'<div class="pl-bar rk">'+m.join('')+'</div>':'';}
 function rkTile(k,v,of,lab){return '<div class="rk-'+k+'"><b class="num">#'+v+(of?'<small>of '+of+'</small>':'')+'</b><span>'+lab+'</span></div>';}
 function rkTiles(name,f,fb){var X=!!f;f=f||psTeam(name);var r=f&&f.r,h='',c,P=f&&f.P,C=P&&P.cls,old=r&&!X&&C==='1A'&&MRU>String(P.upd).slice(0,10);
   if(r&&!old){if(r.mp)h+=rkTile('mp',r.mp+(r.mpe?'*':''),P.mpof,C+' MAXPREPS');if(r.ss)h+=rkTile('mp',r.ss,P.mpof,C+' MAXPREPS SOS');if(r.al)h+=rkTile('alt',r.al,P.of,C+' SMALL TOWN HOOPS');}
