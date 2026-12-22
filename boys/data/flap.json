@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-21T20:45:47-06:00",
+ "updated": "2026-12-21T21:33:00-06:00",
  "days": [
   {
    "date": "2026-12-21",
@@ -29,14 +29,6 @@
      "as": 53,
      "b": "Armstrong",
      "bs": 36
-    },
-    {
-     "a": "Milford",
-     "as": 25,
-     "b": "Watseka",
-     "bs": 23,
-     "live": true,
-     "clock": "Q2 1:46"
     }
    ]
   }
