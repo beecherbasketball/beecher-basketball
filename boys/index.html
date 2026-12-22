@@ -1522,7 +1522,7 @@ function psNote(name){var f=psFind(name),m=document.querySelector('.ovl .modal .
 /* rank tiles and class line for a postseason-only team card */
 function psTiles(D){var f=D.post;if(!f)return '';var r=f.r,h='<div><b class="num">#'+r.s+'<small>of '+f.b.t.length+'</small></b><span>PROJ. SEED</span></div>';
   if(r.mp)h+='<div><b class="num">#'+r.mp+(r.mpe?'*':'')+'<small>of '+PS.mpof+'</small></b><span>2A MAXPREPS</span></div>';
-  if(D.ss)h+='<div><b class="num">#'+D.ss+'<small>of '+PS.mpof+'</small></b><span>2A MAXPREPS SOS</span></div>';
+  /* no MaxPreps SOS on boys (Nathan 12/21) */
   if(r.al)h+='<div class="rk-sth"><b class="num" style="color:#7FD1FF">#'+r.al+'<small>of '+PS.of+'</small></b><span>2A '+esc(PS.altn.toUpperCase())+'</span></div>';
   if(D.ns)h+='<div class="rk-sth"><b class="num" style="color:#7FD1FF">#'+D.ns+'<small>of '+PS.of+'</small></b><span>2A NESTO SOS</span></div>';
   return '<div class="pl-bar rk">'+h+'</div><p class="note" style="margin-top:8px;font-size:12.5px">'+esc(f.s.n)+' · Sub-sectional '+esc(f.b.n)+(r.h?' · Regional host':'')+'</p>';}
