@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-21T18:07:43-06:00",
+ "updated": "2026-12-21T18:26:36-06:00",
  "days": [
   {
    "date": "2026-12-21",
@@ -14,19 +14,19 @@
     },
     {
      "a": "Momence",
-     "as": 2,
+     "as": 3,
      "b": "Gardner-South Wilmington",
-     "bs": 42,
+     "bs": 49,
      "live": true,
-     "clock": "Q2 1:15"
+     "clock": "Q3 4:10"
     },
     {
      "a": "Illinois Lutheran",
-     "as": 19,
+     "as": 26,
      "b": "Grant Park",
-     "bs": 39,
+     "bs": 55,
      "live": true,
-     "clock": "Halftime"
+     "clock": "Q3 0:14"
     }
    ]
   }
