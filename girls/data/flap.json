@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-21T18:47:06-06:00",
+ "updated": "2026-12-21T19:31:02-06:00",
  "days": [
   {
    "date": "2026-12-21",
@@ -23,6 +23,14 @@
      "as": 63,
      "b": "Illinois Lutheran",
      "bs": 35
+    },
+    {
+     "a": "Crete-Monee",
+     "as": 16,
+     "b": "Bishop McNamara",
+     "bs": 10,
+     "live": true,
+     "clock": "End Q1"
     }
    ]
   }
@@ -34,11 +42,6 @@
     "a": "Lexington",
     "b": "St. Anne/Donovan",
     "time": "6:00 PM"
-   },
-   {
-    "a": "Crete-Monee",
-    "b": "Bishop McNamara",
-    "time": "7:00 PM"
    }
   ]
  }
