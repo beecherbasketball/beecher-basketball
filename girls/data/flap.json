@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-21T20:01:20-06:00",
+ "updated": "2026-12-21T20:27:19-06:00",
  "days": [
   {
    "date": "2026-12-21",
@@ -26,11 +26,11 @@
     },
     {
      "a": "Crete-Monee",
-     "as": 23,
+     "as": 41,
      "b": "Bishop McNamara",
-     "bs": 29,
+     "bs": 41,
      "live": true,
-     "clock": "Q3 6:32"
+     "clock": "Q4 4:16"
     }
    ]
   }
