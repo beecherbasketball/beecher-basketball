@@ -136,8 +136,6 @@ button,input,select{font:inherit;color:inherit}
 
 /* Banner */
 /* Postseason tab */
-.ps-me{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:14px 16px;border-color:var(--orange);background:var(--orange-soft)}.ps-me>div:nth-child(2){flex:1 1 200px;font-size:18px}.ps-me .note{font-size:14px}
-.ps-seed{font-family:var(--display);font-weight:900;font-size:44px;line-height:1;color:#000;background:var(--orange);border-radius:10px;min-width:60px;padding:8px 10px;text-align:center}
 .ps-jump{display:flex;flex-wrap:wrap;gap:8px}
 .ps section{display:grid;gap:14px}
 .ps-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding:12px 16px;background:var(--surface-2);border-left:5px solid var(--orange);border-radius:6px}.ps-bar b{font-family:var(--display);font-weight:900;font-size:23px;letter-spacing:.03em;line-height:1.1}.ps-bar span{color:var(--muted)}
@@ -1514,8 +1512,7 @@ function psOpen(name){if(name==='Beecher'){showRVCTeam('Beecher');return;}
 function psTeam(name){if(!PS)return null;if(isBch(name))return psFind('Beecher');var D=rtFind(name),u=String((D&&D.url)||'').replace('https://www.maxpreps.com',''),o=null;if(!u)return null;
   PS.ss.forEach(function(S){S.sec.forEach(function(s){s.sub.forEach(function(b){b.t.forEach(function(r){if(r.u===u||r.u2===u)o={r:r,b:b,s:s,S:S};});});});});return o;}
 function viewPostseason(){psLoad();ptLoad();if(!PS)return '<div class="panel empty"><p class="note">Loading the postseason…</p></div>';
-  var me=psFind('Beecher'),h='<div class="stack ps"><div class="sechead"><h2>Class '+esc(PS.cls)+' Postseason</h2><p class="note">IHSA assignments as of '+esc(PS.ihsa)+'</p></div>';
-  if(me)h+='<div class="panel ps-me"><div class="ps-seed num">#'+me.r.s+'</div><div><b>Beecher’s projected seed: #'+me.r.s+' of '+me.b.t.length+'</b><div class="note">'+esc(me.s.n)+' · Sub-sectional '+esc(me.b.n)+'</div></div><button class="btn" data-psjump="ps-bee">See the group ↓</button><button class="btn br-btn" data-psbr="Beecher">Projected bracket</button></div>';
+  var h='<div class="stack ps"><div class="sechead"><h2>Class '+esc(PS.cls)+' Postseason</h2><p class="note">IHSA assignments as of '+esc(PS.ihsa)+'</p></div>';
   h+='<p class="note">Projected seeds are not IHSA seeds. Teams in each sub-sectional are ordered by the average of their Class 2A ranks from MaxPreps and '+esc(PS.altn)+'. The better '+esc(PS.altn)+' rank breaks ties. Tap a team for its card.</p>';
   h+='<div class="ps-jump">'+PS.ss.map(function(S,i){return S.sec.map(function(s,j){return '<button class="btn" data-psjump="ps-'+i+'-'+j+'">'+esc(psShort(s,S))+'</button>';}).join('');}).join('')+'</div>';
   h+='<div class="ps-bar ps-final"><b>State Final Tournament</b><span>'+esc(PS.final)+'</span></div>';
