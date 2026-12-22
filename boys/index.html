@@ -160,6 +160,7 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:520px){.ps-sec{padding:10px 8px}.ps-sub th,.ps-sub td{padding:7px 4px;font-size:14px}}
 .pl-bar.rk{border-color:#5A4A1A;background:linear-gradient(90deg,#1E1808,#16120E)}
 .pl-bar.rk>div.rk-mp b{color:#FFD25A!important}.pl-bar.rk>div.rk-alt b{color:#7FD1FF!important}.pl-bar.rk>div b small{color:var(--muted)!important}.pl-bar.rk span{text-align:center}
+.pl-bar.rk.rk-sosbar{width:75%;margin:6px auto 0}.pl-bar.rk.rk-sosbar>div{padding:6px 4px}.pl-bar.rk.rk-sosbar b{font-size:15px}.pl-bar.rk.rk-sosbar b small{font-size:8.5px}.pl-bar.rk.rk-sosbar span{font-size:8px}
 .rk-line{margin:8px 0 0;font-size:12.5px}
 /* projected bracket */
 .ps-sub h4{display:flex;align-items:center;justify-content:space-between;gap:8px}.ps .btn.br-btn{background:var(--orange)!important;border-color:var(--orange)!important;color:#000!important}.ps-sub h4 .br-btn{padding:5px 10px;font-size:13px;letter-spacing:0;text-transform:none;white-space:nowrap}
@@ -1203,11 +1204,12 @@ function enrTag(name){var n=tmGet(NP,name);return (n&&n.enr)?' · Enrollment '+N
 /* ---------- Rank bar: the ONE place that draws class ranks, used by every team card (Nathan 12/21: same colors on all cards, and no projected seed on cards, it stays in the Postseason tab; Nathan 12/22: no sectional on cards either).
    Order: MaxPreps (gold), Nesto NPI and Nesto SOS (blue). No MaxPreps SOS and no "of N" on MaxPreps (Nathan 12/13).
    Class 2A and 1A teams use data/postseason.json and postseason1a.json, so a card matches the Postseason tab. 1A refreshes Sundays only, so when mprank.json is newer (Thursday to Sunday) a regular 1A card uses it. Other classes use mprank.json and npi.json. ---------- */
+function rkWrap(h){var a=h.split(/(?=<div class="rk-)/),m='',x='';a.forEach(function(t){if(/ SOS<\/span>/.test(t))x+=t;else m+=t;});return (m?'<div class="pl-bar rk">'+m+'</div>':'')+(x?'<div class="pl-bar rk rk-sosbar">'+x+'</div>':'');}
 function rkTile(k,v,of,lab){return '<div class="rk-'+k+'"><b class="num">#'+v+(of?'<small>of '+of+'</small>':'')+'</b><span>'+lab+'</span></div>';}
 function rkTiles(name,f,fb){var X=!!f;f=f||psTeam(name);var r=f&&f.r,h='',c,P=f&&f.P,C=P&&P.cls,old=r&&!X&&C==='1A'&&MRU>String(P.upd).slice(0,10);
   if(r&&!old){if(r.mp)h+=rkTile('mp',r.mp+(r.mpe?'*':''),0,C+' MAXPREPS');if(r.al)h+=rkTile('alt',r.al,P.of,C+' NESTO NPI');if(r.ns)h+=rkTile('alt',r.ns,P.of,C+' NESTO SOS');}
   else{var m=tmGet(MR,name);if(!m||!m.rank)m=fb;if(m&&m.rank)h+=rkTile('mp',m.rank,0,esc(m.cls)+' MAXPREPS');var p=tmGet(NP,name);if(p&&p.npi){c=esc(p.c);h+=rkTile('alt',p.npi,p.of,c+' NESTO NPI');if(p.sos)h+=rkTile('alt',p.sos,p.of,c+' NESTO SOS');}}
-  return h?'<div class="pl-bar rk">'+h+'</div>'+(r&&r.mpe&&!old?'<p class="note rk-line">* Not in MaxPreps’ '+C+' list, placed by its rating</p>':''):'';}
+  return h?rkWrap(h)+(r&&r.mpe&&!old?'<p class="note rk-line">* Not in MaxPreps’ '+C+' list, placed by its rating</p>':''):'';}
 /* a card opened before postseason.json arrives fills in when it does */
 function rkSlot(name,f){return '<div class="rk-slot"'+(f?'':' data-rk="'+esc(name)+'"')+'>'+rkTiles(name,f)+'</div>';}
 function rkFill(){document.querySelectorAll('.ovl .rk-slot[data-rk]').forEach(function(e){e.innerHTML=rkTiles(e.dataset.rk);});}
