@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-21T19:26:51-06:00",
+ "updated": "2026-12-21T19:47:41-06:00",
  "days": [
   {
    "date": "2026-12-21",
@@ -14,27 +14,27 @@
     },
     {
      "a": "Hoopeston",
-     "as": 49,
+     "as": 57,
      "b": "St. Anne",
-     "bs": 32,
+     "bs": 44,
      "live": true,
-     "clock": "Q3 5:27"
+     "clock": "Q4 5:10"
     },
     {
      "a": "Reed-Custer",
-     "as": 26,
+     "as": 42,
      "b": "Prairie Central",
-     "bs": 22,
+     "bs": 36,
      "live": true,
-     "clock": "Halftime"
+     "clock": "Q3 0:04"
     },
     {
      "a": "Armstrong",
-     "as": 10,
+     "as": 16,
      "b": "Manteno",
-     "bs": 19,
+     "bs": 28,
      "live": true,
-     "clock": "Q2 5:53"
+     "clock": "Q3 0:56"
     }
    ]
   }
