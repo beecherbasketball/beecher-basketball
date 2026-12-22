@@ -1,20 +1,32 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-21T09:25:00-06:00",
- "days": [],
+ "updated": "2026-12-21T18:23:39-06:00",
+ "days": [
+  {
+   "date": "2026-12-21",
+   "games": [
+    {
+     "a": "Donovan",
+     "as": 57,
+     "b": "Iroquois West",
+     "bs": 31
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-21",
   "games": [
    {
     "a": "Hoopeston",
-    "b": "Donovan",
-    "time": "5:00 PM"
+    "b": "St. Anne",
+    "time": "6:15 PM"
    },
    {
     "a": "Armstrong",
     "b": "Manteno",
-    "time": "5:30 PM"
+    "time": "6:45 PM"
    },
    {
     "a": "Reed-Custer",
