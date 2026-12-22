@@ -37,7 +37,7 @@
   "Herscher": 492,
   "Streator": 721,
   "Pontiac": 587,
-  "Cissna Park": 99,
+  "Cissna Park": 113,
   "Rich Township": 2214,
   "Kankakee": 1170,
   "Thornton": 1452,
@@ -82,13 +82,14 @@
   "Martinsville": 87,
   "Morris": 849,
   "Oakwood": 208,
-  "Roanoke-Benson": 138,
+  "Roanoke-Benson": 207,
   "Rosary": 400,
   "Seneca": 377,
   "Shepard": 1805,
   "St. Edward": 203,
-  "Watseka": 279,
-  "Westville": 348
+  "Watseka": 425,
+  "Westville": 348,
+  "Astoria/VIT": 165
  },
  "note": "Co-ops = sum of member schools' IHSA enrollments"
 }
