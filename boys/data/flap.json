@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T19:33:07-06:00",
+ "updated": "2026-12-22T19:35:23-06:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -41,6 +41,14 @@
      "bs": 18,
      "live": true,
      "clock": "Q2 0:04"
+    },
+    {
+     "a": "St. Bede",
+     "as": 84,
+     "b": "Seneca",
+     "bs": 64,
+     "live": true,
+     "clock": "Q4 2:04"
     }
    ]
   }
@@ -48,11 +56,6 @@
  "upcoming": {
   "date": "2026-12-22",
   "games": [
-   {
-    "a": "St. Bede",
-    "b": "Seneca",
-    "time": "6:30 PM"
-   },
    {
     "a": "Prairie Central",
     "b": "Olympia",
