@@ -21,14 +21,6 @@
      "bs": 32,
      "live": true,
      "clock": "Q4 6:37"
-    },
-    {
-     "a": "Fulton",
-     "as": 21,
-     "b": "Stockton",
-     "bs": 7,
-     "live": true,
-     "clock": "Q2 2:06"
     }
    ]
   }
@@ -36,11 +28,6 @@
  "upcoming": {
   "date": "2026-12-22",
   "games": [
-   {
-    "a": "Bishop McNamara",
-    "b": "Clifton Central",
-    "time": "7:30 PM"
-   },
    {
     "a": "St. Bede",
     "b": "Seneca",
@@ -60,6 +47,16 @@
     "a": "Plainfield South",
     "b": "Morris",
     "time": "7:00 PM"
+   },
+   {
+    "a": "Fulton",
+    "b": "Stockton",
+    "time": "7:00 PM"
+   },
+   {
+    "a": "Bishop McNamara",
+    "b": "Clifton Central",
+    "time": "7:30 PM"
    },
    {
     "a": "York",
