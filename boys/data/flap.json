@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T19:52:29-06:00",
+ "updated": "2026-12-22T20:14:06-06:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -20,11 +20,11 @@
     },
     {
      "a": "Fulton",
-     "as": 40,
+     "as": 53,
      "b": "Stockton",
-     "bs": 28,
+     "bs": 38,
      "live": true,
-     "clock": "Q4 7:31"
+     "clock": "Q4 0:36"
     },
     {
      "a": "St. Thomas More",
@@ -33,12 +33,12 @@
      "bs": 67
     },
     {
-     "a": "LaSalle-Peru",
+     "a": "Coal City",
      "as": 39,
-     "b": "Coal City",
-     "bs": 26,
+     "b": "LaSalle-Peru",
+     "bs": 54,
      "live": true,
-     "clock": "Q3 1:56"
+     "clock": "Q4 0:12"
     },
     {
      "a": "St. Bede",
@@ -49,12 +49,20 @@
      "clock": "Q4 1:32"
     },
     {
-     "a": "Olympia",
-     "as": 46,
-     "b": "Prairie Central",
-     "bs": 33,
+     "a": "Prairie Central",
+     "as": 50,
+     "b": "Olympia",
+     "bs": 63,
      "live": true,
-     "clock": "Q3 1:00"
+     "clock": "Q4 0:39"
+    },
+    {
+     "a": "Clifton Central",
+     "as": 26,
+     "b": "Bishop McNamara",
+     "bs": 18,
+     "live": true,
+     "clock": "Q2"
     }
    ]
   }
@@ -66,11 +74,6 @@
     "a": "Plainfield South",
     "b": "Morris",
     "time": "7:00 PM"
-   },
-   {
-    "a": "Bishop McNamara",
-    "b": "Clifton Central",
-    "time": "7:30 PM"
    },
    {
     "a": "York",
