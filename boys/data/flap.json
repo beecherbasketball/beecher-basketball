@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T21:33:00-06:00",
+ "updated": "2026-12-23T06:08:00-06:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -53,6 +53,12 @@
      "as": 63,
      "b": "IC Catholic Prep",
      "bs": 34
+    },
+    {
+     "a": "Plainfield South",
+     "as": 62,
+     "b": "Morris",
+     "bs": 42
     }
    ]
   }
