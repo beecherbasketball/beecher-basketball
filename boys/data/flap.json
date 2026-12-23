@@ -1,26 +1,24 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T17:52:37-06:00",
+ "updated": "2026-12-22T18:11:52-06:00",
  "days": [
   {
    "date": "2026-12-22",
    "games": [
     {
      "a": "Gardner-South Wilmington",
-     "as": 51,
+     "as": 58,
      "b": "Ridgeview",
-     "bs": 34,
+     "bs": 50,
      "live": true,
-     "clock": "Q3 1:20"
+     "clock": "Q4 2:48"
     },
     {
      "a": "La Salette Academy",
-     "as": 55,
+     "as": 59,
      "b": "Cissna Park",
-     "bs": 32,
-     "live": true,
-     "clock": "Q4 6:37"
+     "bs": 38
     }
    ]
   }
