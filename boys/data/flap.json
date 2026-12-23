@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T19:35:23-06:00",
+ "updated": "2026-12-22T19:52:29-06:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -19,36 +19,42 @@
      "bs": 38
     },
     {
-     "a": "Stockton",
-     "as": 25,
-     "b": "Fulton",
-     "bs": 24,
+     "a": "Fulton",
+     "as": 40,
+     "b": "Stockton",
+     "bs": 28,
      "live": true,
-     "clock": "Q3 2:59"
+     "clock": "Q4 7:31"
     },
     {
      "a": "St. Thomas More",
-     "as": 74,
+     "as": 79,
      "b": "Herscher",
-     "bs": 61,
-     "live": true,
-     "clock": "Q4 3:07"
+     "bs": 67
     },
     {
      "a": "LaSalle-Peru",
-     "as": 28,
+     "as": 39,
      "b": "Coal City",
-     "bs": 18,
+     "bs": 26,
      "live": true,
-     "clock": "Q2 0:04"
+     "clock": "Q3 1:56"
     },
     {
      "a": "St. Bede",
-     "as": 84,
+     "as": 87,
      "b": "Seneca",
-     "bs": 64,
+     "bs": 67,
      "live": true,
-     "clock": "Q4 2:04"
+     "clock": "Q4 1:32"
+    },
+    {
+     "a": "Olympia",
+     "as": 46,
+     "b": "Prairie Central",
+     "bs": 33,
+     "live": true,
+     "clock": "Q3 1:00"
     }
    ]
   }
@@ -56,11 +62,6 @@
  "upcoming": {
   "date": "2026-12-22",
   "games": [
-   {
-    "a": "Prairie Central",
-    "b": "Olympia",
-    "time": "7:00 PM"
-   },
    {
     "a": "Plainfield South",
     "b": "Morris",
