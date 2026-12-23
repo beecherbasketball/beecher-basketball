@@ -1,18 +1,16 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-23T16:51:03-06:00",
+ "updated": "2026-12-23T17:11:01-06:00",
  "days": [
   {
    "date": "2026-12-23",
    "games": [
     {
-     "a": "Manteno",
-     "as": 31,
-     "b": "Bradley-Bourbonnais",
-     "bs": 51,
-     "live": true,
-     "clock": "Q3 2:30"
+     "a": "Bradley-Bourbonnais",
+     "as": 67,
+     "b": "Manteno",
+     "bs": 38
     }
    ]
   }
