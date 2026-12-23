@@ -1,28 +1,10 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T20:14:06-06:00",
- "days": [
-  {
-   "date": "2026-12-22",
-   "games": [
-    {
-     "a": "Sandwich",
-     "as": 62,
-     "b": "Coal City",
-     "bs": 37
-    },
-    {
-     "a": "Joliet Catholic",
-     "as": 55,
-     "b": "Seneca",
-     "bs": 53
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-23T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "games": []
  }
 }

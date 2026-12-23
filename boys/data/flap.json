@@ -1,70 +1,16 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-23T06:08:00-06:00",
- "days": [
-  {
-   "date": "2026-12-22",
-   "games": [
-    {
-     "a": "Gardner-South Wilmington",
-     "as": 66,
-     "b": "Ridgeview",
-     "bs": 59
-    },
-    {
-     "a": "La Salette Academy",
-     "as": 59,
-     "b": "Cissna Park",
-     "bs": 38
-    },
-    {
-     "a": "Fulton",
-     "as": 53,
-     "b": "Stockton",
-     "bs": 38
-    },
-    {
-     "a": "St. Thomas More",
-     "as": 79,
-     "b": "Herscher",
-     "bs": 67
-    },
-    {
-     "a": "LaSalle-Peru",
-     "as": 54,
-     "b": "Coal City",
-     "bs": 39
-    },
-    {
-     "a": "Olympia",
-     "as": 64,
-     "b": "Prairie Central",
-     "bs": 50
-    },
-    {
-     "a": "Clifton Central",
-     "as": 73,
-     "b": "Bishop McNamara",
-     "bs": 70
-    },
-    {
-     "a": "York",
-     "as": 63,
-     "b": "IC Catholic Prep",
-     "bs": 34
-    },
-    {
-     "a": "Plainfield South",
-     "as": 62,
-     "b": "Morris",
-     "bs": 42
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-23T09:15:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-22",
-  "games": []
+  "date": "2026-12-23",
+  "games": [
+   {
+    "a": "Manteno",
+    "b": "Bradley-Bourbonnais",
+    "time": "4:00 PM"
+   }
+  ]
  }
 }
