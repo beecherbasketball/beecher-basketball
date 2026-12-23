@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T20:51:02-06:00",
+ "updated": "2026-12-22T21:10:39-06:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -54,11 +54,11 @@
     },
     {
      "a": "Clifton Central",
-     "as": 52,
+     "as": 68,
      "b": "Bishop McNamara",
-     "bs": 45,
+     "bs": 63,
      "live": true,
-     "clock": "Q3 0:22"
+     "clock": "Q4 1:56"
     }
    ]
   }
