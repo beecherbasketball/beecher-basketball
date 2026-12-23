@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-22T21:10:39-06:00",
+ "updated": "2026-12-22T21:23:50-06:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -31,12 +31,10 @@
      "bs": 67
     },
     {
-     "a": "Coal City",
-     "as": 39,
-     "b": "LaSalle-Peru",
-     "bs": 54,
-     "live": true,
-     "clock": "Q4 0:12"
+     "a": "LaSalle-Peru",
+     "as": 54,
+     "b": "Coal City",
+     "bs": 39
     },
     {
      "a": "St. Bede",
@@ -54,11 +52,15 @@
     },
     {
      "a": "Clifton Central",
-     "as": 68,
+     "as": 73,
      "b": "Bishop McNamara",
-     "bs": 63,
-     "live": true,
-     "clock": "Q4 1:56"
+     "bs": 70
+    },
+    {
+     "a": "York",
+     "as": 63,
+     "b": "IC Catholic Prep",
+     "bs": 34
     }
    ]
   }
@@ -70,11 +72,6 @@
     "a": "Plainfield South",
     "b": "Morris",
     "time": "7:00 PM"
-   },
-   {
-    "a": "York",
-    "b": "IC Catholic Prep",
-    "time": "7:30 PM"
    }
   ]
  }
