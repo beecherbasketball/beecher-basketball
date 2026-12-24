@@ -1493,7 +1493,9 @@ function tkAhead(today){var A=FK.ahead,out=[];if(!A||!A.date||today<(A.from||'')
   (A.games||[]).forEach(function(x){if(x.xb||fkOK(x))gs.push(x);});
   if(!gs.length)return out;out.push('<span class="tk-i tk-h">'+DOW[dd.getUTCDay()]+' '+MON[p[1]-1]+' '+p[2]+'</span>');
   gs.forEach(function(x){out.push('<span class="tk-i">'+tkR(x.a)+esc(x.a)+(x.neutral?' vs ':' at ')+tkR(x.b)+esc(x.b)+(x.time?' <span class="tk-tag" style="margin:0 0 0 4px">'+esc(x.time)+'</span>':'')+'</span>');});return out;}
-function tkFill(today){var F=FK.fill,out=[];if(!F||today<(F.from||'')||today>(F.to||'9999'))return out;var sh=F.show||['rvc','leaders'];
+function tkCount(today){var n=0,seen={};G.forEach(function(g){if(g.date===today&&g.opp&&!/^tba$/i.test(g.opp))n++;});(FK.days||[]).forEach(function(dy){if(dy.date===today)(dy.games||[]).filter(fkOK).forEach(function(x){seen[slug(x.a)+'|'+slug(x.b)]=1;n++;});});var U=FK.upcoming;if(U&&U.date===today)(U.games||[]).filter(fkOK).forEach(function(x){if(!seen[slug(x.a)+'|'+slug(x.b)]&&!seen[slug(x.b)+'|'+slug(x.a)])n++;});return n;}
+/* Nathan 12/23: "On days where there are no games or just 2 games or less. You can scroll these" */
+function tkFill(today){var F=FK.fill,out=[],on=F&&today>=(F.from||'')&&today<=(F.to||'9999');if(!on&&tkCount(today)>2)return out;var sh=(F&&F.show)||['rvc','leaders'];
   if(sh.indexOf('rvc')>-1){try{var T=rvTeams(),c=T.some(function(t){return t.cw+t.cl;});out.push('<span class="tk-i tk-h">RVC Standings</span>');
     T.forEach(function(t,i){out.push('<span class="tk-i">'+(t.me?'<b>':'')+(i+1)+'. '+esc(t.name)+' '+(c?t.cw+'–'+t.cl+' <span class="tk-tag" style="margin:0 0 0 4px">'+(t.w||0)+'–'+(t.l||0)+' overall</span>':(t.w||0)+'–'+(t.l||0))+(t.me?'</b>':'')+'</span>');});}catch(e){}}
   if(sh.indexOf('leaders')>-1){try{var P=playerStats().filter(function(x){return x.gp>0;});
@@ -1515,7 +1517,7 @@ function tickerBar(){
   if(days[0]&&days[0].date===today)fkDay(days.shift(),items);
   if(UP&&UP.date===today){var done={};(FK.days||[]).forEach(function(dy){if(dy.date===today)(dy.games||[]).forEach(function(x){done[slug(x.a)+'|'+slug(x.b)]=1;done[slug(x.b)+'|'+slug(x.a)]=1;});});
     var ug=(UP.games||[]).filter(function(x){return fkOK(x)&&!done[slug(x.a)+'|'+slug(x.b)];});
-    if(ug.length){items.push('<span class="tk-i tk-h">Tonight</span>');ug.forEach(function(x){items.push('<span class="tk-i">'+tkR(x.a)+esc(x.a)+' at '+tkR(x.b)+esc(x.b)+(x.time?' <span class="tk-tag" style="margin:0 0 0 4px">'+esc(x.time)+'</span>':'')+'</span>');});}}
+    if(ug.length){items.push('<span class="tk-i tk-h">Tonight</span>');ug.forEach(function(x){items.push('<span class="tk-i">'+tkR(x.a)+esc(x.a)+(x.neutral?' vs ':' at ')+tkR(x.b)+esc(x.b)+(x.time?' <span class="tk-tag" style="margin:0 0 0 4px">'+esc(x.time)+'</span>':'')+'</span>');});}}
   items=tkAhead(today).concat(items);
   days.forEach(function(dy){fkDay(dy,items);});
   items=items.concat(tkFill(today));
