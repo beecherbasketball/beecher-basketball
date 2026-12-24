@@ -1499,6 +1499,42 @@ function fkDay(dy,items){var gs=(dy.games||[]).filter(fkOK);if(!gs.length)return
   items.push('<span class="tk-i tk-h">'+DOW[dd.getUTCDay()]+' '+MON[p[1]-1]+' '+p[2]+'</span>');
   gs.filter(function(x){return x.live;}).forEach(function(x){items.push(x.as==null||x.bs==null?'<span class="tk-i"><span class="tk-live">Live</span>'+tkR(x.a)+esc(x.a)+' at '+tkR(x.b)+esc(x.b)+'</span>':liveItem(x.a,x.as,x.b,x.bs,x.clock));});
   gs.filter(function(x){return !x.live;}).forEach(function(x){items.push(tickItem(x.a,x.as,x.b,x.bs,x.ot?'Final/OT':''));});}
+/* Ticker fill for days without games (Nathan 12/23: "Rvc standings. Beecher leaders. On Friday you can put Saturday's games").
+   data/flap.json: "fill":{"from","to","show":["rvc","leaders"]} adds RVC standings and Beecher leaders at the end;
+   "ahead":{"from","date","games":[...]} puts that day's games first (Beecher's own games on that date come from the schedule). */
+function rvTeams(){
+  var me={name:'Beecher',w:record().w,l:record().l,me:true};
+  var teams=[me].concat((RV.teams||[]).map(function(t){var D=rtFind(t.name),w=0,l=0;((D&&D.games)||[]).forEach(function(x){if(x.s==null||x.os==null||x.s===''||x.os==='')return;if(n(x.s)>n(x.os))w++;else l++;});/* overall from the MaxPreps game log; stored record only if the log has fewer games */return (w+l)>=(n(t.w)+n(t.l))&&(w+l)?{name:t.name,w:w,l:l}:{name:t.name,w:t.w,l:t.l};}));
+  var key=function(x){return norm(x).replace(/ /g,'');},T={};teams.forEach(function(t){t.cw=0;t.cl=0;T[key(t.name)]=t;});
+  var games=(RV.games||[]).slice(),seenG={};
+  function gk(d,a,b){return d+'|'+[rtKey(rvCanon(a)),rtKey(rvCanon(b))].sort().join('|');}
+  games.forEach(function(g){seenG[gk(g.date,g.a,g.b)]=1;});
+  (RV.teams||[]).forEach(function(t){var D=rtFind(t.name);if(!D)return;(D.games||[]).forEach(function(x){if(x.s==null||x.os==null||/beecher/i.test(x.opp))return;var op=rvCanon(typeof coName==='function'?coName(x.opp):x.opp),key=gk(x.d,t.name,op);if(seenG[key])return;seenG[key]=1;games.push({date:x.d,a:t.name,as:x.s,b:op,bs:x.os,ot:x.ot,conf:x.ev==='C'});});});
+  G.forEach(function(g){if(isFinal(g))games.push({date:g.date,a:'Beecher',as:g.bs,b:g.opp,bs:g.os,ot:g.ot,conf:g.conf,ev:g.event,me:true});});
+  games.forEach(function(g){if(!g.conf)return;var A=T[key(g.a)],B=T[key(g.b)];if(!A||!B)return;if(n(g.as)>n(g.bs)){A.cw++;B.cl++;}else{B.cw++;A.cl++;}});
+  function p(w,l){return (w+l)?w/(w+l):-1;}
+  teams.sort(function(a,b){return p(b.cw,b.cl)-p(a.cw,a.cl)||(b.cw-a.cw)||(p(b.w||0,b.l||0)-p(a.w||0,a.l||0))||a.name.localeCompare(b.name);});
+return teams;}
+function tkAhead(today){var A=FK.ahead,out=[];if(!A||!A.date||today<(A.from||'')||today>=A.date)return out;
+  var p=A.date.split('-').map(Number),dd=new Date(Date.UTC(p[0],p[1]-1,p[2])),gs=[];
+  G.forEach(function(g){if(g.date===A.date&&g.opp&&!/^tba$/i.test(g.opp))gs.push({a:g.ha==='H'?g.opp:'Beecher',b:g.ha==='H'?'Beecher':g.opp,time:g.time,neutral:g.ha==='N'});});
+  (A.games||[]).forEach(function(x){if(x.xb||fkOK(x))gs.push(x);});
+  if(!gs.length)return out;out.push('<span class="tk-i tk-h">'+DOW[dd.getUTCDay()]+' '+MON[p[1]-1]+' '+p[2]+'</span>');
+  gs.forEach(function(x){out.push('<span class="tk-i">'+tkR(x.a)+esc(x.a)+(x.neutral?' vs ':' at ')+tkR(x.b)+esc(x.b)+(x.time?' <span class="tk-tag" style="margin:0 0 0 4px">'+esc(x.time)+'</span>':'')+'</span>');});return out;}
+function tkFill(today){var F=FK.fill,out=[];if(!F||today<(F.from||'')||today>(F.to||'9999'))return out;var sh=F.show||['rvc','leaders'];
+  if(sh.indexOf('rvc')>-1){try{var T=rvTeams(),c=T.some(function(t){return t.cw+t.cl;});out.push('<span class="tk-i tk-h">RVC Standings</span>');
+    T.forEach(function(t,i){out.push('<span class="tk-i">'+(t.me?'<b>':'')+(i+1)+'. '+esc(t.name)+' '+(c?t.cw+'–'+t.cl+' <span class="tk-tag" style="margin:0 0 0 4px">'+(t.w||0)+'–'+(t.l||0)+' overall</span>':(t.w||0)+'–'+(t.l||0))+(t.me?'</b>':'')+'</span>');});}catch(e){}}
+  if(sh.indexOf('leaders')>-1){try{var P=playerStats().filter(function(x){return x.gp>0;});
+    function top(f,ok){var b=null;P.forEach(function(x){if(ok&&!ok(x))return;if(!b||f(x)>f(b))b=x;});return b;}
+    var L=[['Points',function(x){return x.pts/x.gp;},null,function(v){return one(v)+' PPG';}],
+      ['Rebounds',function(x){return x.reb/x.gp;},null,function(v){return one(v)+' RPG';}],
+      ['Assists',function(x){return x.ast/x.gp;},null,function(v){return one(v)+' APG';}],
+      ['Steals',function(x){return x.stl/x.gp;},null,function(v){return one(v)+' SPG';}],
+      ['FG%',function(x){return x.fga?x.fgm/x.fga:0;},function(x){return x.fga>=25;},function(v,x){return Math.round(v*100)+'% ('+x.fgm+'-'+x.fga+')';}],
+      ['3PT%',function(x){return x.p3a?x.p3/x.p3a:0;},function(x){return x.p3a>=10;},function(v,x){return Math.round(v*100)+'% ('+x.p3+'-'+x.p3a+')';}]];
+    var li=[];L.forEach(function(r){var b=top(r[1],r[2]);if(b&&r[1](b)>0)li.push('<span class="tk-i"><span class="tk-tag">'+esc(r[0])+'</span><b>'+esc(b.name)+'</b> '+esc(r[3](r[1](b),b))+'</span>');});
+    if(li.length){out.push('<span class="tk-i tk-h">Beecher Leaders</span>');out=out.concat(li);}}catch(e){}}
+  return out;}
 /* Flapjacks out of town scoreboard: area games from MaxPreps, Beecher's own games left out */
 function tickerBar(){
   var items=[],UP=FK.upcoming,today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Chicago'});
@@ -1508,7 +1544,9 @@ function tickerBar(){
   if(UP&&UP.date===today){var done={};(FK.days||[]).forEach(function(dy){if(dy.date===today)(dy.games||[]).forEach(function(x){done[slug(x.a)+'|'+slug(x.b)]=1;done[slug(x.b)+'|'+slug(x.a)]=1;});});
     var ug=(UP.games||[]).filter(function(x){return fkOK(x)&&!done[slug(x.a)+'|'+slug(x.b)];});
     if(ug.length){items.push('<span class="tk-i tk-h">Tonight</span>');ug.forEach(function(x){items.push('<span class="tk-i">'+tkR(x.a)+esc(x.a)+' at '+tkR(x.b)+esc(x.b)+(x.time?' <span class="tk-tag" style="margin:0 0 0 4px">'+esc(x.time)+'</span>':'')+'</span>');});}}
+  items=tkAhead(today).concat(items);
   days.forEach(function(dy){fkDay(dy,items);});
+  items=items.concat(tkFill(today));
   if(!items.length)items.push('<span class="tk-i tk-h">No area scores posted yet</span>');
   var run=items.join('<span class="tk-dot" aria-hidden="true">●</span>')+'<span class="tk-dot" aria-hidden="true">●</span>';
   var dur=Math.max(30,items.length*5),delay=-((Date.now()/1000)%dur),lbl=FK.label||'Flapjacks Out of Town Scoreboard';

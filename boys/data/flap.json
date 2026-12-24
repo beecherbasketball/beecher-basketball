@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-23T17:11:01-06:00",
+ "updated": "2026-12-23T21:45:00-06:00",
  "days": [
   {
    "date": "2026-12-23",
@@ -18,5 +18,84 @@
  "upcoming": {
   "date": "2026-12-23",
   "games": []
+ },
+ "fill": {
+  "from": "2026-12-23",
+  "to": "2026-12-25",
+  "show": [
+   "rvc",
+   "leaders"
+  ]
+ },
+ "ahead": {
+  "from": "2026-12-25",
+  "date": "2026-12-26",
+  "games": [
+   {
+    "a": "Christ the King",
+    "b": "Grant Park",
+    "time": "9:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Willowbrook",
+    "b": "Lisle",
+    "time": "9:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Somonauk",
+    "b": "Reed-Custer",
+    "time": "9:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Delavan",
+    "time": "10:30 AM",
+    "neutral": true
+   },
+   {
+    "a": "Gardner-South Wilmington",
+    "b": "Seneca",
+    "time": "10:30 AM"
+   },
+   {
+    "a": "Flanagan-Cornell",
+    "b": "Dwight",
+    "time": "10:30 AM",
+    "neutral": true
+   },
+   {
+    "a": "Indian Creek",
+    "b": "Wilmington",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Coal City",
+    "b": "Marquette",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "St. Anne",
+    "b": "Corliss",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Manteno",
+    "b": "Clifton Central",
+    "time": "3:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Peotone",
+    "b": "Momence",
+    "time": "6:00 PM",
+    "neutral": true
+   }
+  ]
  }
 }

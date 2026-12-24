@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-23T11:27:22-06:00",
+ "updated": "2026-12-23T21:45:00-06:00",
  "days": [],
  "upcoming": {
   "date": "2026-12-23",
@@ -10,6 +10,40 @@
     "a": "Blue Island Eisenhower",
     "b": "Southland College Prep",
     "time": "1:30 PM"
+   }
+  ]
+ },
+ "fill": {
+  "from": "2026-12-23",
+  "to": "2026-12-25",
+  "show": [
+   "rvc",
+   "leaders"
+  ]
+ },
+ "ahead": {
+  "from": "2026-12-25",
+  "date": "2026-12-26",
+  "games": [
+   {
+    "a": "Astoria/VIT",
+    "b": "Dwight",
+    "time": "11:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Orion",
+    "time": "12:30 PM",
+    "neutral": true,
+    "xb": true
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Fulton",
+    "time": "3:30 PM",
+    "neutral": true,
+    "xb": true
    }
   ]
  }
