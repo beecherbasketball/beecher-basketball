@@ -15,14 +15,14 @@
    "npi": 186,
    "sos": 167,
    "of": 255,
-   "enr": 165
+   "enr": 209
   },
   "Cissna Park": {
    "c": "1A",
    "npi": 142,
    "sos": 146,
    "of": 255,
-   "enr": 99
+   "enr": 113
   },
   "Clifton Central": {
    "c": "1A",
@@ -615,64 +615,157 @@
   "Grace Christian": {
    "enr": 58
   },
-  "Chrisman": {
-   "c": "1A",
-   "sos": 119,
-   "npi": 215,
-   "of": 255
-  },
-  "Delavan": {
-   "c": "1A",
-   "sos": 97,
-   "npi": 36,
-   "of": 255
-  },
-  "La Salette Academy": {
-   "c": "1A",
-   "sos": 127,
-   "npi": 54,
-   "of": 255
-  },
-  "East Dubuque": {
-   "c": "1A",
-   "sos": 182,
-   "npi": 32,
-   "of": 255
-  },
-  "St. Thomas More": {
-   "c": "1A",
-   "sos": 63,
-   "npi": 31,
-   "of": 255
-  },
-  "Biggsville West Central": {
-   "c": "1A",
-   "sos": 210,
-   "npi": 158,
-   "of": 255
-  },
   "Abingdon": {
+   "enr": 253,
    "c": "1A",
    "sos": 150,
    "npi": 122,
    "of": 255
   },
-  "Lowpoint-Washburn": {
+  "Biggsville West Central": {
+   "enr": 220,
    "c": "1A",
-   "sos": 77,
-   "npi": 214,
+   "sos": 210,
+   "npi": 158,
    "of": 255
   },
   "Bureau Valley": {
+   "enr": 280,
    "c": "1A",
    "sos": 126,
    "npi": 61,
    "of": 255
   },
+  "Byron": {
+   "enr": 490,
+   "c": "2A",
+   "sos": 97,
+   "npi": 12,
+   "of": 178
+  },
+  "Chrisman": {
+   "enr": 83,
+   "c": "1A",
+   "sos": 119,
+   "npi": 215,
+   "of": 255
+  },
+  "Clinton": {
+   "enr": 482,
+   "c": "2A",
+   "sos": 15,
+   "npi": 121,
+   "of": 178
+  },
+  "East Dubuque": {
+   "enr": 161,
+   "c": "1A",
+   "sos": 182,
+   "npi": 32,
+   "of": 255
+  },
   "Fieldcrest": {
+   "enr": 242,
    "c": "1A",
    "sos": 5,
    "npi": 141,
+   "of": 255
+  },
+  "Homewood-Flossmoor": {
+   "enr": 2618,
+   "c": "4A",
+   "sos": 8,
+   "npi": 25,
+   "of": 148
+  },
+  "La Salette Academy": {
+   "enr": 184,
+   "c": "1A",
+   "sos": 127,
+   "npi": 54,
+   "of": 255
+  },
+  "Lincoln-Way West": {
+   "enr": 1973,
+   "c": "4A",
+   "sos": 48,
+   "npi": 107,
+   "of": 148
+  },
+  "Lowpoint-Washburn": {
+   "enr": 69,
+   "c": "1A",
+   "sos": 77,
+   "npi": 214,
+   "of": 255
+  },
+  "Midland": {
+   "enr": 187,
+   "c": "1A",
+   "sos": 230,
+   "npi": 81,
+   "of": 255
+  },
+  "Moline": {
+   "enr": 2207,
+   "c": "4A",
+   "sos": 29,
+   "npi": 56,
+   "of": 148
+  },
+  "Monmouth-Roseville": {
+   "enr": 463,
+   "c": "2A",
+   "sos": 4,
+   "npi": 130,
+   "of": 178
+  },
+  "Niles Notre Dame": {
+   "enr": 1610,
+   "c": "4A",
+   "sos": 54,
+   "npi": 66,
+   "of": 148
+  },
+  "Normal University": {
+   "enr": 619,
+   "c": "3A",
+   "sos": 44,
+   "npi": 133,
+   "of": 151
+  },
+  "Pontiac": {
+   "enr": 587,
+   "c": "2A",
+   "sos": 57,
+   "npi": 39,
+   "of": 178
+  },
+  "St. Thomas More": {
+   "enr": 190,
+   "c": "1A",
+   "sos": 63,
+   "npi": 31,
+   "of": 255
+  },
+  "Williamsville": {
+   "enr": 451,
+   "c": "2A",
+   "sos": 20,
+   "npi": 37,
+   "of": 178
+  },
+  "Winnebago": {
+   "enr": 382,
+   "c": "2A",
+   "sos": 67,
+   "npi": 25,
+   "of": 178
+  },
+  "Delavan": {
+   "c": "1A",
+   "sos": 97,
+   "npi": 36,
    "of": 255
   },
   "St. Bede": {
@@ -693,28 +786,10 @@
    "npi": 77,
    "of": 255
   },
-  "Midland": {
-   "c": "1A",
-   "sos": 230,
-   "npi": 81,
-   "of": 255
-  },
-  "Byron": {
-   "c": "2A",
-   "sos": 97,
-   "npi": 12,
-   "of": 178
-  },
   "Christ the King": {
    "c": "2A",
    "sos": 7,
    "npi": 47,
-   "of": 178
-  },
-  "Clinton": {
-   "c": "2A",
-   "sos": 15,
-   "npi": 121,
    "of": 178
   },
   "Corliss": {
@@ -723,34 +798,10 @@
    "npi": 46,
    "of": 178
   },
-  "Pontiac": {
-   "c": "2A",
-   "sos": 57,
-   "npi": 39,
-   "of": 178
-  },
   "Olympia": {
    "c": "2A",
    "sos": 64,
    "npi": 27,
-   "of": 178
-  },
-  "Williamsville": {
-   "c": "2A",
-   "sos": 20,
-   "npi": 37,
-   "of": 178
-  },
-  "Winnebago": {
-   "c": "2A",
-   "sos": 67,
-   "npi": 25,
-   "of": 178
-  },
-  "Monmouth-Roseville": {
-   "c": "2A",
-   "sos": 4,
-   "npi": 130,
    "of": 178
   },
   "LaSalle-Peru": {
@@ -764,36 +815,6 @@
    "sos": 21,
    "npi": 70,
    "of": 151
-  },
-  "Normal University": {
-   "c": "3A",
-   "sos": 44,
-   "npi": 133,
-   "of": 151
-  },
-  "Homewood-Flossmoor": {
-   "c": "4A",
-   "sos": 8,
-   "npi": 25,
-   "of": 148
-  },
-  "Lincoln-Way West": {
-   "c": "4A",
-   "sos": 48,
-   "npi": 107,
-   "of": 148
-  },
-  "Moline": {
-   "c": "4A",
-   "sos": 29,
-   "npi": 56,
-   "of": 148
-  },
-  "Niles Notre Dame": {
-   "c": "4A",
-   "sos": 54,
-   "npi": 66,
-   "of": 148
   },
   "Plainfield South": {
    "c": "4A",
