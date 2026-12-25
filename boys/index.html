@@ -440,6 +440,7 @@ th.sort[aria-sort="ascending"]::after{content:" ▴"}
 @media (max-width:520px){.sb{gap:8px;padding:7px 10px;font-size:13.5px}.sb .tlogo.sm{width:18px;height:18px}.sb-m{min-width:24px}}
 .sb-tag{font-family:var(--label);font-weight:700;font-size:11px;letter-spacing:.06em;padding:1px 5px;border-radius:4px;background:var(--surface-2);color:var(--muted)}
 .sb-rec{font-family:var(--label);font-weight:600;font-size:12.5px;color:var(--muted);white-space:nowrap;margin-left:6px;font-variant-numeric:tabular-nums}@media(max-width:600px){.sb-rec{display:block;margin:2px 0 0;font-size:11.5px;line-height:1.1}}
+.pcls{margin-left:6px;font-size:.85em;font-weight:500;color:var(--muted);white-space:nowrap}
 .sb-tag.rvc{background:var(--orange-soft);color:var(--orange-ink)}
 .al-ph{width:72px;height:96px;border-radius:10px;object-fit:cover;flex:none}
 .news-l{margin:0;padding-left:18px;display:grid;gap:6px}.news-l a{color:inherit;font-weight:600;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
@@ -1244,6 +1245,9 @@ function psOv(url,o){var m=PNM&&PNM['@']&&PNM['@'][String(url||'').replace('http
 function psOvBtn(f,l){return f?'<button class="plink" data-psteam="'+esc(f.r.n)+'">'+esc(l)+'</button>':esc(l);}
 function nrTag0(o,ov){return ov===0&&!(MR||{})[o]?'':nrTag(o);}
 function psBtn(o,l){var f=(typeof psName==='function')&&psName(o);return f&&f.r&&f.r.n&&!isBch(o)?'<button class="plink" data-psteam="'+esc(f.r.n)+'">'+esc(l)+'</button>':esc(l);}
+/* Class (Fr./So./Jr./Sr.) next to each name in a team profile's Player stats (Nathan 12/25). data/rosters.json = {teams:{MaxPreps path:{"no|name as in stats":"Jr."}}}, read from MaxPreps roster pages by flapjacks/classyr/rosters.py each morning. Beecher uses this site's own roster. No class listed = nothing shown. */
+var RO={};fetch('data/rosters.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.teams)RO=j.teams;}).catch(function(){});
+function plCls(p,url,bc){var y=bc?(rosterP(p.n)||{}).yr:(RO[String(url||'').replace('https://www.maxpreps.com','')]||{})[(p.no==null?'':p.no)+'|'+p.n];return y?'<span class="pcls">'+esc(y)+'</span>':'';}
 function showRVCTeam(name,X){
   var BC=isBch(name),D=X||(BC?bgTeam():(rtFind(name)||{})),gs=(D.games||[]).slice(),k=rtKey(name),fromMP=gs.length>0;
   if(!gs.length)(RV.games||[]).forEach(function(g){var a=rtKey(g.a),b=rtKey(g.b);if(a!==k&&b!==k)return;var me=a===k;gs.push({d:g.date,opp:me?g.b:g.a,ha:'',s:me?g.as:g.bs,os:me?g.bs:g.as,ot:g.ot,ev:g.ev});});
@@ -1256,7 +1260,7 @@ function showRVCTeam(name,X){
   var st=D.stats||{},ps=(st.players||[]).filter(function(p){return n(p.pts)>0;}).sort(function(a,b){return n(b.pts)-n(a.pts);});
   var C=[['gp','GP'],['pts','PTS'],['ppg','PPG'],['p3','3PM'],['ft','FT'],['reb','REB'],['ast','AST'],['stl','STL']].filter(function(c){return ps.some(function(p){return p[c[0]]!=null&&p[c[0]]!=='';});});
   var stats=ps.length?'<h3 style="margin:18px 0 8px">Player stats</h3><div class="panel tscroll"><table><thead><tr><th class="l">#</th><th class="l">Player</th>'+C.map(function(c){return '<th>'+c[1]+'</th>';}).join('')+'</tr></thead><tbody>'+
-    ps.map(function(p){return '<tr><td class="l seed">'+esc(p.no||'')+'</td><td class="l team">'+esc(p.n)+'</td>'+C.map(function(c){var v=p[c[0]];return '<td>'+(c[0]==='pts'?'<b>'+esc(v)+'</b>':esc(v==null?'—':v))+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>'
+    ps.map(function(p){return '<tr><td class="l seed">'+esc(p.no||'')+'</td><td class="l team">'+esc(p.n)+plCls(p,D.url,BC)+'</td>'+C.map(function(c){var v=p[c[0]];return '<td>'+(c[0]==='pts'?'<b>'+esc(v)+'</b>':esc(v==null?'—':v))+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>'
     :'<p class="note" style="margin-top:14px">'+(X?'':fromMP?'No player stats have been entered on MaxPreps yet.':'')+'</p>';
   var tiles='<div class="pl-bar"><div><b class="num">'+w+'–'+l+'</b><span>RECORD</span></div><div><b class="num">'+(np?one(pf/np):'—')+'</b><span>PPG</span></div><div><b class="num">'+(np?one(pa/np):'—')+'</b><span>OPP PPG</span></div></div>';
   var src=BC?'Beecher schedule, results and box-score stats from this site.':X?'Schedule and results from MaxPreps as of '+esc(fmtUpd(X.upd))+'.':fromMP?'Schedule, results and stats from MaxPreps'+(RT.updated?' as of '+esc(fmtUpd(RT.updated)):'')+'.':'Results from the RVC scoreboard. MaxPreps game logs and stats are added with the nightly update.';
