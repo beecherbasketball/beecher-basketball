@@ -439,6 +439,7 @@ th.sort[aria-sort="ascending"]::after{content:" ▴"}
 .sb-m{display:flex;gap:4px;min-width:34px;justify-content:flex-end}
 @media (max-width:520px){.sb{gap:8px;padding:7px 10px;font-size:13.5px}.sb .tlogo.sm{width:18px;height:18px}.sb-m{min-width:24px}}
 .sb-tag{font-family:var(--label);font-weight:700;font-size:11px;letter-spacing:.06em;padding:1px 5px;border-radius:4px;background:var(--surface-2);color:var(--muted)}
+.sb-rec{font-family:var(--label);font-weight:600;font-size:12.5px;color:var(--muted);white-space:nowrap;margin-left:6px;font-variant-numeric:tabular-nums}@media(max-width:600px){.sb-rec{display:block;margin:2px 0 0;font-size:11.5px;line-height:1.1}}
 .sb-tag.rvc{background:var(--orange-soft);color:var(--orange-ink)}
 .al-ph{width:72px;height:96px;border-radius:10px;object-fit:cover;flex:none}
 .news-l{margin:0;padding-left:18px;display:grid;gap:6px}.news-l a{color:inherit;font-weight:600;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
@@ -1655,6 +1656,19 @@ function weekMon(ds){var q=ds.split('-').map(Number),d=new Date(Date.UTC(q[0],q[
 /* Area Scores watch links (Nathan 12/18): scheduled and live games link their time/Live tag to the stream (area.json "u", else the data/replays.json event, else the home team's stream page from data/streams.json, then the visitor's). Today's finals link to the replay when one is known. Only the home team's page is used as a fallback (both teams at neutral sites), since visitors rarely stream road games. */
 function arWatch(g,ds,fin){if(ds<ctToday())return '';var u=safeUrl(g.u||'');if(u)return u;if(typeof rpUrl!=='function')return '';var a=g.a,b=g.b;if(g.home&&g.home===g.a){a=g.b;b=g.a;}var r=rpUrl(b,{d:ds,opp:a,ha:'H',s:1});if(r||fin||typeof smGet!=='function')return r||'';var c=g.neutral?[b,a]:[b];for(var j=0;j<c.length;j++){var L=smGet(c[j]);L=L&&[].concat(L)[0];var u2=L&&safeUrl(L.u);if(u2)return u2;}return '';}
 function arTag(h,u,play){return u?'<a class="rp-link" href="'+esc(u)+'" target="_blank" rel="noopener" title="Watch" onclick="event.stopPropagation()">'+(play?'&#9654;&#xFE0E; ':'')+h+'</a>':h;}
+/* Area Scores records (Nathan 12/25: "put the teams record on area scores and update it when they win or lose"). Worked out here, so score runs have nothing extra to fill in: the game log behind the team's card, plus any final in area.json that the log does not have yet. A final already in the log (same date and same score or opponent) is not counted twice. P = its Postseason entry when it has no regular card. */
+var AR_PT={};
+function arRec(t,P,days){if(isBch(t))return recOf(t);var L=null,me=rtKey(t),w=0,l=0,cn=typeof coName==='function'?coName:function(x){return x;};
+  if(P){var X=PTA[P.r.c];if(!X){if(!AR_PT[P.r.c]){AR_PT[P.r.c]=1;ptLoad(P.r.c,function(){if(TAB==='area'&&!document.querySelector('.ovl'))render();});}return '';}L=(X.teams[P.r.n]||{}).g;}
+  else L=(rtFind(t)||{}).games;
+  if(!L||!L.length)return '';
+  function has(v){return v!=null&&v!=='';}
+  function add(a,b){if(n(a)>n(b))w++;else if(n(a)<n(b))l++;}
+  var F=L.filter(function(x){return has(x.s)&&has(x.os);});F.forEach(function(x){add(x.s,x.os);});
+  (days||[]).forEach(function(d){(d.games||[]).forEach(function(g){if(g.live||!has(g.as)||!has(g.bs))return;var A=rtKey(g.a)===me;if(!A&&rtKey(g.b)!==me)return;
+    var s=A?g.as:g.bs,o=A?g.bs:g.as,op=rtCan(cn(A?g.b:g.a));
+    if(!F.some(function(x){return x.d===d.date&&((n(x.s)===n(s)&&n(x.os)===n(o))||rtCan(cn(x.opp))===op);}))add(s,o);});});
+  return w+l?w+'-'+l:'';}
 function viewArea(){
   var A=AR||{days:FK.days||[],upcoming:FK.upcoming,updated:FK.updated,src:FK.src},cn=typeof coName==='function'?coName:function(x){return x;};
   var today=ctToday(),ws=weekMon(today),q=ws.split('-').map(Number),R={},SC={};
@@ -1664,7 +1678,8 @@ function viewArea(){
   function pk(a,b){return [slug(cn(a)),slug(cn(b))].sort().join('|');}
   function lg(t,at){return (String(shortN(t)).length+(at?3:0))>13?' class="lng"':'';}
   function arL(t,inner,o){var D=isBch(o)?null:rtFind(o,1),Q=D||!o?null:psName(o),ov=isBch(t)?undefined:psOv(D?D.url:Q&&Q.r.u,t),P=ov!==undefined?ov:isBch(t)||rtFind(t,1)?null:psName(t);
-    return (P?'<button class="plink" data-psteam="'+esc(P.r.n)+'">'+inner+'</button>':ov!==0&&(isBch(t)||rtFind(t))?'<button class="plink" data-rvcteam="'+esc(t)+'">'+inner+'</button>':inner)+nrTag0(t,ov);}
+    return (P?'<button class="plink" data-psteam="'+esc(P.r.n)+'">'+inner+'</button>':ov!==0&&(isBch(t)||rtFind(t))?'<button class="plink" data-rvcteam="'+esc(t)+'">'+inner+'</button>':inner)+nrTag0(t,ov)+arR(t,P,ov);}
+  function arR(t,P,ov){var r=ov===0?'':arRec(t,P,A.days);return r?'<span class="sb-rec" title="Season record">'+esc(r.replace('-','–'))+'</span>':'';}
   function arLogo(t){var k=slug(t),P=LOGOS[ALIAS[k]||k]?null:psName(t);return P&&P.r.lg?psLogo(P.r,'sm'):logo(t,'sm');}
   var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Area teams plus Beecher opponents · Scores update a few times per night · Resets every Monday morning</p></div>',any=0,TB=[],PB=[],FB=[];
   for(var i=0;i<6;i++){var dt=new Date(Date.UTC(q[0],q[1]-1,q[2]+i)),ds=dt.toISOString().slice(0,10),res=R[ds]||[],done={};
@@ -1681,7 +1696,7 @@ function viewArea(){
     if(ds===today)TB.push(blk);else if(ds<today)PB.unshift(blk);else FB.push(blk);}
   h+=TB.join('')+PB.join('')+(FB.length?'<div class="sechead" style="margin-top:10px"><h2 style="font-size:22px">Coming up this week</h2></div>'+FB.join(''):'');
   if(!any)h+='<div class="panel empty"><b>No area games yet this week</b><p class="note">Scores post after games each night.</p></div>';
-  h+='<p class="note" style="margin-top:6px;font-size:12.5px">Scores and schedules from '+esc(A.src||'MaxPreps')+(A.updated?' as of '+esc(fmtUpd(A.updated)):'')+'. Home team listed second (vs = neutral site), winner in yellow. Tap an underlined team for its card.</p>';
+  h+='<p class="note" style="margin-top:6px;font-size:12.5px">Scores and schedules from '+esc(A.src||'MaxPreps')+(A.updated?' as of '+esc(fmtUpd(A.updated)):'')+'. Home team listed second (vs = neutral site), winner in yellow. Records are each team’s current season record. Tap an underlined team for its card.</p>';
   return h+'</div></div>';
 }
 function viewAreaOld(){
