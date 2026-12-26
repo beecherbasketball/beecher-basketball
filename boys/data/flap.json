@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T09:41:56-06:00",
+ "updated": "2026-12-26T10:01:36-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -16,11 +16,11 @@
     },
     {
      "a": "Somonauk",
-     "as": 34,
+     "as": 42,
      "b": "Reed-Custer",
-     "bs": 33,
+     "bs": 42,
      "live": true,
-     "clock": "Halftime"
+     "clock": "Q3 3:12"
     }
    ]
   }
