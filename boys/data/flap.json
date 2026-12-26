@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T16:22:24-06:00",
+ "updated": "2026-12-26T16:38:52-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -56,19 +56,19 @@
     },
     {
      "a": "Reed-Custer",
-     "as": 35,
+     "as": 51,
      "b": "Gardner-South Wilmington",
-     "bs": 51,
+     "bs": 57,
      "live": true,
-     "clock": "Q4 6:04"
+     "clock": "Q4 0:15"
     },
     {
-     "a": "Somonauk",
-     "as": 42,
-     "b": "Seneca",
-     "bs": 26,
+     "a": "Seneca",
+     "as": 55,
+     "b": "Somonauk",
+     "bs": 33,
      "live": true,
-     "clock": "Q3"
+     "clock": "Q4 6:10"
     }
    ]
   }
