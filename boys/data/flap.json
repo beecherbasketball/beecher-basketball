@@ -1,26 +1,26 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T09:32:45-06:00",
+ "updated": "2026-12-26T09:41:56-06:00",
  "days": [
   {
    "date": "2026-12-26",
    "games": [
     {
      "a": "Christ the King",
-     "as": 24,
+     "as": 46,
      "b": "Grant Park",
-     "bs": 0,
+     "bs": 3,
      "live": true,
      "clock": "Q2"
     },
     {
      "a": "Somonauk",
-     "as": 30,
+     "as": 34,
      "b": "Reed-Custer",
-     "bs": 29,
+     "bs": 33,
      "live": true,
-     "clock": "Q2 3:04"
+     "clock": "Halftime"
     }
    ]
   }
