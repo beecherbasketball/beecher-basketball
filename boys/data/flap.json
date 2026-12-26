@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T10:51:13-06:00",
+ "updated": "2026-12-26T11:02:02-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -20,19 +20,27 @@
     },
     {
      "a": "Flanagan-Cornell",
-     "as": 24,
+     "as": 40,
      "b": "Dwight",
-     "bs": 9,
+     "bs": 30,
      "live": true,
-     "clock": "End Q1"
+     "clock": "Halftime"
     },
     {
      "a": "Delavan",
      "as": 25,
      "b": "Prairie Central",
-     "bs": 11,
+     "bs": 22,
      "live": true,
-     "clock": "1st half"
+     "clock": "Q3"
+    },
+    {
+     "a": "Gardner-South Wilmington",
+     "as": 6,
+     "b": "Seneca",
+     "bs": 6,
+     "live": true,
+     "clock": "Q1 2:31"
     }
    ]
   }
@@ -45,11 +53,6 @@
     "b": "Lisle",
     "time": "9:00 AM",
     "neutral": true
-   },
-   {
-    "a": "Gardner-South Wilmington",
-    "b": "Seneca",
-    "time": "10:30 AM"
    },
    {
     "a": "Indian Creek",
