@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T12:46:53-06:00",
+ "updated": "2026-12-26T13:06:55-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -34,13 +34,21 @@
      "a": "Gardner-South Wilmington",
      "as": 61,
      "b": "Seneca",
-     "bs": 55
+     "bs": 58
     },
     {
      "a": "Coal City",
-     "as": 24,
+     "as": 37,
      "b": "Marquette",
-     "bs": 23,
+     "bs": 34,
+     "live": true,
+     "clock": "End Q3"
+    },
+    {
+     "a": "Indian Creek",
+     "as": 29,
+     "b": "Wilmington",
+     "bs": 11,
      "live": true,
      "clock": "Halftime"
     }
@@ -55,13 +63,6 @@
     "b": "Lisle",
     "time": "9:00 AM",
     "neutral": true
-   },
-   {
-    "a": "Indian Creek",
-    "b": "Wilmington",
-    "time": "12:00 PM",
-    "neutral": true,
-    "u": "https://www.youtube.com/watch?v=c8_fttwGz04"
    },
    {
     "a": "St. Anne",
