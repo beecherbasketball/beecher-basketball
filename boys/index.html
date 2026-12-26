@@ -1675,7 +1675,7 @@ function arRec(t,P,days){if(isBch(t))return recOf(t);var L=null,me=rtKey(t),w=0,
   return w+l?w+'-'+l:'';}
 function viewArea(){
   var A=AR||{days:FK.days||[],upcoming:FK.upcoming,updated:FK.updated,src:FK.src},cn=typeof coName==='function'?coName:function(x){return x;};
-  var today=ctToday(),ws=weekMon(today),q=ws.split('-').map(Number),R={},SC={};
+  var today=ctToday(),ws=weekMon(today),early=!!(A.week&&A.week>ws);if(early)ws=A.week;var q=ws.split('-').map(Number),R={},SC={};
   (A.days||[]).forEach(function(d){R[d.date]=(R[d.date]||[]).concat(d.games||[]);});
   (A.sched||[]).forEach(function(d){SC[d.date]=(SC[d.date]||[]).concat(d.games||[]);});
   if(A.upcoming&&A.upcoming.date&&!SC[A.upcoming.date])SC[A.upcoming.date]=A.upcoming.games||[];
@@ -1685,7 +1685,7 @@ function viewArea(){
     return (P?'<button class="plink" data-psteam="'+esc(P.r.n)+'">'+inner+'</button>':ov!==0&&(isBch(t)||rtFind(t))?'<button class="plink" data-rvcteam="'+esc(t)+'">'+inner+'</button>':inner)+nrTag0(t,ov)+arR(t,P,ov);}
   function arR(t,P,ov){var r=ov===0?'':arRec(t,P,A.days);return r?'<span class="sb-rec" title="Season record">'+esc(r.replace('-','–'))+'</span>':'';}
   function arLogo(t){var k=slug(t),P=LOGOS[ALIAS[k]||k]?null:psName(t);return P&&P.r.lg?psLogo(P.r,'sm'):logo(t,'sm');}
-  var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Area teams plus Beecher opponents · Resets every Monday morning</p></div>',any=0,TB=[],PB=[],FB=[];
+  var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Area teams plus Beecher opponents · '+(early?'Next week, posted early':'Resets every Monday morning')+'</p></div>',any=0,TB=[],PB=[],FB=[];
   for(var i=0;i<6;i++){var dt=new Date(Date.UTC(q[0],q[1]-1,q[2]+i)),ds=dt.toISOString().slice(0,10),res=R[ds]||[],done={};
     res.forEach(function(g){done[pk(g.a,g.b)]=1;});
     var sc=(SC[ds]||[]).filter(function(g){return g.a&&g.b&&!/^tba$/i.test(g.a)&&!/^tba$/i.test(g.b)&&!done[pk(g.a,g.b)];});
