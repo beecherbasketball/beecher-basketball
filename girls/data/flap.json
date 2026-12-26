@@ -1,11 +1,20 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T13:33:00-06:00",
+ "updated": "2026-12-26T15:59:00-06:00",
  "days": [
   {
    "date": "2026-12-26",
    "games": [
+    {
+     "a": "Beecher Boys",
+     "as": 27,
+     "b": "Fulton",
+     "bs": 24,
+     "xb": true,
+     "live": true,
+     "clock": "Half"
+    },
     {
      "a": "Orion",
      "as": 65,
@@ -25,15 +34,7 @@
  ],
  "upcoming": {
   "date": "2026-12-26",
-  "games": [
-   {
-    "a": "Beecher Boys",
-    "b": "Fulton",
-    "time": "3:30 PM",
-    "neutral": true,
-    "xb": true
-   }
-  ]
+  "games": []
  },
  "fill": {
   "from": "2026-12-23",
