@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T09:22:11-06:00",
+ "updated": "2026-12-26T09:32:45-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -13,6 +13,14 @@
      "bs": 0,
      "live": true,
      "clock": "Q2"
+    },
+    {
+     "a": "Somonauk",
+     "as": 30,
+     "b": "Reed-Custer",
+     "bs": 29,
+     "live": true,
+     "clock": "Q2 3:04"
     }
    ]
   }
@@ -23,12 +31,6 @@
    {
     "a": "Willowbrook",
     "b": "Lisle",
-    "time": "9:00 AM",
-    "neutral": true
-   },
-   {
-    "a": "Somonauk",
-    "b": "Reed-Custer",
     "time": "9:00 AM",
     "neutral": true
    },
