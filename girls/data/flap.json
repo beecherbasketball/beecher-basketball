@@ -1,1 +1,73 @@
-{"label":"Flapjacks Out of Town Scoreboard","src":"MaxPreps","updated":"2026-12-26T13:26:00-06:00","days":[{"date":"2026-12-26","games":[{"a":"Beecher Boys","as":34,"b":"Orion","bs":65,"xb":true,"live":true,"clock":"Q4 1:18"}]}],"upcoming":{"date":"2026-12-26","games":[{"a":"Astoria/VIT","b":"Dwight","time":"11:00 AM","neutral":true},{"a":"Beecher Boys","b":"Fulton","time":"3:30 PM","neutral":true,"xb":true}]},"fill":{"from":"2026-12-23","to":"2026-12-25","show":["rvc","leaders"]},"ahead":{"from":"2026-12-25","date":"2026-12-26","games":[{"a":"Astoria/VIT","b":"Dwight","time":"11:00 AM","neutral":true},{"a":"Beecher Boys","b":"Orion","time":"12:30 PM","neutral":true,"xb":true},{"a":"Beecher Boys","b":"Fulton","time":"3:30 PM","neutral":true,"xb":true}]}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-26T13:27:12-06:00",
+ "days": [
+  {
+   "date": "2026-12-26",
+   "games": [
+    {
+     "a": "Beecher Boys",
+     "as": 34,
+     "b": "Orion",
+     "bs": 65,
+     "xb": true,
+     "live": true,
+     "clock": "Q4 1:18"
+    },
+    {
+     "a": "Dwight",
+     "as": 62,
+     "b": "Astoria/VIT",
+     "bs": 30
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "date": "2026-12-26",
+  "games": [
+   {
+    "a": "Beecher Boys",
+    "b": "Fulton",
+    "time": "3:30 PM",
+    "neutral": true,
+    "xb": true
+   }
+  ]
+ },
+ "fill": {
+  "from": "2026-12-23",
+  "to": "2026-12-25",
+  "show": [
+   "rvc",
+   "leaders"
+  ]
+ },
+ "ahead": {
+  "from": "2026-12-25",
+  "date": "2026-12-26",
+  "games": [
+   {
+    "a": "Astoria/VIT",
+    "b": "Dwight",
+    "time": "11:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Orion",
+    "time": "12:30 PM",
+    "neutral": true,
+    "xb": true
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Fulton",
+    "time": "3:30 PM",
+    "neutral": true,
+    "xb": true
+   }
+  ]
+ }
+}

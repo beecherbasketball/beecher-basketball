@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T13:06:55-06:00",
+ "updated": "2026-12-26T13:26:46-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -38,19 +38,19 @@
     },
     {
      "a": "Coal City",
-     "as": 37,
+     "as": 47,
      "b": "Marquette",
-     "bs": 34,
+     "bs": 47,
      "live": true,
-     "clock": "End Q3"
+     "clock": "Q4 1:23"
     },
     {
      "a": "Indian Creek",
-     "as": 29,
+     "as": 43,
      "b": "Wilmington",
-     "bs": 11,
+     "bs": 18,
      "live": true,
-     "clock": "Halftime"
+     "clock": "Q3 2:22"
     }
    ]
   }
