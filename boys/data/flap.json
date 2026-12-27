@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T19:50:33-06:00",
+ "updated": "2026-12-26T20:06:36-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -99,11 +99,11 @@
     },
     {
      "a": "Peotone",
-     "as": 36,
+     "as": 58,
      "b": "Momence",
-     "bs": 14,
+     "bs": 36,
      "live": true,
-     "clock": "Q3"
+     "clock": "Q4"
     }
    ]
   }
