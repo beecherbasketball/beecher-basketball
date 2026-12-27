@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T18:04:03-06:00",
+ "updated": "2026-12-26T18:12:57-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -68,11 +68,11 @@
     },
     {
      "a": "Dwight",
-     "as": 60,
+     "as": 71,
      "b": "Serena",
-     "bs": 51,
+     "bs": 54,
      "live": true,
-     "clock": "Q4 5:09"
+     "clock": "Q4 0:39"
     },
     {
      "a": "IC Catholic Prep",
