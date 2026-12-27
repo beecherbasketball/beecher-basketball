@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T18:14:27-06:00",
+ "updated": "2026-12-26T19:06:29-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -90,6 +90,14 @@
      "b": "Lisle",
      "bs": 57,
      "ot": true
+    },
+    {
+     "a": "Princeton",
+     "as": 27,
+     "b": "Wilmington",
+     "bs": 24,
+     "live": true,
+     "clock": "Q3"
     }
    ]
   }
@@ -103,13 +111,6 @@
     "time": "6:00 PM",
     "neutral": true,
     "u": "https://fan.hudl.com/usa/il/kankakee/organization/4145/kankakee-high-school/watch?b=QnJvYWRjYXN0NTE3NTM4MA=="
-   },
-   {
-    "a": "Princeton",
-    "b": "Wilmington",
-    "time": "6:00 PM",
-    "neutral": true,
-    "u": "https://www.youtube.com/@IrishLive/streams"
    },
    {
     "a": "Gibson City-Melvin-Sibley",
