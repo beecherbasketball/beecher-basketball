@@ -1657,7 +1657,7 @@ function viewArea(){
   function arR(t,P,ov){var r=ov===0?'':arRec(t,P,A.days);return r?'<span class="sb-rec" title="Season record">'+esc(r.replace('-','–'))+'</span>':'';}
   function arLogo(t){var k=slug(t),P=LOGOS[ALIAS[k]||k]?null:psName(t);return P&&P.r.lg?psLogo(P.r,'sm'):logo(t,'sm');}
   var h='<div class="stack"><div><div class="sechead"><h2>Area Scores</h2><p class="note">Week of '+MON[q[1]-1]+' '+q[2]+' · Area teams plus Beecher opponents · '+(early?'Next week, posted early':'Resets every Monday morning')+'</p></div>',any=0,TB=[],PB=[],FB=[];
-  for(var i=0;i<6;i++){var dt=new Date(Date.UTC(q[0],q[1]-1,q[2]+i)),ds=dt.toISOString().slice(0,10),res=R[ds]||[],done={};
+  for(var i=0;i<7;i++){var dt=new Date(Date.UTC(q[0],q[1]-1,q[2]+i)),ds=dt.toISOString().slice(0,10),res=R[ds]||[],done={};
     res.forEach(function(g){done[pk(g.a,g.b)]=1;});
     var sc=(SC[ds]||[]).filter(function(g){return g.a&&g.b&&!/^tba$/i.test(g.a)&&!/^tba$/i.test(g.b)&&!done[pk(g.a,g.b)];});
     if(ds<today)sc=[];
@@ -1666,7 +1666,7 @@ function viewArea(){
       return '<div class="sb"><span class="sb-w'+(live||n(X[1])<n(Y[1])?'':' sb-win')+'">'+arLogo(X[0])+'<b'+lg(X[0],hm===X[0])+'>'+(hm===X[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(X[0],esc(shortN(X[0])),Y[0])+'</b><b class="num">'+esc(X[1]==null?'–':X[1])+'</b></span><span class="sb-w'+(!live&&n(Y[1])>n(X[1])?' sb-win':'')+'">'+arLogo(Y[0])+'<b'+lg(Y[0],hm===Y[0])+'>'+(hm===Y[0]?'<span class="sb-at">'+(g.neutral?'vs':'at')+' </span>':'')+arL(Y[0],esc(shortN(Y[0])),X[0])+'</b><b class="num">'+esc(Y[1]==null?'–':Y[1])+'</b></span>'+
         '<span class="sb-m"><span class="sb-tag'+(live?' rvc':'')+'">'+arTag(live?(g.clock?esc(g.clock):'Live'):g.ot?'Final/OT':'Final',arWatch(g,ds,!live),live)+'</span></span></div>';})
       .concat(sc.map(function(g){var a=cn(g.a),b=cn(g.b);
-      return '<div class="sb"><span class="sb-w">'+arLogo(a)+'<span'+lg(a,0)+'>'+arL(a,esc(shortN(a)),b)+'</span></span><span class="sb-w">'+arLogo(b)+'<span'+lg(b,1)+'>at '+arL(b,esc(shortN(b)),a)+'</span></span><span class="sb-m"><span class="sb-tag">'+arTag(esc(g.time||'TBA'),arWatch(g,ds,0),1)+'</span></span></div>';}));
+      return '<div class="sb"><span class="sb-w">'+arLogo(a)+'<span'+lg(a,0)+'>'+arL(a,esc(shortN(a)),b)+'</span></span><span class="sb-w">'+arLogo(b)+'<span'+lg(b,1)+'>'+(g.neutral?'vs ':'at ')+arL(b,esc(shortN(b)),a)+'</span></span><span class="sb-m"><span class="sb-tag">'+arTag(esc(g.time||'TBA'),arWatch(g,ds,0),1)+'</span></span></div>';}));
     var blk='<div class="month"><div class="month-h"><b style="font-size:17px">'+(ds===today?'Today · ':'')+DOW[dt.getUTCDay()]+', '+MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+'</b><span>'+(function(){var f=res.filter(function(g){return !g.live;}).length,l=res.length-f;return (f?f+' final'+(f>1?'s':''):'')+(f&&l?' · ':'')+(l?l+' live':'');})()+(res.length&&sc.length?' · ':'')+(sc.length?sc.length+' scheduled':'')+'</span></div>'+(res.some(function(g){return g.live;})?'<div style="font-size:12px;opacity:.7;margin:0 0 6px 2px">Live scores update a few times per hour.</div>':'')+'<div class="panel sbgrid">'+cards.join('')+'</div></div>';
     if(ds===today)TB.push(blk);else if(ds<today)PB.unshift(blk);else FB.push(blk);}
   h+=TB.join('')+PB.join('')+(FB.length?'<div class="sechead" style="margin-top:10px"><h2 style="font-size:22px">Coming up this week</h2></div>'+FB.join(''):'');
