@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T20:26:13-06:00",
+ "updated": "2026-12-26T20:45:53-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -105,11 +105,11 @@
     },
     {
      "a": "Gibson City-Melvin-Sibley",
-     "as": 26,
+     "as": 41,
      "b": "Coal City",
-     "bs": 22,
+     "bs": 33,
      "live": true,
-     "clock": "Q2 2:25"
+     "clock": "Q3 4:31"
     },
     {
      "a": "Orion",
