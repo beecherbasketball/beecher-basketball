@@ -1,18 +1,16 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-27T14:01:17-06:00",
+ "updated": "2026-12-27T15:00:50-06:00",
  "days": [
   {
    "date": "2026-12-27",
    "games": [
     {
      "a": "Clifton Central",
-     "as": 26,
+     "as": 85,
      "b": "Grant Park",
-     "bs": 6,
-     "live": true,
-     "clock": "End Q1"
+     "bs": 20
     }
    ]
   }
