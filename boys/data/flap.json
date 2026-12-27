@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T19:16:03-06:00",
+ "updated": "2026-12-26T19:36:13-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -93,19 +93,19 @@
     },
     {
      "a": "Princeton",
-     "as": 36,
+     "as": 53,
      "b": "Wilmington",
-     "bs": 34,
+     "bs": 52,
      "live": true,
-     "clock": "Q3 2:56"
+     "clock": "Q4 1:21"
     },
     {
      "a": "Peotone",
-     "as": 20,
+     "as": 34,
      "b": "Momence",
-     "bs": 6,
+     "bs": 14,
      "live": true,
-     "clock": "Q2"
+     "clock": "Halftime"
     }
    ]
   }
