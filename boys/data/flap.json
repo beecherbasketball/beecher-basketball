@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-27T15:00:50-06:00",
+ "updated": "2026-12-27T15:38:34-06:00",
  "days": [
   {
    "date": "2026-12-27",
@@ -11,6 +11,12 @@
      "as": 85,
      "b": "Grant Park",
      "bs": 20
+    },
+    {
+     "a": "Corliss",
+     "as": 51,
+     "b": "Peotone",
+     "bs": 34
     }
    ]
   }
@@ -18,12 +24,6 @@
  "upcoming": {
   "date": "2026-12-27",
   "games": [
-   {
-    "a": "Peotone",
-    "b": "Corliss",
-    "time": "2:00 PM",
-    "neutral": true
-   },
    {
     "a": "St. Anne",
     "b": "Momence",
