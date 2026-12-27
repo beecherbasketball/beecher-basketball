@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T21:16:47-06:00",
+ "updated": "2026-12-27T06:08:00-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -114,6 +114,12 @@
      "as": 63,
      "b": "Fulton",
      "bs": 27
+    },
+    {
+     "a": "Morris",
+     "as": 56,
+     "b": "Streator",
+     "bs": 51
     }
    ]
   }
