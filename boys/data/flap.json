@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-27T15:38:34-06:00",
+ "updated": "2026-12-27T16:31:03-06:00",
  "days": [
   {
    "date": "2026-12-27",
@@ -17,6 +17,14 @@
      "as": 51,
      "b": "Peotone",
      "bs": 34
+    },
+    {
+     "a": "St. Anne",
+     "as": 8,
+     "b": "Momence",
+     "bs": 5,
+     "live": true,
+     "clock": "Q2"
     }
    ]
   }
@@ -24,12 +32,6 @@
  "upcoming": {
   "date": "2026-12-27",
   "games": [
-   {
-    "a": "St. Anne",
-    "b": "Momence",
-    "time": "4:00 PM",
-    "neutral": true
-   },
    {
     "a": "Manteno",
     "b": "Christ the King",
