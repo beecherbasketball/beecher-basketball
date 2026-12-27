@@ -1,36 +1,8 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-27T09:10:00-06:00",
- "days": [
-  {
-   "date": "2026-12-26",
-   "games": [
-    {
-     "a": "Beecher Boys",
-     "as": 55,
-     "b": "Fulton",
-     "bs": 46,
-     "xb": true,
-     "ot": false
-    },
-    {
-     "a": "Orion",
-     "as": 65,
-     "b": "Beecher Boys",
-     "bs": 36,
-     "xb": true,
-     "ot": false
-    },
-    {
-     "a": "Dwight",
-     "as": 62,
-     "b": "Astoria/VIT",
-     "bs": 30
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-27T13:00:00-06:00",
+ "days": [],
  "upcoming": {
   "date": "2026-12-27",
   "games": []
