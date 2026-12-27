@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-26T20:06:36-06:00",
+ "updated": "2026-12-26T20:07:52-06:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -104,21 +104,21 @@
      "bs": 36,
      "live": true,
      "clock": "Q4"
+    },
+    {
+     "a": "Gibson City-Melvin-Sibley",
+     "as": 8,
+     "b": "Coal City",
+     "bs": 6,
+     "live": true,
+     "clock": "Q1 4:44"
     }
    ]
   }
  ],
  "upcoming": {
   "date": "2026-12-26",
-  "games": [
-   {
-    "a": "Gibson City-Melvin-Sibley",
-    "b": "Coal City",
-    "time": "7:30 PM",
-    "neutral": true,
-    "u": "https://www.youtube.com/@IrishLive/streams"
-   }
-  ]
+  "games": []
  },
  "fill": {
   "from": "2026-12-23",
