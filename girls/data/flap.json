@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T17:06:54-06:00",
+ "updated": "2026-12-28T17:32:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -18,6 +18,20 @@
      "as": 58,
      "b": "Kankakee",
      "bs": 36
+    },
+    {
+     "a": "Peotone",
+     "as": 53,
+     "b": "Richards",
+     "bs": 29,
+     "ot": false
+    },
+    {
+     "a": "Warren Township",
+     "as": 60,
+     "b": "Andrew",
+     "bs": 49,
+     "ot": false
     }
    ]
   }
@@ -42,18 +56,6 @@
     "b": "Bradley-Bourbonnais",
     "time": "1:00 PM",
     "neutral": true
-   },
-   {
-    "a": "Peotone",
-    "b": "Richards",
-    "time": "2:30 PM",
-    "home": "Peotone"
-   },
-   {
-    "a": "Andrew",
-    "b": "Warren Township",
-    "time": "3:00 PM",
-    "home": "Warren Township"
    },
    {
     "a": "Prairie Central",
