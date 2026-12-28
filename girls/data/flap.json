@@ -1,8 +1,21 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T06:05:00-06:00",
- "days": [],
+ "updated": "2026-12-28T13:39:00-06:00",
+ "days": [
+  {
+   "date": "2026-12-28",
+   "games": [
+    {
+     "a": "Joliet Catholic",
+     "as": 60,
+     "b": "Manteno",
+     "bs": 30,
+     "ot": false
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-28",
   "games": [
@@ -17,13 +30,6 @@
     "b": "Crete-Monee",
     "time": "9:00 AM",
     "home": "Crete-Monee"
-   },
-   {
-    "a": "Manteno",
-    "b": "Joliet Catholic",
-    "time": "11:30 AM",
-    "home": "Joliet Catholic",
-    "neutral": true
    },
    {
     "a": "Reavis",
