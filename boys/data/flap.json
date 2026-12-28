@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T16:54:18-06:00",
+ "updated": "2026-12-28T16:54:57-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -53,6 +53,14 @@
      "bs": 25,
      "live": true,
      "clock": "2nd 0:09"
+    },
+    {
+     "a": "Clifton Central",
+     "as": 30,
+     "b": "St. Anne",
+     "bs": 18,
+     "live": true,
+     "clock": "Half"
     }
    ]
   },
@@ -89,12 +97,6 @@
  "upcoming": {
   "date": "2026-12-28",
   "games": [
-   {
-    "a": "Clifton Central",
-    "b": "St. Anne",
-    "time": "4:00 PM",
-    "neutral": true
-   },
    {
     "a": "Hall",
     "b": "Gardner-South Wilmington",
