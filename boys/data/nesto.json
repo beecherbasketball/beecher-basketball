@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:25:00-06:00",
+ "updated": "2026-12-28T09:20:00-06:00",
  "src": "Nesto Hoops (x.com/NestoHoops)",
  "week": "2026-12-21",
  "ranks": {
@@ -203,106 +203,6 @@
    "r": 25,
    "c": "3A"
   },
-  "Evanston": {
-   "r": 1,
-   "c": "4A"
-  },
-  "Lyons": {
-   "r": 2,
-   "c": "4A"
-  },
-  "Lockport": {
-   "r": 3,
-   "c": "4A"
-  },
-  "St. Laurence": {
-   "r": 4,
-   "c": "4A"
-  },
-  "Benet Academy": {
-   "r": 5,
-   "c": "4A"
-  },
-  "Glenbrook North": {
-   "r": 6,
-   "c": "4A"
-  },
-  "Bolingbrook": {
-   "r": 7,
-   "c": "4A"
-  },
-  "St. Ignatius": {
-   "r": 8,
-   "c": "4A"
-  },
-  "DePaul College Prep": {
-   "r": 9,
-   "c": "4A"
-  },
-  "Neuqua Valley": {
-   "r": 10,
-   "c": "4A"
-  },
-  "Oswego": {
-   "r": 11,
-   "c": "4A"
-  },
-  "Curie": {
-   "r": 12,
-   "c": "4A"
-  },
-  "Marist": {
-   "r": 13,
-   "c": "4A"
-  },
-  "Edwardsville": {
-   "r": 14,
-   "c": "4A"
-  },
-  "Rich Township": {
-   "r": 15,
-   "c": "4A"
-  },
-  "Burlington Central": {
-   "r": 16,
-   "c": "4A"
-  },
-  "St. Patrick": {
-   "r": 17,
-   "c": "4A"
-  },
-  "Belleville West": {
-   "r": 18,
-   "c": "4A"
-  },
-  "York": {
-   "r": 19,
-   "c": "4A"
-  },
-  "Buffalo Grove": {
-   "r": 20,
-   "c": "4A"
-  },
-  "Homewood-Flossmoor": {
-   "r": 21,
-   "c": "4A"
-  },
-  "Kenwood": {
-   "r": 22,
-   "c": "4A"
-  },
-  "Loyola": {
-   "r": 23,
-   "c": "4A"
-  },
-  "New Trier": {
-   "r": 24,
-   "c": "4A"
-  },
-  "Mt. Carmel": {
-   "r": 25,
-   "c": "4A"
-  },
   "Chicago Marshall": {
    "r": 1,
    "c": "1A"
@@ -402,6 +302,106 @@
   "New Berlin": {
    "r": 25,
    "c": "1A"
+  },
+  "Evanston": {
+   "r": 1,
+   "c": "4A"
+  },
+  "Lyons": {
+   "r": 2,
+   "c": "4A"
+  },
+  "Lockport": {
+   "r": 3,
+   "c": "4A"
+  },
+  "St. Laurence": {
+   "r": 4,
+   "c": "4A"
+  },
+  "Benet Academy": {
+   "r": 5,
+   "c": "4A"
+  },
+  "Glenbrook North": {
+   "r": 6,
+   "c": "4A"
+  },
+  "Bolingbrook": {
+   "r": 7,
+   "c": "4A"
+  },
+  "St. Ignatius": {
+   "r": 8,
+   "c": "4A"
+  },
+  "DePaul College Prep": {
+   "r": 9,
+   "c": "4A"
+  },
+  "Neuqua Valley": {
+   "r": 10,
+   "c": "4A"
+  },
+  "Oswego": {
+   "r": 11,
+   "c": "4A"
+  },
+  "Curie": {
+   "r": 12,
+   "c": "4A"
+  },
+  "Marist": {
+   "r": 13,
+   "c": "4A"
+  },
+  "Edwardsville": {
+   "r": 14,
+   "c": "4A"
+  },
+  "Rich Township": {
+   "r": 15,
+   "c": "4A"
+  },
+  "St. Patrick": {
+   "r": 16,
+   "c": "4A"
+  },
+  "Lincoln-Way East": {
+   "r": 17,
+   "c": "4A"
+  },
+  "York": {
+   "r": 18,
+   "c": "4A"
+  },
+  "Belleville West": {
+   "r": 19,
+   "c": "4A"
+  },
+  "Loyola": {
+   "r": 20,
+   "c": "4A"
+  },
+  "Homewood-Flossmoor": {
+   "r": 21,
+   "c": "4A"
+  },
+  "New Trier": {
+   "r": 22,
+   "c": "4A"
+  },
+  "Mt. Carmel": {
+   "r": 23,
+   "c": "4A"
+  },
+  "Glenbrook South": {
+   "r": 24,
+   "c": "4A"
+  },
+  "Brother Rice": {
+   "r": 25,
+   "c": "4A"
   }
  }
 }
