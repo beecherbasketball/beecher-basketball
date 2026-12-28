@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T11:58:00-06:00",
+ "updated": "2026-12-28T12:03:51-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -12,6 +12,12 @@
      "b": "Wilmington",
      "bs": 34,
      "ot": false
+    },
+    {
+     "a": "Prairie Central",
+     "as": 58,
+     "b": "Seymour",
+     "bs": 50
     }
    ]
   },
