@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T16:54:57-06:00",
+ "updated": "2026-12-28T17:00:08-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -48,11 +48,11 @@
     },
     {
      "a": "Fulton",
-     "as": 14,
+     "as": 28,
      "b": "Knoxville",
-     "bs": 25,
+     "bs": 31,
      "live": true,
-     "clock": "2nd 0:09"
+     "clock": "4th 6:16"
     },
     {
      "a": "Clifton Central",
