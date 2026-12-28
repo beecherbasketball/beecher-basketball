@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T13:39:00-06:00",
+ "updated": "2026-12-28T17:06:54-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -12,6 +12,12 @@
      "b": "Manteno",
      "bs": 30,
      "ot": false
+    },
+    {
+     "a": "Evanston",
+     "as": 58,
+     "b": "Kankakee",
+     "bs": 36
     }
    ]
   }
@@ -48,12 +54,6 @@
     "b": "Warren Township",
     "time": "3:00 PM",
     "home": "Warren Township"
-   },
-   {
-    "a": "Kankakee",
-    "b": "Evanston",
-    "time": "3:00 PM",
-    "home": "Evanston"
    },
    {
     "a": "Prairie Central",
