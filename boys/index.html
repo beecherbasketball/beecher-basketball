@@ -173,9 +173,8 @@ button,input,select{font:inherit;color:inherit}
 .sx-tree{margin-top:16px;font-size:13px}.sx-hd{display:grid;grid-template-columns:repeat(5,196px);gap:24px;justify-content:end;margin-bottom:10px}.sx-hd span{font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .sx-n{display:flex;align-items:center;justify-content:flex-end;position:relative}.sx-k{display:flex;flex-direction:column}.sx-k>.sx-n{padding:5px 24px 5px 0}.sx-k>.sx-n::before{content:"";position:absolute;right:12px;width:12px;top:50%;height:2px;margin-top:-1px;background:var(--orange)}.sx-k>.sx-n::after{content:"";position:absolute;right:11px;width:2px;background:var(--orange)}.sx-k>.sx-n:first-child::after{top:50%;bottom:0}.sx-k>.sx-n:last-child::after{top:0;bottom:50%}.sx-k>.sx-n:only-child::after{display:none}
 .sx-c{position:relative;width:196px;flex:none}.sx-c.in::before{content:"";position:absolute;left:-12px;width:12px;top:50%;height:2px;margin-top:-1px;background:var(--orange)}.sx-lab{position:absolute;left:0;right:0;bottom:100%;padding-bottom:5px;font-family:var(--label);font-weight:700;font-size:13px;line-height:1.15;color:var(--orange-ink)}.sx-tree .br-t,.sx-tree button.br-t{min-height:38px;font-size:13px}
-.sx-m .br-t .sx-nm{flex:1;min-width:0;overflow-wrap:anywhere}.sx-m .br-t .sx-pc{flex:none;font-family:var(--label);font-weight:700;font-size:16px;line-height:1;color:var(--muted);font-variant-numeric:tabular-nums}.sx-m .br-t .sx-pc.f{color:var(--orange-ink)}.sx-m .br-t.won .sx-pc{color:#000}
+.sx-m .br-t .sx-nm{flex:1;min-width:0;overflow-wrap:anywhere}
 .sx-tree .br-t{gap:5px;padding:4px 6px}.sx-tree .br-t i{flex-basis:16px}.sx-tree .br-t .sx-nm small{display:block}
-@media(max-width:600px){.sx-m .br-half .br-t:not(.w){display:grid;grid-template-columns:18px 22px minmax(0,1fr);gap:3px 6px}.sx-m .br-half .br-t i,.sx-m .br-half .br-t .tlogo{grid-row:1/3}.sx-m .br-half .sx-pc{grid-column:3}}
 /* projected bracket */
 .ps-sub h4{display:flex;align-items:center;justify-content:space-between;gap:8px}.ps .btn.br-btn{background:var(--orange)!important;border-color:var(--orange)!important;color:#000!important}.ps-sub h4 .br-btn{padding:5px 10px;font-size:13px;letter-spacing:0;text-transform:none;white-space:nowrap}
 .modal.tm.br{max-width:940px}.br-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}@media(max-width:760px){.br-two{grid-template-columns:minmax(0,1fr)}}
@@ -1633,7 +1632,7 @@ function viewPostseason(){psLoad();ptLoad(PSC);
   if(!PS)return '<div class="stack ps">'+sw+'<div class="panel empty"><p class="note">Loading the postseason…</p></div></div>';
   var me=PSC==='2A'&&psFind('Beecher'),h='<div class="stack ps">'+sw+'<div class="sechead"><h2>Class '+esc(PS.cls)+' Postseason</h2><p class="note">IHSA assignments as of '+esc(PS.ihsa)+'</p></div>';
   if(me)h+='<div class="panel ps-me"><div class="ps-seed num">#'+me.r.s+'</div><div><b>Beecher’s projected seed: #'+me.r.s+' of '+me.b.t.length+'</b><div class="note">'+esc(me.s.n)+' · Sub-sectional '+esc(me.b.n)+'</div></div><button class="btn" data-psjump="ps-bee">See the group ↓</button></div>';
-  h+='<p class="note">Projected seeds are not IHSA seeds. Teams in each sub-sectional are ordered by the average of their Class '+PSC+' ranks from MaxPreps and '+esc(PS.altn)+'. The better '+esc(PS.altn)+' rank breaks ties. When the lower of two back-to-back teams won more of their head-to-head games, those two swap seeds. The small number before a name is its Nesto top-25 rank. Tap a team for its card, or a sectional’s name for its bracket, with each team’s chance to win and room for your own picks.</p>';
+  h+='<p class="note">Projected seeds are not IHSA seeds. Teams in each sub-sectional are ordered by the average of their Class '+PSC+' ranks from MaxPreps and '+esc(PS.altn)+'. The better '+esc(PS.altn)+' rank breaks ties. When the lower of two back-to-back teams won more of their head-to-head games, those two swap seeds. The small number before a name is its Nesto top-25 rank. Tap a team for its card, or a sectional’s name for its bracket, where you can make your own picks.</p>';
   h+='<div class="ps-jump">'+PS.ss.map(function(S,i){return S.sec.map(function(s,j){return '<button class="btn" data-psjump="ps-'+i+'-'+j+'">'+esc(psShort(s,S))+'</button>';}).join('');}).join('')+'</div>';
   h+='<div class="ps-bar ps-final"><b>State Final Tournament</b><span>'+esc(PS.final)+'</span></div>';
   PS.ss.forEach(function(S,i){h+='<section><div class="ps-bar"><b>'+esc(S.n)+'</b>'+(S.d?'<span>'+esc(S.d)+'</span>':'')+'</div><div class="ps-grid">'+S.sec.map(function(s,j){
@@ -1651,12 +1650,7 @@ function brSplit(t){var A=[],B=[],mv=null;t.forEach(function(r){(r.s%4<2?A:B).pu
   return {r:[A,B],mv:mv};}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-pscls]');if(b&&b.dataset.pscls!==PSC){PSC=b.dataset.pscls;PS=PSA[PSC]||null;render();var n=document.querySelector('[data-pscls="'+PSC+'"]');if(n)n.focus({preventScroll:true});}});
 document.addEventListener('click',function(e){var b=e.target.closest('[data-psbr]');if(b)psBracket(b.dataset.psbr);});
-/* ---------- Projected sectional and regional brackets (Nathan 12/27: "click coal city sectional and whole projected sectional bracket comes up. And it's also clickable where you can fill in your own", "Don't have the bracket already filled out. Can you put %s chance to win. Each matchup. Similar to 538", "Should be projected regional bracket and projected sectional bracket"). Four regionals from brSplit(), then the sectional: the No. 1 seed's regional in one sub-sectional meets the No. 2 seed's regional in the other, as in all 32 IHSA 1A and 2A sectionals of 2025-26. Brackets start blank; tapping a team moves it on and the next matchup shows its win chances (data/odds.json, flapjacks/postseason/odds.py). The regional bracket is the same bracket showing one sub-sectional's two regionals. Picks stay in localStorage on the visitor's device with the matchups they were made from, so a seed refresh never breaks them. ---------- */
-var SBO=null,SBQ=0;
-function sbOdds(){if(SBO||SBQ)return;SBQ=1;fetch('data/odds.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.r){SBO=j;if(SB&&$('sx-body'))sbDraw();}else SBQ=0;}).catch(function(){SBQ=0;});}
-/* chance that team a beats team b; the host of a regional gets the home edge there */
-function sbP(L,id,a,b){if(!SBO||SBO.r[a]==null||SBO.r[b]==null)return null;var d=SBO.r[a]-SBO.r[b];if(id.charAt(0)==='r')L[+id.charAt(1)].forEach(function(t){if(t[2])d+=t[0]===a?SBO.h:t[0]===b?-SBO.h:0;});return 1/(1+Math.exp(-SBO.k*d));}
-function sbPc(p){var n=Math.round(p*100);return n<1?'<1%':n>99?'>99%':n+'%';}
+/* ---------- Projected sectional and regional brackets (Nathan 12/27: "click coal city sectional and whole projected sectional bracket comes up. And it's also clickable where you can fill in your own", "Don't have the bracket already filled out", "Take out the %s", "Also take out. Pick the favorites", "Should be projected regional bracket and projected sectional bracket"). Four regionals from brSplit(), then the sectional: the No. 1 seed's regional in one sub-sectional meets the No. 2 seed's regional in the other, as in all 32 IHSA 1A and 2A sectionals of 2025-26. Brackets start blank; tapping a team moves it on. The regional bracket is the same bracket showing one sub-sectional's two regionals. Picks stay in localStorage on the visitor's device with the matchups they were made from, so a seed refresh never breaks them. ---------- */
 var SB=null,SBM={};
 function sbFind(c,k){var o=null,P=PSA[c];if(P)P.ss.forEach(function(S){S.sec.forEach(function(s){if(!o&&sbKey(c,s)===k)o={P:P,S:S,s:s};});});return o;}
 function sbKey(c,s){return 'bb-brk-'+PSG+'-'+c+'-'+s.sub.reduce(function(a,b){return a.concat(b.t.map(function(r){return r.n;}));},[]).sort()[0];}
@@ -1674,16 +1668,14 @@ function sbState(){var f=sbFind(SB.c,SB.k),now=sbLayout(f.s),my=sbLoad(SB.k),L=m
   L.forEach(function(r){r.forEach(function(t){var x=psFind(t[0]);I[t[0]]={s:t[1],r:x?x.r:{n:t[0],w:0,l:0,s:t[1]}};});});
   function side(x){return x.t||W[x.g]||null;}
   function shown(id){return SB.r==null||id.charAt(0)==='r'&&R.indexOf(+id.charAt(1))>=0;}
-  function fav(id,a,b){var p=sbP(L,id,a,b),x=I[a].r.av,y=I[b].r.av;return p!=null?p>=.5?a:b:(x==null?999:x)<=(y==null?999:y)?a:b;}
-  function run(fill){W={};g.O.forEach(function(id){var a=side(g.G[id].a),b=side(g.G[id].b),p=P[id];if(p&&(p===a||p===b))W[id]=p;else if(fill&&a&&b&&shown(id))W[id]=fav(id,a,b);});return W;}
-  run(false);
-  return {f:f,L:L,R:R,G:g.G,O:g.O,V:g.O.filter(shown),I:I,W:W,my:my,side:side,run:run,stale:my&&JSON.stringify(my.L)!==JSON.stringify(now),now:now};}
+  g.O.forEach(function(id){var p=P[id];if(p&&(p===side(g.G[id].a)||p===side(g.G[id].b)))W[id]=p;});
+  return {f:f,L:L,R:R,G:g.G,O:g.O,V:g.O.filter(shown),I:I,W:W,my:my,side:side,stale:my&&JSON.stringify(my.L)!==JSON.stringify(now),now:now};}
 function sbHost(Z,i){var h=Z.L[i].filter(function(t){return t[2];})[0];return h?h[0]+' Regional':'Regional site to be announced';}
 function sbWait(Z,x){var q=Z.G[x.g];if(q.rd===0)return 'Winner of '+Z.I[q.a.t].s+' vs. '+Z.I[q.b.t].s;return q.rd===2?'Regional champion':'Semifinal winner';}
-function sbTeam(Z,id,x,y){var n=Z.side(x);if(!n)return '<div class="br-t w">'+sbWait(Z,x)+'</div>';
-  var t=Z.I[n],o=Z.side(y),won=Z.W[id]===n,p=o?sbP(Z.L,id,n,o):null,pc=p==null?'':sbPc(p);
-  return '<button class="br-t'+(n==='Beecher'?' me':'')+(won?' won':'')+'" data-sbg="'+id+'" data-sbt="'+esc(n)+'" aria-pressed="'+won+'"><i class="num">'+t.s+'</i>'+psLogo(t.r,'sm')+'<span class="sx-nm">'+esc(n)+(t.r.u?' <small>'+t.r.w+'–'+t.r.l+'</small>':'')+'</span>'+(pc?'<b class="sx-pc'+(p>=.5?' f':'')+'">'+pc.replace('<','&lt;').replace('>','&gt;')+'</b>':'')+'</button>';}
-function sbGame(Z,id){return '<div class="br-g">'+sbTeam(Z,id,Z.G[id].a,Z.G[id].b)+sbTeam(Z,id,Z.G[id].b,Z.G[id].a)+'</div>';}
+function sbTeam(Z,id,x){var n=Z.side(x);if(!n)return '<div class="br-t w">'+sbWait(Z,x)+'</div>';
+  var t=Z.I[n],won=Z.W[id]===n;
+  return '<button class="br-t'+(n==='Beecher'?' me':'')+(won?' won':'')+'" data-sbg="'+id+'" data-sbt="'+esc(n)+'" aria-pressed="'+won+'"><i class="num">'+t.s+'</i>'+psLogo(t.r,'sm')+'<span class="sx-nm">'+esc(n)+(t.r.u?' <small>'+t.r.w+'–'+t.r.l+'</small>':'')+'</span></button>';}
+function sbGame(Z,id){return '<div class="br-g">'+sbTeam(Z,id,Z.G[id].a)+sbTeam(Z,id,Z.G[id].b)+'</div>';}
 function sbLab(Z,id){return id==='xf'?'Sectional final':id.charAt(0)==='x'?'Sectional semifinal':id.charAt(2)==='f'?sbHost(Z,+id.charAt(1)):'';}
 /* wide screens: one connected bracket */
 function sbTree(Z,id){var g=Z.G[id],k=[g.a,g.b].filter(function(x){return x.g;}),l=sbLab(Z,id);
@@ -1695,15 +1687,15 @@ function sbPanels(Z){function reg(i){var k='r'+i,H=function(h){var s=k+'s'+h,q=[
   return '<div class="br-two">'+(SB.r==null?reg(0)+reg(1)+sec('x0')+reg(2)+reg(3)+sec('x1')+sec('xf'):Z.R.map(reg).join(''))+'</div>';}
 function sbDraw(){var Z=sbState(),el=$('sx-body');if(!el)return;var reg=SB.r!=null,ch=Z.W.xf,big=window.innerWidth>=1180,wide=big&&!reg,n=Z.V.filter(function(x){return Z.W[x];}).length,sup=/^TBA/.test(Z.f.S.n)?'super-sectional':Z.f.S.n;
   var h='<div class="sx-bar"><p class="note sx-how" role="status">Tap a team to send it to the next round. '+n+' of '+Z.V.length+' games picked. '+(SB.ns?'This browser won’t save picks, so they last only until you leave.':'Your picks are saved on this device only.')+'</p>'+
-    '<div class="sx-act"><button class="btn" id="sx-fill" data-sba="fill"'+(n===Z.V.length?' disabled':'')+'>Pick the favorites</button><button class="btn" id="sx-clear" data-sba="clear"'+(n?'':' disabled')+'>Start over</button></div></div>'+
+    '<div class="sx-act"><button class="btn" id="sx-clear" data-sba="clear"'+(n?'':' disabled')+'>Start over</button></div></div>'+
     (Z.stale?'<p class="note sx-stale">The projected seeds have changed since you started. Your bracket keeps the matchups you picked from. Clear all your picks in this sectional to use the new ones.</p>':'')+
     (reg?'':'<div class="sx-ch"><span>Your sectional champion</span>'+(ch?'<b>'+psLogo(Z.I[ch].r,'sm')+esc(ch)+'</b><em>Moves on to the '+esc(sup)+'</em>':'<b class="no">Not picked yet</b>')+'</div>')+
     (wide?'<div class="sx-tree"><div class="sx-hd"><span>Quarterfinals</span><span>Semifinals</span><span>Regional finals</span><span>Sectional semifinals</span><span>Sectional final</span></div>'+sbTree(Z,'xf')+'</div>':sbPanels(Z))+
     (reg?'<p style="margin:14px 0 0"><button class="btn on" data-sbo="'+esc(SB.k)+'" data-sbc="'+esc(SB.c)+'">Projected sectional bracket</button></p>':'');
   var mv=Z.stale?[]:Z.f.s.sub.filter(function(b,i){return !reg||i===SB.r;}).map(function(b){return brSplit(b.t).mv;}).filter(Boolean);
-  h+='<p class="note" style="margin-top:12px;font-size:12.5px">'+(SBO?'Win chances come from every score this season, adjusted for the opponent and home court. They update daily. The regional host gets a small home edge. ':'')+mv.map(function(m){return 'No. '+m.h.s+' '+esc(m.h.n)+' and No. '+m.o.s+' '+esc(m.o.n)+' trade places to put each host at its own site. ';}).join('')+(reg?'Matchups are projected from this site’s seeds. IHSA has not set the regional pairings.':'Matchups are projected from this site’s seeds, and sectional semifinals follow the pattern IHSA used in 2025–26. IHSA has not set the pairings.')+'</p>';
+  h+='<p class="note" style="margin-top:12px;font-size:12.5px">'+mv.map(function(m){return 'No. '+m.h.s+' '+esc(m.h.n)+' and No. '+m.o.s+' '+esc(m.o.n)+' trade places to put each host at its own site. ';}).join('')+(reg?'Matchups are projected from this site’s seeds. IHSA has not set the regional pairings.':'Matchups are projected from this site’s seeds, and sectional semifinals follow the pattern IHSA used in 2025–26. IHSA has not set the pairings.')+'</p>';
   el.innerHTML=h;SB.w=big;}
-function sbOpen(c,k,sub){var f=sbFind(c,k);if(!f)return;SB={c:c,k:k,r:sub==null?null:+sub};sbOdds();document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
+function sbOpen(c,k,sub){var f=sbFind(c,k);if(!f)return;SB={c:c,k:k,r:sub==null?null:+sub};document.querySelectorAll('.ovl').forEach(function(x){x.remove();});
   var o=document.createElement('div'),reg=SB.r!=null;o.className='ovl';
   o.innerHTML='<div class="modal tm br sx-m'+(reg?' sx-r':'')+'" role="dialog" aria-modal="true" aria-labelledby="sx-h"><div class="tm-hero"><div class="pv-top"><span class="pv-eye">Projected '+(reg?'regional':'sectional')+' bracket</span><button class="pv-x" id="sx-close" aria-label="Close">✕</button></div><h2 id="sx-h" class="tm-name">'+(reg?'<button class="plink" data-sbo="'+esc(k)+'" data-sbc="'+esc(c)+'">'+esc(f.s.n)+'</button>':'<span>'+esc(f.s.n)+'</span>')+'</h2><h3 style="margin-top:8px">'+(reg?'Sub-sectional '+esc(f.s.sub[SB.r].n)+' · ':'')+'Class '+esc(c)+(reg?'':' · '+esc(f.S.n))+'</h3></div><div id="sx-body"></div></div>';
   document.body.appendChild(o);sbDraw();function close(){o.remove();document.removeEventListener('keydown',kd);}function kd(e){if(!o.isConnected)document.removeEventListener('keydown',kd);else if(e.key==='Escape')close();}
@@ -1713,7 +1705,6 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-sbo]
   b=e.target.closest('[data-sba],[data-sbg]');if(!b||!SB||!b.closest('.sx-m'))return;var d=b.dataset,id=b.id;
   var Z=sbState(),j=Z.my||{v:1,L:Z.now,P:{}};
   if(d.sba==='clear'){if(!SB.sure){SB.sure=setTimeout(function(){if(SB)SB.sure=0;var x=$('sx-clear');if(x)x.textContent='Start over';},4000);b.textContent='Tap again to clear your picks';return;}clearTimeout(SB.sure);SB.sure=0;j.P=Object.assign({},Z.W);Z.V.forEach(function(x){delete j.P[x];});id='sx-close';}
-  else if(d.sba==='fill'){j.P=Object.assign({},Z.run(true));id='sx-clear';}
   else{j.P=Object.assign({},Z.W);if(j.P[d.sbg]===d.sbt)delete j.P[d.sbg];else j.P[d.sbg]=d.sbt;}
   SBM[SB.k]=j;j.P=Object.assign({},sbState().W);sbSave(SB.k,Object.keys(j.P).length?j:null);
   if(SB.sure&&d.sba!=='clear'){clearTimeout(SB.sure);SB.sure=0;}
