@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-27T17:51:04-06:00",
+ "updated": "2026-12-27T18:20:44-06:00",
  "days": [
   {
    "date": "2026-12-27",
@@ -26,11 +26,11 @@
     },
     {
      "a": "Christ the King",
-     "as": 18,
+     "as": 46,
      "b": "Manteno",
-     "bs": 10,
+     "bs": 31,
      "live": true,
-     "clock": "End Q1"
+     "clock": "End Q3"
     }
    ]
   }
