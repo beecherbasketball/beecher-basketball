@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T15:59:17-06:00",
+ "updated": "2026-12-28T16:05:07-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -45,7 +45,7 @@
      "b": "Reed-Custer",
      "bs": 32,
      "live": true,
-     "clock": "3rd 5:56"
+     "clock": "Half"
     }
    ]
   },
