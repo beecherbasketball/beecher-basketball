@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T11:05:00-06:00",
+ "updated": "2026-12-28T11:44:00-06:00",
  "days": [
   {
    "date": "2026-12-27",
@@ -124,10 +124,9 @@
     "a": "Beecher Girls",
     "b": "Reed-Custer",
     "xb": true,
-    "as": 44,
-    "bs": 21,
-    "live": true,
-    "clock": "Half"
+    "as": 63,
+    "bs": 46,
+    "ot": false
    }
   ]
  },
