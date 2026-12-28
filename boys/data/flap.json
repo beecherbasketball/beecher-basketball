@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T13:07:29-06:00",
+ "updated": "2026-12-28T13:28:33-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -21,11 +21,19 @@
     },
     {
      "a": "Dwight",
-     "as": 47,
+     "as": 55,
      "b": "Seneca",
-     "bs": 49,
+     "bs": 65,
      "live": true,
-     "clock": "3rd 0:22"
+     "clock": "4th 0:52"
+    },
+    {
+     "a": "Momence",
+     "as": 26,
+     "b": "Grant Park",
+     "bs": 16,
+     "live": true,
+     "clock": "Live"
     }
    ]
   },
@@ -62,12 +70,6 @@
  "upcoming": {
   "date": "2026-12-28",
   "games": [
-   {
-    "a": "Grant Park",
-    "b": "Momence",
-    "time": "1:00 PM",
-    "neutral": true
-   },
    {
     "a": "Manteno",
     "b": "Peotone",
