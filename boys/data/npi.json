@@ -833,6 +833,54 @@
    "sos": 33,
    "npi": 25,
    "of": 148
+  },
+  "Elmwood Park": {
+   "c": "3A",
+   "npi": 64,
+   "sos": 123,
+   "of": 151,
+   "enr": 941
+  },
+  "Hall": {
+   "c": "2A",
+   "npi": 45,
+   "sos": 69,
+   "of": 178,
+   "enr": 369
+  },
+  "Ridgewood [AlWood/Cambridge]": {
+   "c": "1A",
+   "npi": 188,
+   "sos": 83,
+   "of": 255,
+   "enr": 220
+  },
+  "Timothy Christian": {
+   "c": "2A",
+   "npi": 36,
+   "sos": 101,
+   "of": 178
+  },
+  "West Aurora": {
+   "c": "4A",
+   "npi": 66,
+   "sos": 141,
+   "of": 148,
+   "enr": 3368
+  },
+  "Reavis": {
+   "c": "4A",
+   "npi": 131,
+   "sos": 139,
+   "of": 148,
+   "enr": 1885
+  },
+  "Flanagan-Cornell": {
+   "c": "1A",
+   "npi": 60,
+   "sos": 16,
+   "of": 255,
+   "enr": 99
   }
  }
 }

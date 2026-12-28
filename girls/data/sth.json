@@ -1,7 +1,7 @@
 {
  "src": "Small Town Hoops (smalltownhoops.com/girls), class power rankings",
  "model": "2026-12-27T15:46:41",
- "updated": "2026-12-27T19:15:00-06:00",
+ "updated": "2026-12-27T19:35:00-06:00",
  "teams": {
   "Andrew": {
    "c": "4A",
@@ -646,6 +646,55 @@
    "of": 169,
    "s": 213,
    "pw": 6.4
+  },
+  "Evanston": {
+   "c": "4A",
+   "r": 11,
+   "of": 147,
+   "s": 15,
+   "pw": 23
+  },
+  "Oregon": {
+   "c": "2A",
+   "r": 128,
+   "of": 169,
+   "s": 442,
+   "pw": -10
+  },
+  "Proviso East": {
+   "c": "4A",
+   "r": 88,
+   "of": 147,
+   "s": 279,
+   "pw": -4.4
+  },
+  "Reavis": {
+   "c": "4A",
+   "r": 102,
+   "of": 147,
+   "s": 349,
+   "pw": -10.1
+  },
+  "Sherrard": {
+   "c": "2A",
+   "r": 61,
+   "of": 169,
+   "s": 228,
+   "pw": 5.2
+  },
+  "Warren Township": {
+   "c": "4A",
+   "r": 81,
+   "of": 147,
+   "s": 241,
+   "pw": -3.4
+  },
+  "West Chicago": {
+   "c": "4A",
+   "r": 119,
+   "of": 147,
+   "s": 410,
+   "pw": -14.8
   }
  }
 }
