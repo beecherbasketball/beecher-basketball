@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T14:08:01-06:00",
+ "updated": "2026-12-28T14:27:56-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -33,6 +33,14 @@
      "bs": 31,
      "live": true,
      "clock": "3rd 1:40"
+    },
+    {
+     "a": "Manteno",
+     "as": 15,
+     "b": "Peotone",
+     "bs": 15,
+     "live": true,
+     "clock": "End 1st"
     }
    ]
   },
@@ -69,12 +77,6 @@
  "upcoming": {
   "date": "2026-12-28",
   "games": [
-   {
-    "a": "Manteno",
-    "b": "Peotone",
-    "time": "2:00 PM",
-    "neutral": true
-   },
    {
     "a": "Flanagan-Cornell",
     "b": "Reed-Custer",
