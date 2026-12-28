@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T16:12:05-06:00",
+ "updated": "2026-12-28T16:32:18-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -41,19 +41,19 @@
     },
     {
      "a": "Flanagan-Cornell",
-     "as": 30,
+     "as": 51,
      "b": "Reed-Custer",
-     "bs": 39,
+     "bs": 53,
      "live": true,
-     "clock": "3rd 4:25"
+     "clock": "4th 1:36"
     },
     {
      "a": "Fulton",
-     "as": 6,
+     "as": 14,
      "b": "Knoxville",
-     "bs": 13,
+     "bs": 25,
      "live": true,
-     "clock": "1st"
+     "clock": "2nd 0:09"
     }
    ]
   },
