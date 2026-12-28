@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T12:48:28-06:00",
+ "updated": "2026-12-28T13:07:29-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -21,11 +21,11 @@
     },
     {
      "a": "Dwight",
-     "as": 36,
+     "as": 47,
      "b": "Seneca",
-     "bs": 35,
+     "bs": 49,
      "live": true,
-     "clock": "3rd 2:11"
+     "clock": "3rd 0:22"
     }
    ]
   },
