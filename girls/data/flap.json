@@ -1,11 +1,79 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-27T13:00:00-06:00",
+ "updated": "2026-12-28T06:05:00-06:00",
  "days": [],
  "upcoming": {
-  "date": "2026-12-27",
-  "games": []
+  "date": "2026-12-28",
+  "games": [
+   {
+    "a": "Oak Forest",
+    "b": "Proviso East",
+    "time": "9:00 AM",
+    "home": "Proviso East"
+   },
+   {
+    "a": "Thornridge",
+    "b": "Crete-Monee",
+    "time": "9:00 AM",
+    "home": "Crete-Monee"
+   },
+   {
+    "a": "Manteno",
+    "b": "Joliet Catholic",
+    "time": "11:30 AM",
+    "home": "Joliet Catholic",
+    "neutral": true
+   },
+   {
+    "a": "Reavis",
+    "b": "Bradley-Bourbonnais",
+    "time": "1:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Peotone",
+    "b": "Richards",
+    "time": "2:30 PM",
+    "home": "Peotone"
+   },
+   {
+    "a": "Andrew",
+    "b": "Warren Township",
+    "time": "3:00 PM",
+    "home": "Warren Township"
+   },
+   {
+    "a": "Kankakee",
+    "b": "Evanston",
+    "time": "3:00 PM",
+    "home": "Evanston"
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Roanoke-Benson",
+    "time": "6:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Sherrard",
+    "b": "Bishop McNamara",
+    "time": "6:30 PM",
+    "home": "Bishop McNamara"
+   },
+   {
+    "a": "Coal City",
+    "b": "West Chicago",
+    "time": "8:00 PM",
+    "home": "West Chicago"
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Erie-Prophetstown",
+    "time": "5:30 PM",
+    "xb": true
+   }
+  ]
  },
  "fill": {
   "from": "2026-12-23",

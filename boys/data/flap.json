@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-27T18:41:08-06:00",
+ "updated": "2026-12-28T06:05:00-06:00",
  "days": [
   {
    "date": "2026-12-27",
@@ -34,8 +34,99 @@
   }
  ],
  "upcoming": {
-  "date": "2026-12-27",
-  "games": []
+  "date": "2026-12-28",
+  "games": [
+   {
+    "a": "Coal City",
+    "b": "Wilmington",
+    "time": "10:30 AM",
+    "neutral": true
+   },
+   {
+    "a": "Dwight",
+    "b": "Seneca",
+    "time": "12:00 PM",
+    "home": "Seneca"
+   },
+   {
+    "a": "Grant Park",
+    "b": "Momence",
+    "time": "1:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Manteno",
+    "b": "Peotone",
+    "time": "2:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Flanagan-Cornell",
+    "b": "Reed-Custer",
+    "time": "3:00 PM",
+    "home": "Reed-Custer"
+   },
+   {
+    "a": "Clifton Central",
+    "b": "St. Anne",
+    "time": "4:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Fulton",
+    "b": "Knoxville",
+    "time": "4:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Hall",
+    "b": "Gardner-South Wilmington",
+    "time": "6:00 PM",
+    "home": "Gardner-South Wilmington"
+   },
+   {
+    "a": "Elmwood Park",
+    "b": "IC Catholic Prep",
+    "time": "7:00 PM",
+    "home": "IC Catholic Prep"
+   },
+   {
+    "a": "Orion",
+    "b": "Forreston",
+    "time": "7:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Morris",
+    "b": "Timothy Christian",
+    "time": "7:00 PM",
+    "home": "Timothy Christian"
+   },
+   {
+    "a": "West Aurora",
+    "b": "Pontiac",
+    "time": "7:30 PM",
+    "home": "Pontiac"
+   },
+   {
+    "a": "El Paso-Gridley",
+    "b": "Bishop McNamara",
+    "time": "9:30 PM",
+    "home": "Bishop McNamara"
+   },
+   {
+    "a": "East Dubuque",
+    "b": "Ridgewood [AlWood/Cambridge]",
+    "time": "TBA",
+    "home": "Ridgewood [AlWood/Cambridge]"
+   },
+   {
+    "a": "Reed-Custer",
+    "b": "Beecher Girls",
+    "time": "10:00 AM",
+    "xb": true
+   }
+  ]
  },
  "fill": {
   "from": "2026-12-23",
