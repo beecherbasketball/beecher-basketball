@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T16:18:03-06:00",
+ "updated": "2026-12-29T16:26:16-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -32,12 +32,12 @@
     },
     {
      "a": "Beecher Boys",
-     "as": 16,
+     "as": 25,
      "b": "Kewanee",
-     "bs": 15,
+     "bs": 21,
      "xb": true,
      "live": true,
-     "clock": "Q2 6:08"
+     "clock": "Q2 1:37"
     }
    ]
   }
