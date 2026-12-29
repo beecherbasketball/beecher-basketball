@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T21:00:28-06:00",
+ "updated": "2026-12-28T21:34:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -51,14 +51,6 @@
      "as": 42,
      "b": "Knoxville",
      "bs": 40
-    },
-    {
-     "a": "Clifton Central",
-     "as": 30,
-     "b": "St. Anne",
-     "bs": 18,
-     "live": true,
-     "clock": "Half"
     },
     {
      "a": "Gardner-South Wilmington",
@@ -138,28 +130,7 @@
  ],
  "upcoming": {
   "date": "2026-12-28",
-  "games": [
-   {
-    "a": "Morris",
-    "b": "Timothy Christian",
-    "time": "7:00 PM",
-    "home": "Timothy Christian"
-   },
-   {
-    "a": "El Paso-Gridley",
-    "b": "Bishop McNamara",
-    "time": "9:30 PM",
-    "home": "Bishop McNamara"
-   },
-   {
-    "a": "Beecher Girls",
-    "b": "Reed-Custer",
-    "xb": true,
-    "as": 63,
-    "bs": 46,
-    "ot": false
-   }
-  ]
+  "games": []
  },
  "fill": {
   "from": "2026-12-23",

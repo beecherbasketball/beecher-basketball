@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T20:33:00-06:00",
+ "updated": "2026-12-28T21:34:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -61,44 +61,20 @@
      "b": "Oak Forest",
      "bs": 29,
      "ot": false
+    },
+    {
+     "a": "WC (CO-OP)",
+     "as": 63,
+     "b": "Dwight",
+     "bs": 31,
+     "ot": false
     }
    ]
   }
  ],
  "upcoming": {
   "date": "2026-12-28",
-  "games": [
-   {
-    "a": "Oak Forest",
-    "b": "Proviso East",
-    "time": "9:00 AM",
-    "home": "Proviso East"
-   },
-   {
-    "a": "Prairie Central",
-    "b": "Roanoke-Benson",
-    "time": "6:00 PM",
-    "neutral": true
-   },
-   {
-    "a": "Sherrard",
-    "b": "Bishop McNamara",
-    "time": "6:30 PM",
-    "home": "Bishop McNamara"
-   },
-   {
-    "a": "Coal City",
-    "b": "West Chicago",
-    "time": "8:00 PM",
-    "home": "West Chicago"
-   },
-   {
-    "a": "Beecher Boys",
-    "b": "Erie-Prophetstown",
-    "time": "5:30 PM",
-    "xb": true
-   }
-  ]
+  "games": []
  },
  "fill": {
   "from": "2026-12-23",
