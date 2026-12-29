@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T19:17:54-06:00",
+ "updated": "2026-12-28T19:32:56-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -62,19 +62,19 @@
     },
     {
      "a": "Hall",
-     "as": 19,
+     "as": 28,
      "b": "Gardner-South Wilmington",
-     "bs": 18,
+     "bs": 30,
      "live": true,
-     "clock": "Half"
+     "clock": "3rd 0:31"
     },
     {
      "a": "Forreston",
-     "as": 10,
+     "as": 26,
      "b": "Orion",
-     "bs": 20,
+     "bs": 41,
      "live": true,
-     "clock": "1st 0:01"
+     "clock": "2nd 1:29"
     }
    ]
   },
