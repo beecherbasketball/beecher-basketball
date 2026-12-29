@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T18:47:00-06:00",
+ "updated": "2026-12-28T20:33:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -47,6 +47,20 @@
      "b": "Reavis",
      "bs": 51,
      "ot": false
+    },
+    {
+     "a": "Crete-Monee",
+     "as": 66,
+     "b": "Thornridge",
+     "bs": 6,
+     "ot": false
+    },
+    {
+     "a": "Crete-Monee",
+     "as": 57,
+     "b": "Oak Forest",
+     "bs": 29,
+     "ot": false
     }
    ]
   }
@@ -59,12 +73,6 @@
     "b": "Proviso East",
     "time": "9:00 AM",
     "home": "Proviso East"
-   },
-   {
-    "a": "Thornridge",
-    "b": "Crete-Monee",
-    "time": "9:00 AM",
-    "home": "Crete-Monee"
    },
    {
     "a": "Prairie Central",

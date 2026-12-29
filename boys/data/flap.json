@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T20:31:00-06:00",
+ "updated": "2026-12-28T20:33:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -87,6 +87,13 @@
      "bs": 36,
      "live": true,
      "clock": "3rd 2:53"
+    },
+    {
+     "a": "East Dubuque",
+     "as": 69,
+     "b": "Ridgewood [AlWood/Cambridge]",
+     "bs": 29,
+     "ot": false
     }
    ]
   },
@@ -134,12 +141,6 @@
     "b": "Bishop McNamara",
     "time": "9:30 PM",
     "home": "Bishop McNamara"
-   },
-   {
-    "a": "East Dubuque",
-    "b": "Ridgewood [AlWood/Cambridge]",
-    "time": "TBA",
-    "home": "Ridgewood [AlWood/Cambridge]"
    },
    {
     "a": "Beecher Girls",
