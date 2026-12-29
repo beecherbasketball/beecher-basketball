@@ -687,6 +687,20 @@
    "sos": 4.6867,
    "sosRank": 51,
    "of": 136
+  },
+  "Litchfield": {
+   "cls": "2A",
+   "rank": 39,
+   "sos": -1.0274,
+   "sosRank": 108,
+   "of": 170
+  },
+  "Normal Community": {
+   "cls": "4A",
+   "rank": 43,
+   "sos": 4.7492,
+   "sosRank": 79,
+   "of": 147
   }
  }
 }

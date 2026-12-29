@@ -876,6 +876,55 @@
    "sos": 2.2615,
    "sosRank": 30,
    "of": 242
+  },
+  "Gibson City-Melvin-Sibley": {
+   "cls": "1A",
+   "rank": 95,
+   "sos": -2.5614,
+   "sosRank": 115,
+   "of": 242
+  },
+  "Marmion": {
+   "cls": "3A",
+   "rank": 14,
+   "sos": 1.1055,
+   "sosRank": 103,
+   "of": 147
+  },
+  "Monmouth United": {
+   "cls": "1A",
+   "rank": 156,
+   "sos": -0.827,
+   "sosRank": 85,
+   "of": 242
+  },
+  "Peoria Notre Dame": {
+   "cls": "2A",
+   "rank": 61,
+   "sos": 9.746,
+   "sosRank": 7,
+   "of": 163
+  },
+  "Rock Falls": {
+   "cls": "2A",
+   "rank": 157,
+   "sos": 3.6367,
+   "sosRank": 48,
+   "of": 163
+  },
+  "Westinghouse": {
+   "cls": "4A",
+   "rank": 79,
+   "sos": -2.555,
+   "sosRank": 138,
+   "of": 147
+  },
+  "Woodland": {
+   "cls": "1A",
+   "rank": 76,
+   "sos": -1.3246,
+   "sosRank": 93,
+   "of": 242
   }
  }
 }
