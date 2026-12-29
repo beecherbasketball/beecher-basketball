@@ -1,18 +1,18 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T09:31:00-06:00",
+ "updated": "2026-12-29T09:55:17-06:00",
  "days": [
   {
    "date": "2026-12-29",
    "games": [
     {
      "a": "Wilmington",
-     "as": 28,
+     "as": 34,
      "b": "Somonauk",
-     "bs": 27,
+     "bs": 43,
      "live": true,
-     "clock": "Half"
+     "clock": "Late 3rd"
     }
    ]
   }
