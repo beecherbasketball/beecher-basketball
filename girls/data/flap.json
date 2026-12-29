@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T21:54:00-06:00",
+ "updated": "2026-12-29T06:09:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -74,6 +74,13 @@
      "as": 74,
      "b": "Sherrard",
      "bs": 44,
+     "ot": false
+    },
+    {
+     "a": "West Chicago",
+     "as": 49,
+     "b": "Coal City",
+     "bs": 38,
      "ot": false
     }
    ]

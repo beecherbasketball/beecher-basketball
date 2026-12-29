@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T21:42:00-06:00",
+ "updated": "2026-12-29T06:09:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -88,6 +88,13 @@
      "as": 67,
      "b": "Kankakee",
      "bs": 40
+    },
+    {
+     "a": "El Paso-Gridley",
+     "as": 64,
+     "b": "Bishop McNamara",
+     "bs": 57,
+     "ot": false
     }
    ]
   },
