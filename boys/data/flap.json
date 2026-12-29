@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T19:52:46-06:00",
+ "updated": "2026-12-28T20:11:44-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -68,27 +68,27 @@
     },
     {
      "a": "Forreston",
-     "as": 31,
+     "as": 55,
      "b": "Orion",
-     "bs": 47,
+     "bs": 59,
      "live": true,
-     "clock": "3rd 4:29"
+     "clock": "4th 4:08"
     },
     {
      "a": "Elmwood Park",
-     "as": 24,
+     "as": 32,
      "b": "IC Catholic Prep",
-     "bs": 8,
+     "bs": 13,
      "live": true,
-     "clock": "2nd 0:15"
+     "clock": "3rd 3:36"
     },
     {
      "a": "West Aurora",
-     "as": 16,
+     "as": 30,
      "b": "Pontiac",
-     "bs": 15,
+     "bs": 23,
      "live": true,
-     "clock": "2nd 5:44"
+     "clock": "2nd 0:08"
     }
    ]
   },
