@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T18:05:00-06:00",
+ "updated": "2026-12-28T18:16:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -13,7 +13,7 @@
      "bs": 24,
      "xb": true,
      "live": true,
-     "clock": "Half"
+     "clock": "Q3 6:41"
     },
     {
      "a": "Joliet Catholic",
