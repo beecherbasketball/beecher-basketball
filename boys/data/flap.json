@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T20:34:33-06:00",
+ "updated": "2026-12-28T20:35:24-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -92,6 +92,14 @@
      "b": "Ridgewood [AlWood/Cambridge]",
      "bs": 29,
      "ot": false
+    },
+    {
+     "a": "Bradley-Bourbonnais",
+     "as": 36,
+     "b": "Kankakee",
+     "bs": 17,
+     "live": true,
+     "clock": "Half"
     }
    ]
   },
