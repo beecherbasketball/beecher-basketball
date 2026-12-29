@@ -5,7 +5,7 @@ MODE=push    : compares each team's schedule (bg-state in girls/boys index.html)
                'notify <girls|boys|both>: Title | Body' found in the pushed commit messages.
 MODE=gameday : sends "Game day" alerts for today's games (Central time), with the preview's first sentence.
 """
-import json, os, re, subprocess, sys, urllib.request, datetime
+import hashlib, json, os, re, subprocess, sys, urllib.request, datetime
 BASE = "https://beecherbasketball.github.io/beecher-basketball/"
 TEAMS = ("girls", "boys")
 APP = open("onesignal_app_id.txt").read().strip() if os.path.exists("onesignal_app_id.txt") else ""
@@ -34,7 +34,9 @@ def send(team, title, body, hash_=""):
     data = {"app_id": APP, "target_channel": "push", "filters": filters,
             "headings": {"en": title}, "contents": {"en": body or title},
             "url": BASE + ("boys/" if team == "boys" else "girls/") + hash_,
-            "chrome_web_icon": BASE + "icon-192.png"}
+            "chrome_web_icon": BASE + "icon-192.png",
+            # without its own topic, OneSignal lets each new alert replace the last one
+            "web_push_topic": hashlib.sha256(f"{team}|{title}|{datetime.date.today()}".encode()).hexdigest()[:24]}
     print("SEND", team, "|", title, "|", body)
     if os.environ.get("DRY"): return 0
     if not KEY: print("  FAILED: ONESIGNAL_API_KEY secret missing"); return 1
