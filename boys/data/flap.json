@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T17:26:14-06:00",
+ "updated": "2026-12-29T17:49:51-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -46,11 +46,19 @@
     },
     {
      "a": "Reed-Custer",
-     "as": 24,
+     "as": 40,
      "b": "Woodland",
-     "bs": 40,
+     "bs": 58,
      "live": true,
-     "clock": "3rd 7:06"
+     "clock": "4th 4:10"
+    },
+    {
+     "a": "East Dubuque",
+     "as": 13,
+     "b": "Peoria Notre Dame",
+     "bs": 13,
+     "live": true,
+     "clock": "2nd 2:42"
     }
    ]
   }
@@ -63,12 +71,6 @@
     "b": "IC Catholic Prep",
     "time": "7:00 PM",
     "home": "IC Catholic Prep"
-   },
-   {
-    "a": "East Dubuque",
-    "b": "Peoria Notre Dame",
-    "time": "5:30 PM",
-    "neutral": true
    },
    {
     "a": "Monmouth United",
