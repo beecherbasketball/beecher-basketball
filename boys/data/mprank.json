@@ -925,6 +925,13 @@
    "sos": -1.3246,
    "sosRank": 93,
    "of": 242
+  },
+  "Peoria Manual": {
+   "cls": "2A",
+   "rank": 112,
+   "sos": 13.0384,
+   "sosRank": 1,
+   "of": 163
   }
  }
 }
