@@ -1,19 +1,19 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T18:36:00-06:00",
+ "updated": "2026-12-28T18:42:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
    "games": [
     {
      "a": "Beecher Boys",
-     "as": 37,
+     "as": 41,
      "b": "Erie-Prophetstown",
-     "bs": 52,
+     "bs": 60,
      "xb": true,
      "live": true,
-     "clock": "Q4 3:35"
+     "clock": "Q4 0:50"
     },
     {
      "a": "Joliet Catholic",
