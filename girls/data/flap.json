@@ -1,17 +1,23 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T09:12:00-06:00",
- "days": [],
+ "updated": "2026-12-29T12:02:06-06:00",
+ "days": [
+  {
+   "date": "2026-12-29",
+   "games": [
+    {
+     "a": "Reed-Custer",
+     "as": 55,
+     "b": "Reavis",
+     "bs": 40
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-29",
   "games": [
-   {
-    "a": "Reed-Custer",
-    "b": "Reavis",
-    "time": "10:00 AM",
-    "neutral": true
-   },
    {
     "a": "Normal Community",
     "b": "Kankakee",
