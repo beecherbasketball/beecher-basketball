@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T20:38:52-06:00",
+ "updated": "2026-12-28T20:54:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -100,6 +100,13 @@
      "bs": 27,
      "live": true,
      "clock": "End 3rd"
+    },
+    {
+     "a": "Peoria Notre Dame",
+     "as": 58,
+     "b": "Annawan",
+     "bs": 48,
+     "ot": false
     }
    ]
   },
