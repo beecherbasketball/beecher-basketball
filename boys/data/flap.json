@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T14:49:21-06:00",
+ "updated": "2026-12-29T14:50:00-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -29,6 +29,14 @@
      "as": 64,
      "b": "Seneca",
      "bs": 38
+    },
+    {
+     "a": "Joliet Catholic",
+     "as": 70,
+     "b": "Beecher Girls",
+     "bs": 48,
+     "ot": false,
+     "xb": true
     }
    ]
   }
@@ -97,13 +105,6 @@
     "b": "Marmion",
     "time": "8:30 PM",
     "home": "Marmion"
-   },
-   {
-    "a": "Beecher Girls",
-    "b": "Joliet Catholic",
-    "time": "1:00 PM",
-    "neutral": true,
-    "xb": true
    }
   ]
  },
