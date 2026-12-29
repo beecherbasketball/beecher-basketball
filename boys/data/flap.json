@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T10:55:00-06:00",
+ "updated": "2026-12-29T10:54:29-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -11,6 +11,14 @@
      "as": 59,
      "b": "Wilmington",
      "bs": 50
+    },
+    {
+     "a": "Coal City",
+     "as": 26,
+     "b": "Serena",
+     "bs": 19,
+     "live": true,
+     "clock": "2nd 7:40"
     }
    ]
   }
@@ -18,13 +26,6 @@
  "upcoming": {
   "date": "2026-12-29",
   "games": [
-   {
-    "a": "Coal City",
-    "b": "Serena",
-    "time": "10:30 AM",
-    "neutral": true,
-    "u": "https://www.youtube.com/@IrishLive/streams"
-   },
    {
     "a": "Dwight",
     "b": "Princeton",
