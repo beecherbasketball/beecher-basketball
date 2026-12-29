@@ -12,4 +12,4 @@ jobs:
       - uses: actions/checkout@v4
       - env:
           KEY: ${{ secrets.ONESIGNAL_API_KEY }}
-        run: python3 tools/alertcheck.py 2b7b185d-cdc3-430a-85ad-2ab798822627 2037d527-e074-4bae-818f-aebf861ed301 c91234b4-98fe-4d53-9a71-41ad976dda1f d1ff9608-bc1e-4aa9-b3cb-c5c5141be635 2dcaccf8-7008-4445-b5f8-162c859c94ab 6ebc37b5-88d8-4ea5-bf10-36db2340590d 2eab9939-fb53-4f50-8fa4-464e48355c8a 19e94c42-72f6-4a78-91e2-fd54e411b5f4 61bcb43f-3f9f-486b-a51c-f19b8c87fb63
+        run: python3 tools/subcheck.py
