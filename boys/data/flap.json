@@ -1,18 +1,25 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T09:12:00-06:00",
- "days": [],
+ "updated": "2026-12-29T09:31:00-06:00",
+ "days": [
+  {
+   "date": "2026-12-29",
+   "games": [
+    {
+     "a": "Wilmington",
+     "as": 28,
+     "b": "Somonauk",
+     "bs": 27,
+     "live": true,
+     "clock": "Half"
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-29",
   "games": [
-   {
-    "a": "Wilmington",
-    "b": "Somonauk",
-    "time": "9:00 AM",
-    "neutral": true,
-    "u": "https://www.youtube.com/@IrishLive/streams"
-   },
    {
     "a": "Coal City",
     "b": "Serena",
