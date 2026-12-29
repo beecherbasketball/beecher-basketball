@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T12:02:06-06:00",
+ "updated": "2026-12-29T14:35:00-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -11,6 +11,18 @@
      "as": 55,
      "b": "Reavis",
      "bs": 40
+    },
+    {
+     "a": "Manteno",
+     "as": 49,
+     "b": "Richards",
+     "bs": 34
+    },
+    {
+     "a": "Normal Community",
+     "as": 50,
+     "b": "Kankakee",
+     "bs": 23
     }
    ]
   }
@@ -18,18 +30,6 @@
  "upcoming": {
   "date": "2026-12-29",
   "games": [
-   {
-    "a": "Normal Community",
-    "b": "Kankakee",
-    "time": "11:00 AM",
-    "home": "Kankakee"
-   },
-   {
-    "a": "Manteno",
-    "b": "Richards",
-    "time": "11:30 AM",
-    "neutral": true
-   },
    {
     "a": "Crete-Monee",
     "b": "Butler",
