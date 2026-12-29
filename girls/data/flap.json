@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T15:02:10-06:00",
+ "updated": "2026-12-29T15:11:18-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -26,11 +26,11 @@
     },
     {
      "a": "Joliet Central",
-     "as": 24,
+     "as": 31,
      "b": "Andrew",
-     "bs": 29,
+     "bs": 35,
      "live": true,
-     "clock": "3rd 1:39"
+     "clock": "4th 6:51"
     }
    ]
   }
