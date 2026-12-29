@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T11:51:50-06:00",
+ "updated": "2026-12-29T12:11:01-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -17,6 +17,14 @@
      "as": 67,
      "b": "Serena",
      "bs": 51
+    },
+    {
+     "a": "Dwight",
+     "as": 0,
+     "b": "Princeton",
+     "bs": 5,
+     "live": true,
+     "clock": "1st 6:09"
     }
    ]
   }
@@ -24,13 +32,6 @@
  "upcoming": {
   "date": "2026-12-29",
   "games": [
-   {
-    "a": "Dwight",
-    "b": "Princeton",
-    "time": "12:00 PM",
-    "neutral": true,
-    "u": "https://www.youtube.com/@IrishLive/streams"
-   },
    {
     "a": "Rock Falls",
     "b": "Bishop McNamara",
