@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T20:11:44-06:00",
+ "updated": "2026-12-28T20:28:51-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -67,12 +67,10 @@
      "bs": 39
     },
     {
-     "a": "Forreston",
-     "as": 55,
-     "b": "Orion",
-     "bs": 59,
-     "live": true,
-     "clock": "4th 4:08"
+     "a": "Orion",
+     "as": 65,
+     "b": "Forreston",
+     "bs": 62
     },
     {
      "a": "Elmwood Park",
