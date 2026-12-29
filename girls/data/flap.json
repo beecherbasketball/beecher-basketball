@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-28T21:34:00-06:00",
+ "updated": "2026-12-28T21:54:00-06:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -67,6 +67,13 @@
      "as": 63,
      "b": "Dwight",
      "bs": 31,
+     "ot": false
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 74,
+     "b": "Sherrard",
+     "bs": 44,
      "ot": false
     }
    ]
