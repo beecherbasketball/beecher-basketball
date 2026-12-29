@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T10:54:29-06:00",
+ "updated": "2026-12-29T11:12:37-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -14,11 +14,11 @@
     },
     {
      "a": "Coal City",
-     "as": 26,
+     "as": 40,
      "b": "Serena",
-     "bs": 19,
+     "bs": 26,
      "live": true,
-     "clock": "2nd 7:40"
+     "clock": "Half"
     }
    ]
   }
