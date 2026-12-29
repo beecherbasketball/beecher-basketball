@@ -673,6 +673,20 @@
    "sos": -10.4,
    "sosRank": 158,
    "of": 179
+  },
+  "Eureka": {
+   "cls": "2A",
+   "rank": 19,
+   "sos": 4.9579,
+   "sosRank": 45,
+   "of": 170
+  },
+  "Butler": {
+   "cls": "3A",
+   "rank": 55,
+   "sos": 4.6867,
+   "sosRank": 51,
+   "of": 136
   }
  }
 }
