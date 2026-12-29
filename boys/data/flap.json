@@ -1,1 +1,193 @@
-{"label":"Flapjacks Out of Town Scoreboard","src":"MaxPreps","updated":"2026-12-29T16:05:02-06:00","days":[{"date":"2026-12-29","games":[{"a":"Somonauk","as":59,"b":"Wilmington","bs":50},{"a":"Coal City","as":67,"b":"Serena","bs":51},{"a":"Princeton","as":89,"b":"Dwight","bs":57},{"a":"Gibson City-Melvin-Sibley","as":64,"b":"Seneca","bs":38},{"a":"Joliet Catholic","as":70,"b":"Beecher Girls","bs":48,"ot":false,"xb":true},{"a":"Bishop McNamara","as":71,"b":"Rock Falls","bs":47}]}],"upcoming":{"date":"2026-12-29","games":[{"a":"IC Catholic Prep","b":"Westinghouse","time":"4:00 PM","home":"Westinghouse"},{"a":"Reed-Custer","b":"Woodland","time":"4:30 PM","neutral":true,"u":"https://www.youtube.com/@IrishLive/streams"},{"a":"East Dubuque","b":"Peoria Notre Dame","time":"5:30 PM","neutral":true},{"a":"Monmouth United","b":"Fulton","time":"5:30 PM","neutral":true},{"a":"Forreston","b":"Erie-Prophetstown","time":"5:30 PM","home":"Erie-Prophetstown"},{"a":"Peoria Manual","b":"Pontiac","time":"6:00 PM","home":"Pontiac"},{"a":"Orion","b":"Galena","time":"7:00 PM","neutral":true},{"a":"Gardner-South Wilmington","b":"Marquette","time":"7:30 PM","neutral":true,"u":"https://www.youtube.com/@IrishLive/streams"},{"a":"Morris","b":"Marmion","time":"8:30 PM","neutral":true,"site":"Plano","u":"https://www.nfhsnetwork.com/events/plano-high-school-plano-il/gamd76e85c675"}]},"fill":{"from":"2026-12-23","to":"2026-12-25","show":["rvc","leaders"]},"ahead":{"from":"2026-12-25","date":"2026-12-26","games":[{"a":"Christ the King","b":"Grant Park","time":"9:00 AM","neutral":true},{"a":"Willowbrook","b":"Lisle","time":"9:00 AM","neutral":true},{"a":"Somonauk","b":"Reed-Custer","time":"9:00 AM","neutral":true},{"a":"Prairie Central","b":"Delavan","time":"10:30 AM","neutral":true},{"a":"Gardner-South Wilmington","b":"Seneca","time":"10:30 AM"},{"a":"Flanagan-Cornell","b":"Dwight","time":"10:30 AM","neutral":true},{"a":"Indian Creek","b":"Wilmington","time":"12:00 PM","neutral":true},{"a":"Coal City","b":"Marquette","time":"12:00 PM","neutral":true},{"a":"St. Anne","b":"Corliss","time":"12:00 PM","neutral":true},{"a":"Manteno","b":"Clifton Central","time":"3:00 PM","neutral":true},{"a":"Peotone","b":"Momence","time":"6:00 PM","neutral":true}]}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-29T16:47:33-06:00",
+ "days": [
+  {
+   "date": "2026-12-29",
+   "games": [
+    {
+     "a": "Somonauk",
+     "as": 59,
+     "b": "Wilmington",
+     "bs": 50
+    },
+    {
+     "a": "Coal City",
+     "as": 67,
+     "b": "Serena",
+     "bs": 51
+    },
+    {
+     "a": "Princeton",
+     "as": 89,
+     "b": "Dwight",
+     "bs": 57
+    },
+    {
+     "a": "Gibson City-Melvin-Sibley",
+     "as": 64,
+     "b": "Seneca",
+     "bs": 38
+    },
+    {
+     "a": "Joliet Catholic",
+     "as": 70,
+     "b": "Beecher Girls",
+     "bs": 48,
+     "ot": false,
+     "xb": true
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 71,
+     "b": "Rock Falls",
+     "bs": 47
+    },
+    {
+     "a": "Reed-Custer",
+     "as": 4,
+     "b": "Woodland",
+     "bs": 3,
+     "live": true,
+     "clock": "1st 6:19"
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "date": "2026-12-29",
+  "games": [
+   {
+    "a": "IC Catholic Prep",
+    "b": "Westinghouse",
+    "time": "4:00 PM",
+    "home": "Westinghouse"
+   },
+   {
+    "a": "East Dubuque",
+    "b": "Peoria Notre Dame",
+    "time": "5:30 PM",
+    "neutral": true
+   },
+   {
+    "a": "Monmouth United",
+    "b": "Fulton",
+    "time": "5:30 PM",
+    "neutral": true
+   },
+   {
+    "a": "Forreston",
+    "b": "Erie-Prophetstown",
+    "time": "5:30 PM",
+    "home": "Erie-Prophetstown"
+   },
+   {
+    "a": "Peoria Manual",
+    "b": "Pontiac",
+    "time": "6:00 PM",
+    "home": "Pontiac"
+   },
+   {
+    "a": "Orion",
+    "b": "Galena",
+    "time": "7:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Gardner-South Wilmington",
+    "b": "Marquette",
+    "time": "7:30 PM",
+    "neutral": true,
+    "u": "https://www.youtube.com/@IrishLive/streams"
+   },
+   {
+    "a": "Morris",
+    "b": "Marmion",
+    "time": "8:30 PM",
+    "neutral": true,
+    "site": "Plano",
+    "u": "https://www.nfhsnetwork.com/events/plano-high-school-plano-il/gamd76e85c675"
+   }
+  ]
+ },
+ "fill": {
+  "from": "2026-12-23",
+  "to": "2026-12-25",
+  "show": [
+   "rvc",
+   "leaders"
+  ]
+ },
+ "ahead": {
+  "from": "2026-12-25",
+  "date": "2026-12-26",
+  "games": [
+   {
+    "a": "Christ the King",
+    "b": "Grant Park",
+    "time": "9:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Willowbrook",
+    "b": "Lisle",
+    "time": "9:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Somonauk",
+    "b": "Reed-Custer",
+    "time": "9:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Delavan",
+    "time": "10:30 AM",
+    "neutral": true
+   },
+   {
+    "a": "Gardner-South Wilmington",
+    "b": "Seneca",
+    "time": "10:30 AM"
+   },
+   {
+    "a": "Flanagan-Cornell",
+    "b": "Dwight",
+    "time": "10:30 AM",
+    "neutral": true
+   },
+   {
+    "a": "Indian Creek",
+    "b": "Wilmington",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Coal City",
+    "b": "Marquette",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "St. Anne",
+    "b": "Corliss",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Manteno",
+    "b": "Clifton Central",
+    "time": "3:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Peotone",
+    "b": "Momence",
+    "time": "6:00 PM",
+    "neutral": true
+   }
+  ]
+ }
+}
