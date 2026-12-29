@@ -1604,7 +1604,10 @@ function psFind(name){return psAny(function(r){return r.n===name;});}
 var PNM=null;
   fetch('data/logos.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j||!j.n)return;OL=j;if(!document.querySelector('.ovl'))render();}).catch(function(){});
 fetch('data/postnames.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j)return;PNM=j;if(TAB==='area'&&!document.querySelector('.ovl'))render();}).catch(function(){});
-function psName(t){if(!PNM||!t)return null;var n=PNM[t],k=rtKey(t),c=rtCan(t);if(!n)for(var x in PNM)if(rtKey(x)===k||rtCan(x)===c){n=PNM[x];break;}return n?psFind(n):null;}
+function psName(t){if(!PNM||!t)return null;var n=PNM[t],k=rtKey(t),c=rtCan(t);if(!n)for(var x in PNM)if(rtKey(x)===k||rtCan(x)===c){n=PNM[x];break;}if(!n)n=psByIhsa(k);return n?psFind(n):null;}
+/* Nathan 12/29 ("I think it should be consistent"): a 1A/2A team on Area Scores with no card of its own opens its Postseason card. When postnames.json has no entry, match the site name to the IHSA name: "Peoria Manual" = "Peoria (Manual)", "Aurora Christian" = "Aurora (A. Christian)". Only a single match counts, so two similar schools never get mixed up. */
+function psIhsaKeys(nm){var m=String(nm||'').match(/^(.*?)\s*\((.*)\)\s*$/);if(!m)return [rtKey(nm)];var town=m[1],raw=m[2];if(/^H\.\s*S\.$/i.test(raw))return [rtKey(town)];var inner=raw.replace(/\b([A-Z])\.(?=[\s-]|$)/g,function(a,l){return town.charAt(0).toUpperCase()===l?town:a;});var K=[rtKey(town+' '+raw),rtKey(town+' '+inner)];if(inner!==raw)K.push(rtKey(inner));return K;}
+function psByIhsa(k){var hit={};if(typeof PSA==='undefined')return null;psAny(function(r){if(psIhsaKeys(r.n).indexOf(k)>=0)hit[r.n]=1;return false;});var h=Object.keys(hit);return h.length===1?h[0]:null;}
 function psAvg(v){return v==null?'—':(v%1?v.toFixed(1):String(v));}
 function psOpen(name){if(name==='Beecher'){showRVCTeam('Beecher');return;}
   var f=psFind(name),c=f&&f.r.c;if(!f)return;
