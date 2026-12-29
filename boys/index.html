@@ -718,7 +718,7 @@ function safeUrl(u){u=String(u||'').trim();return /^https:\/\/[^\s"'<>]+$/i.test
   var OL={n:{},p:{},at:{}};
   function olImg(v,cls){cls=cls?' '+cls:'';if(typeof v==='string')return '<img class="tlogo'+cls+'" src="img/'+v+'.webp" alt="" width="28" height="28" loading="lazy">';
     var i=v%100;return '<span class="tlogo'+cls+'" aria-hidden="true" style="background:#fff url(img/opp-logos-'+Math.floor(v/100)+'.webp) '+(i%10/9*100).toFixed(3)+'% '+(Math.floor(i/10)/9*100).toFixed(3)+'%/1000% auto"></span>';}
-  function logo(t,cls,ev,ctx){var A=ctx&&OL.at[String(ctx).replace('https://www.maxpreps.com','').split('/basketball')[0]],v=A&&A[t],K=slug(t);if(v==null&&!LOGOS[ALIAS[K]||K])v=OL.n[t];if(v!=null&&v!==-1)return olImg(v,cls);
+  function logo(t,cls,ev,ctx){var A=ctx&&OL.at[String(ctx).replace('https://www.maxpreps.com','').split('/basketball')[0]],v=A?A[t]:null,K=slug(t);if(v==null&&!LOGOS[ALIAS[K]||K])v=OL.n[t];if(v!=null&&v!==-1)return olImg(v,cls);
     if(v===-1)return '<span class="tlogo blank'+(cls?' '+cls:'')+'" aria-hidden="true">'+esc(String(t||'?').charAt(0))+'</span>';return logo0(t,cls,ev);}
   function logo0(t,cls,ev){var k=slug(t);if((k==='tba'||!k)&&/RVC/.test(ev||''))k='rvc';k=ALIAS[k]||k;return LOGOS[k]?'<img class="tlogo'+(cls?' '+cls:'')+'" src="img/logos/'+k+'.webp" alt="" width="28" height="28" loading="lazy">':'<span class="tlogo blank'+(cls?' '+cls:'')+'" aria-hidden="true">'+esc(String(t||'?').charAt(0))+'</span>';}
 function tname(t){return '<span class="tcell">'+logo(t,'sm')+'<span>'+esc(t)+'</span></span>';}
