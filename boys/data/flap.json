@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T14:50:00-06:00",
+ "updated": "2026-12-29T16:05:02-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -37,6 +37,12 @@
      "bs": 48,
      "ot": false,
      "xb": true
+    },
+    {
+     "a": "Bishop McNamara",
+     "as": 71,
+     "b": "Rock Falls",
+     "bs": 47
     }
    ]
   }
@@ -44,12 +50,6 @@
  "upcoming": {
   "date": "2026-12-29",
   "games": [
-   {
-    "a": "Rock Falls",
-    "b": "Bishop McNamara",
-    "time": "12:30 PM",
-    "home": "Bishop McNamara"
-   },
    {
     "a": "IC Catholic Prep",
     "b": "Westinghouse",
