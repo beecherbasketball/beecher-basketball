@@ -1,136 +1,103 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T06:09:00-06:00",
- "days": [
-  {
-   "date": "2026-12-28",
-   "games": [
-    {
-     "a": "Coal City",
-     "as": 63,
-     "b": "Wilmington",
-     "bs": 34,
-     "ot": false
-    },
-    {
-     "a": "Prairie Central",
-     "as": 58,
-     "b": "Seymour",
-     "bs": 50
-    },
-    {
-     "a": "Seneca",
-     "as": 70,
-     "b": "Dwight",
-     "bs": 58,
-     "ot": false
-    },
-    {
-     "a": "Momence",
-     "as": 53,
-     "b": "Grant Park",
-     "bs": 44,
-     "ot": false
-    },
-    {
-     "a": "Peotone",
-     "as": 50,
-     "b": "Manteno",
-     "bs": 45
-    },
-    {
-     "a": "Reed-Custer",
-     "as": 59,
-     "b": "Flanagan-Cornell",
-     "bs": 54,
-     "ot": true
-    },
-    {
-     "a": "Fulton",
-     "as": 42,
-     "b": "Knoxville",
-     "bs": 40
-    },
-    {
-     "a": "Gardner-South Wilmington",
-     "as": 48,
-     "b": "Hall",
-     "bs": 39
-    },
-    {
-     "a": "Orion",
-     "as": 65,
-     "b": "Forreston",
-     "bs": 62
-    },
-    {
-     "a": "Elmwood Park",
-     "as": 60,
-     "b": "IC Catholic Prep",
-     "bs": 42
-    },
-    {
-     "a": "West Aurora",
-     "as": 73,
-     "b": "Pontiac",
-     "bs": 54
-    },
-    {
-     "a": "East Dubuque",
-     "as": 69,
-     "b": "Ridgewood [AlWood/Cambridge]",
-     "bs": 29,
-     "ot": false
-    },
-    {
-     "a": "Bradley-Bourbonnais",
-     "as": 67,
-     "b": "Kankakee",
-     "bs": 40
-    },
-    {
-     "a": "El Paso-Gridley",
-     "as": 64,
-     "b": "Bishop McNamara",
-     "bs": 57,
-     "ot": false
-    }
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "games": [
-    {
-     "a": "Clifton Central",
-     "as": 85,
-     "b": "Grant Park",
-     "bs": 20
-    },
-    {
-     "a": "Corliss",
-     "as": 51,
-     "b": "Peotone",
-     "bs": 34
-    },
-    {
-     "a": "St. Anne",
-     "as": 49,
-     "b": "Momence",
-     "bs": 44
-    },
-    {
-     "a": "Christ the King",
-     "as": 59,
-     "b": "Manteno",
-     "bs": 51
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-29T09:12:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-28",
-  "games": []
+  "date": "2026-12-29",
+  "games": [
+   {
+    "a": "Wilmington",
+    "b": "Somonauk",
+    "time": "9:00 AM",
+    "neutral": true,
+    "u": "https://www.youtube.com/@IrishLive/streams"
+   },
+   {
+    "a": "Coal City",
+    "b": "Serena",
+    "time": "10:30 AM",
+    "neutral": true,
+    "u": "https://www.youtube.com/@IrishLive/streams"
+   },
+   {
+    "a": "Dwight",
+    "b": "Princeton",
+    "time": "12:00 PM",
+    "neutral": true,
+    "u": "https://www.youtube.com/@IrishLive/streams"
+   },
+   {
+    "a": "Rock Falls",
+    "b": "Bishop McNamara",
+    "time": "12:30 PM",
+    "home": "Bishop McNamara"
+   },
+   {
+    "a": "Gibson City-Melvin-Sibley",
+    "b": "Seneca",
+    "time": "1:30 PM",
+    "home": "Seneca",
+    "u": "https://www.youtube.com/@IrishLive/streams"
+   },
+   {
+    "a": "IC Catholic Prep",
+    "b": "Westinghouse",
+    "time": "4:00 PM",
+    "home": "Westinghouse"
+   },
+   {
+    "a": "Reed-Custer",
+    "b": "Woodland",
+    "time": "4:30 PM",
+    "neutral": true,
+    "u": "https://www.youtube.com/@IrishLive/streams"
+   },
+   {
+    "a": "East Dubuque",
+    "b": "Peoria Notre Dame",
+    "time": "5:30 PM",
+    "neutral": true
+   },
+   {
+    "a": "Monmouth United",
+    "b": "Fulton",
+    "time": "5:30 PM",
+    "neutral": true
+   },
+   {
+    "a": "Forreston",
+    "b": "Erie-Prophetstown",
+    "time": "5:30 PM",
+    "home": "Erie-Prophetstown"
+   },
+   {
+    "a": "Orion",
+    "b": "Galena",
+    "time": "7:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Gardner-South Wilmington",
+    "b": "Marquette",
+    "time": "7:30 PM",
+    "neutral": true,
+    "u": "https://www.youtube.com/@IrishLive/streams"
+   },
+   {
+    "a": "Morris",
+    "b": "Marmion",
+    "time": "8:30 PM",
+    "home": "Marmion"
+   },
+   {
+    "a": "Beecher Girls",
+    "b": "Joliet Catholic",
+    "time": "1:00 PM",
+    "neutral": true,
+    "xb": true
+   }
+  ]
  },
  "fill": {
   "from": "2026-12-23",

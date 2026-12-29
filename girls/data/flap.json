@@ -1,94 +1,61 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T06:09:00-06:00",
- "days": [
-  {
-   "date": "2026-12-28",
-   "games": [
-    {
-     "a": "Erie-Prophetstown",
-     "as": 62,
-     "b": "Beecher Boys",
-     "bs": 41,
-     "xb": true,
-     "ot": false
-    },
-    {
-     "a": "Joliet Catholic",
-     "as": 60,
-     "b": "Manteno",
-     "bs": 30,
-     "ot": false
-    },
-    {
-     "a": "Evanston",
-     "as": 58,
-     "b": "Kankakee",
-     "bs": 36
-    },
-    {
-     "a": "Peotone",
-     "as": 53,
-     "b": "Richards",
-     "bs": 29,
-     "ot": false
-    },
-    {
-     "a": "Warren Township",
-     "as": 60,
-     "b": "Andrew",
-     "bs": 49,
-     "ot": false
-    },
-    {
-     "a": "Bradley-Bourbonnais",
-     "as": 63,
-     "b": "Reavis",
-     "bs": 51,
-     "ot": false
-    },
-    {
-     "a": "Crete-Monee",
-     "as": 66,
-     "b": "Thornridge",
-     "bs": 6,
-     "ot": false
-    },
-    {
-     "a": "Crete-Monee",
-     "as": 57,
-     "b": "Oak Forest",
-     "bs": 29,
-     "ot": false
-    },
-    {
-     "a": "WC (CO-OP)",
-     "as": 63,
-     "b": "Dwight",
-     "bs": 31,
-     "ot": false
-    },
-    {
-     "a": "Bishop McNamara",
-     "as": 74,
-     "b": "Sherrard",
-     "bs": 44,
-     "ot": false
-    },
-    {
-     "a": "West Chicago",
-     "as": 49,
-     "b": "Coal City",
-     "bs": 38,
-     "ot": false
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-29T09:12:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-28",
-  "games": []
+  "date": "2026-12-29",
+  "games": [
+   {
+    "a": "Reed-Custer",
+    "b": "Reavis",
+    "time": "10:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Normal Community",
+    "b": "Kankakee",
+    "time": "11:00 AM",
+    "home": "Kankakee"
+   },
+   {
+    "a": "Manteno",
+    "b": "Richards",
+    "time": "11:30 AM",
+    "neutral": true
+   },
+   {
+    "a": "Crete-Monee",
+    "b": "Butler",
+    "time": "12:00 PM",
+    "home": "Butler"
+   },
+   {
+    "a": "Bradley-Bourbonnais",
+    "b": "Peotone",
+    "time": "2:30 PM",
+    "home": "Peotone"
+   },
+   {
+    "a": "Eureka",
+    "b": "Bishop McNamara",
+    "time": "5:30 PM",
+    "neutral": true
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Litchfield",
+    "time": "7:30 PM",
+    "home": "Litchfield"
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Kewanee",
+    "time": "4:00 PM",
+    "neutral": true,
+    "xb": true
+   }
+  ]
  },
  "fill": {
   "from": "2026-12-23",
