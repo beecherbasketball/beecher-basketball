@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T12:52:00-06:00",
+ "updated": "2026-12-30T13:12:41-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -21,11 +21,11 @@
     },
     {
      "a": "Dwight",
-     "as": 12,
+     "as": 20,
      "b": "Mercer County",
-     "bs": 33,
+     "bs": 41,
      "live": true,
-     "clock": "2nd 3:56"
+     "clock": "3rd 5:43"
     }
    ]
   }
