@@ -1,1 +1,126 @@
-{"label":"Flapjacks Out of Town Scoreboard","src":"MaxPreps","updated":"2026-12-30T12:01:14-06:00","days":[{"date":"2026-12-30","games":[{"a":"Andrew","as":54,"b":"Plainfield South","bs":29,"home":"Plainfield South"},{"a":"Manteno","as":44,"b":"Reavis","bs":42}]}],"upcoming":{"date":"2026-12-30","games":[{"a":"Oak Forest","b":"Stagg","time":"10:30 AM","home":"Stagg"},{"a":"Richards","b":"Reed-Custer","time":"11:30 AM","neutral":true},{"a":"Hillcrest","b":"Crete-Monee","time":"12:00 PM","home":"Crete-Monee"},{"a":"Dwight","b":"Mercer County","time":"12:30 PM","home":"Mercer County"},{"a":"Oregon","b":"Iroquois West","time":"2:30 PM","home":"Iroquois West"},{"a":"Joliet Catholic","b":"Peotone","time":"2:30 PM","home":"Peotone"},{"a":"Kankakee","b":"Bloomington","time":"3:00 PM","home":"Bloomington"},{"a":"Coal City","b":"Evergreen Park","time":"3:30 PM","home":"Evergreen Park"},{"a":"Prairie Central","b":"Tolono Unity","time":"6:00 PM","neutral":true},{"a":"Paris","b":"Bishop McNamara","time":"7:30 PM","neutral":true}]},"fill":{"from":"2026-12-23","to":"2026-12-25","show":["rvc","leaders"]},"ahead":{"from":"2026-12-25","date":"2026-12-26","games":[{"a":"Astoria/VIT","b":"Dwight","time":"11:00 AM","neutral":true},{"a":"Beecher Boys","b":"Orion","time":"12:30 PM","neutral":true,"xb":true},{"a":"Beecher Boys","b":"Fulton","time":"3:30 PM","neutral":true,"xb":true}]}}
+{
+ "label": "Flapjacks Out of Town Scoreboard",
+ "src": "MaxPreps",
+ "updated": "2026-12-30T12:52:00-06:00",
+ "days": [
+  {
+   "date": "2026-12-30",
+   "games": [
+    {
+     "a": "Andrew",
+     "as": 54,
+     "b": "Plainfield South",
+     "bs": 29,
+     "home": "Plainfield South"
+    },
+    {
+     "a": "Manteno",
+     "as": 44,
+     "b": "Reavis",
+     "bs": 42
+    },
+    {
+     "a": "Dwight",
+     "as": 12,
+     "b": "Mercer County",
+     "bs": 33,
+     "live": true,
+     "clock": "2nd 3:56"
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "date": "2026-12-30",
+  "games": [
+   {
+    "a": "Oak Forest",
+    "b": "Stagg",
+    "time": "10:30 AM",
+    "home": "Stagg"
+   },
+   {
+    "a": "Richards",
+    "b": "Reed-Custer",
+    "time": "11:30 AM",
+    "neutral": true
+   },
+   {
+    "a": "Hillcrest",
+    "b": "Crete-Monee",
+    "time": "12:00 PM",
+    "home": "Crete-Monee"
+   },
+   {
+    "a": "Oregon",
+    "b": "Iroquois West",
+    "time": "2:30 PM",
+    "home": "Iroquois West"
+   },
+   {
+    "a": "Joliet Catholic",
+    "b": "Peotone",
+    "time": "2:30 PM",
+    "home": "Peotone"
+   },
+   {
+    "a": "Kankakee",
+    "b": "Bloomington",
+    "time": "3:00 PM",
+    "home": "Bloomington"
+   },
+   {
+    "a": "Coal City",
+    "b": "Evergreen Park",
+    "time": "3:30 PM",
+    "home": "Evergreen Park"
+   },
+   {
+    "a": "Prairie Central",
+    "b": "Tolono Unity",
+    "time": "6:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Paris",
+    "b": "Bishop McNamara",
+    "time": "7:30 PM",
+    "neutral": true
+   }
+  ]
+ },
+ "fill": {
+  "from": "2026-12-23",
+  "to": "2026-12-25",
+  "show": [
+   "rvc",
+   "leaders"
+  ]
+ },
+ "ahead": {
+  "from": "2026-12-25",
+  "date": "2026-12-26",
+  "games": [
+   {
+    "a": "Astoria/VIT",
+    "b": "Dwight",
+    "time": "11:00 AM",
+    "neutral": true
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Orion",
+    "time": "12:30 PM",
+    "neutral": true,
+    "xb": true
+   },
+   {
+    "a": "Beecher Boys",
+    "b": "Fulton",
+    "time": "3:30 PM",
+    "neutral": true,
+    "xb": true
+   }
+  ]
+ }
+}
