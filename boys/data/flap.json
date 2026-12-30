@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T19:03:49-06:00",
+ "updated": "2026-12-29T19:07:16-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -58,11 +58,11 @@
     },
     {
      "a": "Peoria Manual",
-     "as": 16,
+     "as": 25,
      "b": "Pontiac",
-     "bs": 20,
+     "bs": 36,
      "live": true,
-     "clock": "3rd 4:39"
+     "clock": "4th 4:18"
     },
     {
      "a": "Erie-Prophetstown",
