@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T15:51:54-06:00",
+ "updated": "2026-12-30T16:25:09-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -37,6 +37,12 @@
      "as": 45,
      "b": "Reed-Custer",
      "bs": 35
+    },
+    {
+     "a": "Joliet Catholic",
+     "as": 55,
+     "b": "Peotone",
+     "bs": 26
     }
    ]
   }
@@ -55,12 +61,6 @@
     "b": "Crete-Monee",
     "time": "12:00 PM",
     "home": "Crete-Monee"
-   },
-   {
-    "a": "Joliet Catholic",
-    "b": "Peotone",
-    "time": "2:30 PM",
-    "home": "Peotone"
    },
    {
     "a": "Kankakee",
