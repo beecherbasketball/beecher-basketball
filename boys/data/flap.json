@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T19:33:00-06:00",
+ "updated": "2026-12-29T19:47:36-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -79,6 +79,14 @@
      "as": 72,
      "b": "Westinghouse",
      "bs": 67
+    },
+    {
+     "a": "Gardner-South Wilmington",
+     "as": 3,
+     "b": "Marquette",
+     "bs": 2,
+     "live": true,
+     "clock": "1st 6:36"
     }
    ]
   }
@@ -91,13 +99,6 @@
     "b": "Galena",
     "time": "7:00 PM",
     "neutral": true
-   },
-   {
-    "a": "Gardner-South Wilmington",
-    "b": "Marquette",
-    "time": "7:30 PM",
-    "neutral": true,
-    "u": "https://www.youtube.com/@IrishLive/streams"
    },
    {
     "a": "Morris",
