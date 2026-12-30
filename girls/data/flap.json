@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T11:21:00-06:00",
+ "updated": "2026-12-30T11:29:00-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -10,9 +10,9 @@
      "a": "Andrew",
      "as": 28,
      "b": "Plainfield South",
-     "bs": 20,
+     "bs": 22,
      "live": true,
-     "clock": "Q2 0:51",
+     "clock": "Q2 0:31",
      "home": "Plainfield South"
     }
    ]
