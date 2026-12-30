@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T14:42:44-06:00",
+ "updated": "2026-12-30T14:46:51-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -22,12 +22,12 @@
     },
     {
      "a": "Beecher Girls",
-     "as": 43,
+     "as": 46,
      "b": "Bradley-Bourbonnais",
-     "bs": 37,
+     "bs": 44,
      "xb": true,
      "live": true,
-     "clock": "Q4 2:18"
+     "clock": "Q4 0:45"
     }
    ]
   }
