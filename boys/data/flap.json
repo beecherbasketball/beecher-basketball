@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T17:11:56-06:00",
+ "updated": "2026-12-30T17:32:00-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -61,6 +61,12 @@
     "b": "Byron",
     "time": "7:00 PM",
     "neutral": true
+   },
+   {
+    "a": "Morris",
+    "b": "Mendota",
+    "time": "7:00 PM",
+    "home": "Mendota"
    }
   ]
  },
