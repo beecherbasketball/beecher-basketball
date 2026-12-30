@@ -1,6 +1,6 @@
 {
  "src": "MaxPreps Illinois class rankings (rank; SOS rank = Str. ranked within class)",
- "updated": "2026-12-29T21:45:00-06:00",
+ "updated": "2026-12-30T09:55:00-06:00",
  "teams": {
   "Clifton Central": {
    "cls": "1A",
@@ -947,19 +947,26 @@
    "sosRank": 84,
    "of": 147
   },
-  "Franklin Road Academy": {
-   "cls": "TN II-A",
-   "rank": 14,
-   "sos": 10.5061,
-   "sosRank": 4,
-   "of": 47
-  },
   "Taft": {
    "cls": "4A",
    "rank": 123,
    "sos": 5.975,
    "sosRank": 79,
    "of": 147
+  },
+  "Rantoul": {
+   "cls": "3A",
+   "rank": 78,
+   "sos": 7.7739,
+   "sosRank": 32,
+   "of": 147
+  },
+  "Franklin Road Academy": {
+   "cls": "TN II-A",
+   "rank": 14,
+   "sos": 10.5061,
+   "sosRank": 4,
+   "of": 47
   }
  }
 }
