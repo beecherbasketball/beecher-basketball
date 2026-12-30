@@ -1,115 +1,61 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T23:00:00-06:00",
- "days": [
-  {
-   "date": "2026-12-29",
-   "games": [
-    {
-     "a": "Somonauk",
-     "as": 59,
-     "b": "Wilmington",
-     "bs": 50
-    },
-    {
-     "a": "Coal City",
-     "as": 67,
-     "b": "Serena",
-     "bs": 51
-    },
-    {
-     "a": "Princeton",
-     "as": 89,
-     "b": "Dwight",
-     "bs": 57
-    },
-    {
-     "a": "Gibson City-Melvin-Sibley",
-     "as": 64,
-     "b": "Seneca",
-     "bs": 38
-    },
-    {
-     "a": "Joliet Catholic",
-     "as": 70,
-     "b": "Beecher Girls",
-     "bs": 48,
-     "ot": false,
-     "xb": true
-    },
-    {
-     "a": "Bishop McNamara",
-     "as": 71,
-     "b": "Rock Falls",
-     "bs": 47
-    },
-    {
-     "a": "Woodland",
-     "as": 67,
-     "b": "Reed-Custer",
-     "bs": 45
-    },
-    {
-     "a": "East Dubuque",
-     "as": 45,
-     "b": "Peoria Notre Dame",
-     "bs": 44
-    },
-    {
-     "a": "Pontiac",
-     "as": 47,
-     "b": "Peoria Manual",
-     "bs": 41
-    },
-    {
-     "a": "Erie-Prophetstown",
-     "as": 65,
-     "b": "Forreston",
-     "bs": 45
-    },
-    {
-     "a": "Monmouth United",
-     "as": 45,
-     "b": "Fulton",
-     "bs": 31
-    },
-    {
-     "a": "IC Catholic Prep",
-     "as": 72,
-     "b": "Westinghouse",
-     "bs": 67
-    },
-    {
-     "a": "Marquette",
-     "as": 54,
-     "b": "Gardner-South Wilmington",
-     "bs": 45
-    },
-    {
-     "a": "Orion",
-     "as": 58,
-     "b": "Galena",
-     "bs": 47
-    },
-    {
-     "a": "Lisle",
-     "as": 58,
-     "b": "Chicago Christian",
-     "bs": 47
-    },
-    {
-     "a": "Marmion",
-     "as": 74,
-     "b": "Morris",
-     "bs": 53
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-30T09:20:00-06:00",
+ "days": [],
  "upcoming": {
-  "date": "2026-12-29",
-  "games": []
+  "date": "2026-12-30",
+  "games": [
+   {
+    "a": "Joliet West",
+    "b": "Pontiac",
+    "time": "8:00 AM",
+    "home": "Pontiac"
+   },
+   {
+    "a": "Serena",
+    "b": "Dwight",
+    "time": "12:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Franklin Road Academy",
+    "b": "Bishop McNamara",
+    "time": "1:00 PM",
+    "neutral": true
+   },
+   {
+    "a": "Beecher Girls",
+    "b": "Bradley-Bourbonnais",
+    "time": "1:00 PM",
+    "xb": true,
+    "neutral": true
+   },
+   {
+    "a": "Rantoul",
+    "b": "Prairie Central",
+    "time": "2:00 PM",
+    "home": "Prairie Central"
+   },
+   {
+    "a": "Montini Catholic",
+    "b": "IC Catholic Prep",
+    "time": "3:00 PM",
+    "home": "IC Catholic Prep"
+   },
+   {
+    "a": "Taft",
+    "b": "Lisle",
+    "time": "4:30 PM",
+    "home": "Lisle"
+   },
+   {
+    "a": "East Dubuque",
+    "b": "Byron",
+    "time": "7:00 PM",
+    "neutral": true
+   }
+  ]
  },
  "fill": {
   "from": "2026-12-23",
