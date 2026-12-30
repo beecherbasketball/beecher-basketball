@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T21:48:02-06:00",
+ "updated": "2026-12-29T22:06:54-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -99,12 +99,10 @@
      "bs": 47
     },
     {
-     "a": "Morris",
-     "as": 41,
-     "b": "Marmion",
-     "bs": 56,
-     "live": true,
-     "clock": "4th 7:26"
+     "a": "Marmion",
+     "as": 74,
+     "b": "Morris",
+     "bs": 53
     }
    ]
   }
