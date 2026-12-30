@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T16:25:09-06:00",
+ "updated": "2026-12-30T16:46:38-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -43,6 +43,12 @@
      "as": 55,
      "b": "Peotone",
      "bs": 26
+    },
+    {
+     "a": "Kankakee",
+     "as": 54,
+     "b": "Bloomington",
+     "bs": 34
     }
    ]
   }
@@ -61,12 +67,6 @@
     "b": "Crete-Monee",
     "time": "12:00 PM",
     "home": "Crete-Monee"
-   },
-   {
-    "a": "Kankakee",
-    "b": "Bloomington",
-    "time": "3:00 PM",
-    "home": "Bloomington"
    },
    {
     "a": "Coal City",
