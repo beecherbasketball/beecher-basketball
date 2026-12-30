@@ -701,6 +701,27 @@
    "sos": 4.7492,
    "sosRank": 79,
    "of": 147
+  },
+  "Plainfield South": {
+   "cls": "4A",
+   "rank": 111,
+   "sos": -2.2428,
+   "sosRank": 118,
+   "of": 147
+  },
+  "Bloomington": {
+   "cls": "3A",
+   "rank": 87,
+   "sos": 7.8272,
+   "sosRank": 32,
+   "of": 136
+  },
+  "Paris": {
+   "cls": "2A",
+   "rank": 2,
+   "sos": 8.2138,
+   "sosRank": 16,
+   "of": 170
   }
  }
 }

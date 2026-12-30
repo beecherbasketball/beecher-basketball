@@ -932,6 +932,27 @@
    "sos": 13.0384,
    "sosRank": 1,
    "of": 163
+  },
+  "Joliet West": {
+   "cls": "4A",
+   "rank": 62,
+   "sos": 10.5678,
+   "sosRank": 26,
+   "of": 147
+  },
+  "Montini Catholic": {
+   "cls": "3A",
+   "rank": 67,
+   "sos": 3.0618,
+   "sosRank": 84,
+   "of": 147
+  },
+  "Franklin Road Academy": {
+   "cls": "TN II-A",
+   "rank": 14,
+   "sos": 10.5061,
+   "sosRank": 4,
+   "of": 47
   }
  }
 }
