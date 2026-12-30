@@ -1,8 +1,23 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T09:20:00-06:00",
- "days": [],
+ "updated": "2026-12-30T11:03:51-06:00",
+ "days": [
+  {
+   "date": "2026-12-30",
+   "games": [
+    {
+     "a": "Andrew",
+     "as": 26,
+     "b": "Plainfield South",
+     "bs": 18,
+     "live": true,
+     "clock": "Q2 1:33",
+     "home": "Plainfield South"
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-30",
   "games": [
@@ -11,12 +26,6 @@
     "b": "Manteno",
     "time": "10:00 AM",
     "neutral": true
-   },
-   {
-    "a": "Andrew",
-    "b": "Plainfield South",
-    "time": "10:30 AM",
-    "home": "Plainfield South"
    },
    {
     "a": "Oak Forest",
