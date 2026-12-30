@@ -1,17 +1,23 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T09:20:00-06:00",
- "days": [],
+ "updated": "2026-12-30T09:36:09-06:00",
+ "days": [
+  {
+   "date": "2026-12-30",
+   "games": [
+    {
+     "a": "Joliet West",
+     "as": 67,
+     "b": "Pontiac",
+     "bs": 45
+    }
+   ]
+  }
+ ],
  "upcoming": {
   "date": "2026-12-30",
   "games": [
-   {
-    "a": "Joliet West",
-    "b": "Pontiac",
-    "time": "8:00 AM",
-    "home": "Pontiac"
-   },
    {
     "a": "Serena",
     "b": "Dwight",
