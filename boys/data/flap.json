@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T20:06:04-06:00",
+ "updated": "2026-12-29T20:26:08-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -82,11 +82,11 @@
     },
     {
      "a": "Gardner-South Wilmington",
-     "as": 14,
+     "as": 21,
      "b": "Marquette",
-     "bs": 15,
+     "bs": 23,
      "live": true,
-     "clock": "2nd 3:35"
+     "clock": "3rd 6:25"
     },
     {
      "a": "Orion",
