@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T21:35:00-06:00",
+ "updated": "2026-12-29T22:35:00-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -46,7 +46,7 @@
     },
     {
      "a": "Butler",
-     "as": 47,
+     "as": 48,
      "b": "Crete-Monee",
      "bs": 43
     },
@@ -61,6 +61,12 @@
      "as": 50,
      "b": "Eureka",
      "bs": 48
+    },
+    {
+     "a": "Litchfield",
+     "as": 46,
+     "b": "Prairie Central",
+     "bs": 44
     }
    ]
   }
