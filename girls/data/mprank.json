@@ -1,6 +1,6 @@
 {
  "src": "MaxPreps Illinois class rankings (rank; SOS rank = Str. ranked within class)",
- "updated": "2026-12-28T09:25:00-06:00",
+ "updated": "2026-12-29T21:45:00-06:00",
  "teams": {
   "Oak Forest": {
    "cls": "3A",
@@ -721,6 +721,13 @@
    "rank": 2,
    "sos": 8.2138,
    "sosRank": 16,
+   "of": 170
+  },
+  "Mercer County": {
+   "cls": "2A",
+   "rank": 31,
+   "sos": 2.1086,
+   "sosRank": 79,
    "of": 170
   }
  }

@@ -1,6 +1,6 @@
 {
  "src": "MaxPreps Illinois class rankings (rank; SOS rank = Str. ranked within class)",
- "updated": "2026-12-28T09:25:00-06:00",
+ "updated": "2026-12-29T21:45:00-06:00",
  "teams": {
   "Clifton Central": {
    "cls": "1A",
@@ -953,6 +953,13 @@
    "sos": 10.5061,
    "sosRank": 4,
    "of": 47
+  },
+  "Taft": {
+   "cls": "4A",
+   "rank": 123,
+   "sos": 5.975,
+   "sosRank": 79,
+   "of": 147
   }
  }
 }
