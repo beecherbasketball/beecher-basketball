@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T14:11:24-06:00",
+ "updated": "2026-12-30T14:18:45-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -13,21 +13,21 @@
      "bs": 45
     },
     {
-     "a": "Beecher Girls",
-     "as": 25,
-     "b": "Bradley-Bourbonnais",
-     "bs": 24,
-     "xb": true,
-     "live": true,
-     "clock": "Half"
-    },
-    {
      "a": "Rantoul",
      "as": 17,
      "b": "Prairie Central",
      "bs": 22,
      "live": true,
      "clock": "2nd 8:00"
+    },
+    {
+     "a": "Beecher Girls",
+     "as": 31,
+     "b": "Bradley-Bourbonnais",
+     "bs": 26,
+     "xb": true,
+     "live": true,
+     "clock": "Q3 2:36"
     }
    ]
   }
