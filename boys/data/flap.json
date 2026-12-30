@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T18:48:07-06:00",
+ "updated": "2026-12-29T19:03:49-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -63,6 +63,18 @@
      "bs": 20,
      "live": true,
      "clock": "3rd 4:39"
+    },
+    {
+     "a": "Erie-Prophetstown",
+     "as": 65,
+     "b": "Forreston",
+     "bs": 45
+    },
+    {
+     "a": "Monmouth United",
+     "as": 45,
+     "b": "Fulton",
+     "bs": 31
     }
    ]
   }
@@ -75,18 +87,6 @@
     "b": "IC Catholic Prep",
     "time": "7:00 PM",
     "home": "IC Catholic Prep"
-   },
-   {
-    "a": "Monmouth United",
-    "b": "Fulton",
-    "time": "5:30 PM",
-    "neutral": true
-   },
-   {
-    "a": "Forreston",
-    "b": "Erie-Prophetstown",
-    "time": "5:30 PM",
-    "home": "Erie-Prophetstown"
    },
    {
     "a": "Orion",
