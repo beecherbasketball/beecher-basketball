@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T15:32:52-06:00",
+ "updated": "2026-12-30T15:51:54-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -27,12 +27,10 @@
      "bs": 33
     },
     {
-     "a": "Oregon",
-     "as": 26,
-     "b": "Iroquois West",
-     "bs": 36,
-     "live": true,
-     "clock": "4th 5:54"
+     "a": "Iroquois West",
+     "as": 41,
+     "b": "Oregon",
+     "bs": 33
     },
     {
      "a": "Richards",
