@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-29T21:40:00-06:00",
+ "updated": "2026-12-29T21:48:02-06:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -97,6 +97,14 @@
      "as": 58,
      "b": "Chicago Christian",
      "bs": 47
+    },
+    {
+     "a": "Morris",
+     "as": 41,
+     "b": "Marmion",
+     "bs": 56,
+     "live": true,
+     "clock": "4th 7:26"
     }
    ]
   }
