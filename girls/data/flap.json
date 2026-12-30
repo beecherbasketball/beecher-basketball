@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T14:32:00-06:00",
+ "updated": "2026-12-30T14:52:06-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -25,6 +25,14 @@
      "as": 62,
      "b": "Dwight",
      "bs": 33
+    },
+    {
+     "a": "Oregon",
+     "as": 6,
+     "b": "Iroquois West",
+     "bs": 16,
+     "live": true,
+     "clock": "2nd 5:07"
     }
    ]
   }
@@ -49,12 +57,6 @@
     "b": "Crete-Monee",
     "time": "12:00 PM",
     "home": "Crete-Monee"
-   },
-   {
-    "a": "Oregon",
-    "b": "Iroquois West",
-    "time": "2:30 PM",
-    "home": "Iroquois West"
    },
    {
     "a": "Joliet Catholic",
