@@ -1,23 +1,24 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T13:31:08-06:00",
+ "updated": "2026-12-30T14:32:00-06:00",
  "days": [
   {
    "date": "2026-12-30",
    "games": [
     {
      "a": "Andrew",
-     "as": 54,
+     "as": 59,
      "b": "Plainfield South",
-     "bs": 29,
+     "bs": 40,
      "home": "Plainfield South"
     },
     {
      "a": "Manteno",
      "as": 44,
      "b": "Reavis",
-     "bs": 42
+     "bs": 41,
+     "neutral": true
     },
     {
      "a": "Mercer County",
