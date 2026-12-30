@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T14:00:45-06:00",
+ "updated": "2026-12-30T14:11:24-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -20,6 +20,14 @@
      "xb": true,
      "live": true,
      "clock": "Half"
+    },
+    {
+     "a": "Rantoul",
+     "as": 17,
+     "b": "Prairie Central",
+     "bs": 22,
+     "live": true,
+     "clock": "2nd 8:00"
     }
    ]
   }
@@ -38,12 +46,6 @@
     "b": "Bishop McNamara",
     "time": "1:00 PM",
     "neutral": true
-   },
-   {
-    "a": "Rantoul",
-    "b": "Prairie Central",
-    "time": "2:00 PM",
-    "home": "Prairie Central"
    },
    {
     "a": "Montini Catholic",
