@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T20:38:26-06:00",
+ "updated": "2026-12-30T20:46:57-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -45,12 +45,10 @@
      "bs": 46
     },
     {
-     "a": "East Dubuque",
-     "as": 58,
-     "b": "Byron",
-     "bs": 68,
-     "live": true,
-     "clock": "4th 0:18"
+     "a": "Byron",
+     "as": 68,
+     "b": "East Dubuque",
+     "bs": 58
     }
    ]
   }

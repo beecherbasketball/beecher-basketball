@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T20:34:00-06:00",
+ "updated": "2026-12-30T20:47:15-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -63,6 +63,14 @@
      "bs": 25,
      "home": "Evergreen Park",
      "neutral": true
+    },
+    {
+     "a": "Paris",
+     "as": 2,
+     "b": "Bishop McNamara",
+     "bs": 0,
+     "live": true,
+     "clock": "1st 4:38"
     }
    ]
   }
@@ -80,12 +88,6 @@
     "a": "Prairie Central",
     "b": "Tolono Unity",
     "time": "6:00 PM",
-    "neutral": true
-   },
-   {
-    "a": "Paris",
-    "b": "Bishop McNamara",
-    "time": "7:30 PM",
     "neutral": true
    }
   ]
