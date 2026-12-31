@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T20:46:57-06:00",
+ "updated": "2026-12-30T21:34:00-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -49,26 +49,21 @@
      "as": 68,
      "b": "East Dubuque",
      "bs": 58
+    },
+    {
+     "a": "Taft",
+     "as": 45,
+     "b": "Lisle",
+     "bs": 32,
+     "home": "Lisle",
+     "neutral": true
     }
    ]
   }
  ],
  "upcoming": {
   "date": "2026-12-30",
-  "games": [
-   {
-    "a": "Serena",
-    "b": "Dwight",
-    "time": "12:00 PM",
-    "neutral": true
-   },
-   {
-    "a": "Taft",
-    "b": "Lisle",
-    "time": "4:30 PM",
-    "home": "Lisle"
-   }
-  ]
+  "games": []
  },
  "fill": {
   "from": "2026-12-23",
