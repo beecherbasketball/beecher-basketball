@@ -1,18 +1,18 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-31T11:59:53-06:00",
+ "updated": "2026-12-31T12:28:34-06:00",
  "days": [
   {
    "date": "2026-12-31",
    "games": [
     {
      "a": "Riverdale",
-     "as": 17,
+     "as": 36,
      "b": "Bishop McNamara",
-     "bs": 26,
+     "bs": 47,
      "live": true,
-     "clock": "Half"
+     "clock": "Q4 3:08"
     }
    ]
   }
