@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T19:38:45-06:00",
+ "updated": "2026-12-30T19:57:30-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -40,19 +40,19 @@
     },
     {
      "a": "Morris",
-     "as": 34,
+     "as": 44,
      "b": "Mendota",
-     "bs": 25,
+     "bs": 31,
      "live": true,
-     "clock": "Half"
+     "clock": "3rd 2:07"
     },
     {
      "a": "East Dubuque",
-     "as": 14,
+     "as": 23,
      "b": "Byron",
-     "bs": 22,
+     "bs": 35,
      "live": true,
-     "clock": "2nd 5:51"
+     "clock": "Half"
     }
    ]
   }
