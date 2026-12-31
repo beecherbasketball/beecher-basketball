@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-31T00:05:00-06:00",
+ "updated": "2026-12-31T06:08:00-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -11,7 +11,8 @@
      "as": 59,
      "b": "Plainfield South",
      "bs": 40,
-     "home": "Plainfield South"
+     "home": "Plainfield South",
+     "neutral": true
     },
     {
      "a": "Manteno",
@@ -54,7 +55,8 @@
      "a": "Crete-Monee",
      "as": 46,
      "b": "Hillcrest",
-     "bs": 29
+     "bs": 29,
+     "neutral": true
     },
     {
      "a": "Evergreen Park",
@@ -68,7 +70,16 @@
      "a": "Paris",
      "as": 55,
      "b": "Bishop McNamara",
-     "bs": 37
+     "bs": 37,
+     "neutral": true
+    },
+    {
+     "a": "Prairie Central",
+     "as": 49,
+     "b": "Tolono Unity",
+     "bs": 47,
+     "home": "Tolono Unity",
+     "neutral": true
     }
    ]
   }
