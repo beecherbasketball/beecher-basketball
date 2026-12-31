@@ -729,6 +729,27 @@
    "sos": -10.4,
    "sosRank": 158,
    "of": 179
+  },
+  "Parkview Christian Academy": {
+   "cls": "1A",
+   "rank": 45,
+   "sos": -1.3574,
+   "sosRank": 73,
+   "of": 178
+  },
+  "Lewistown": {
+   "cls": "1A",
+   "rank": 73,
+   "sos": -0.6856,
+   "sosRank": 63,
+   "of": 178
+  },
+  "Donovan": {
+   "cls": "1A",
+   "rank": 120,
+   "sos": -10.4,
+   "sosRank": 158,
+   "of": 179
   }
  }
 }
