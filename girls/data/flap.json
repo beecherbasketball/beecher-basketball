@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T19:24:56-06:00",
+ "updated": "2026-12-30T20:34:00-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -46,7 +46,7 @@
     },
     {
      "a": "Kankakee",
-     "as": 54,
+     "as": 53,
      "b": "Bloomington",
      "bs": 34
     },
@@ -55,6 +55,14 @@
      "as": 46,
      "b": "Hillcrest",
      "bs": 29
+    },
+    {
+     "a": "Evergreen Park",
+     "as": 40,
+     "b": "Coal City",
+     "bs": 25,
+     "home": "Evergreen Park",
+     "neutral": true
     }
    ]
   }
@@ -67,12 +75,6 @@
     "b": "Stagg",
     "time": "10:30 AM",
     "home": "Stagg"
-   },
-   {
-    "a": "Coal City",
-    "b": "Evergreen Park",
-    "time": "3:30 PM",
-    "home": "Evergreen Park"
    },
    {
     "a": "Prairie Central",
