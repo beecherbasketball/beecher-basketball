@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T19:24:56-06:00",
+ "updated": "2026-12-30T19:38:45-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -37,6 +37,22 @@
      "as": 64,
      "b": "IC Catholic Prep",
      "bs": 50
+    },
+    {
+     "a": "Morris",
+     "as": 34,
+     "b": "Mendota",
+     "bs": 25,
+     "live": true,
+     "clock": "Half"
+    },
+    {
+     "a": "East Dubuque",
+     "as": 14,
+     "b": "Byron",
+     "bs": 22,
+     "live": true,
+     "clock": "2nd 5:51"
     }
    ]
   }
@@ -55,18 +71,6 @@
     "b": "Lisle",
     "time": "4:30 PM",
     "home": "Lisle"
-   },
-   {
-    "a": "East Dubuque",
-    "b": "Byron",
-    "time": "7:00 PM",
-    "neutral": true
-   },
-   {
-    "a": "Morris",
-    "b": "Mendota",
-    "time": "7:00 PM",
-    "home": "Mendota"
    }
   ]
  },
