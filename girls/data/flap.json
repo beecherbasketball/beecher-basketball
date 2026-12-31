@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T20:47:15-06:00",
+ "updated": "2026-12-30T20:56:19-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -66,11 +66,11 @@
     },
     {
      "a": "Paris",
-     "as": 2,
+     "as": 18,
      "b": "Bishop McNamara",
-     "bs": 0,
+     "bs": 9,
      "live": true,
-     "clock": "1st 4:38"
+     "clock": "2nd 7:39"
     }
    ]
   }
