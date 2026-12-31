@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T17:32:00-06:00",
+ "updated": "2026-12-30T19:24:56-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -31,6 +31,12 @@
      "as": 66,
      "b": "Bishop McNamara",
      "bs": 45
+    },
+    {
+     "a": "Montini Catholic",
+     "as": 64,
+     "b": "IC Catholic Prep",
+     "bs": 50
     }
    ]
   }
@@ -43,12 +49,6 @@
     "b": "Dwight",
     "time": "12:00 PM",
     "neutral": true
-   },
-   {
-    "a": "Montini Catholic",
-    "b": "IC Catholic Prep",
-    "time": "3:00 PM",
-    "home": "IC Catholic Prep"
    },
    {
     "a": "Taft",
