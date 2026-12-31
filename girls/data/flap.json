@@ -1,7 +1,7 @@
 {
  "label": "Flapjacks Out of Town Scoreboard",
  "src": "MaxPreps",
- "updated": "2026-12-30T21:34:00-06:00",
+ "updated": "2026-12-30T22:09:21-06:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -63,6 +63,12 @@
      "bs": 25,
      "home": "Evergreen Park",
      "neutral": true
+    },
+    {
+     "a": "Paris",
+     "as": 55,
+     "b": "Bishop McNamara",
+     "bs": 37
     }
    ]
   }
