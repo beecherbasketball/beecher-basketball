@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2027-01-01",
  "note": "Team live-stream pages, checked Dec 13-14 2026 for recent home game streams.",
  "teams": {
   "Beecher": [
@@ -250,6 +250,14 @@
     "n": "Grace Christian",
     "bg": "#0A1E3A",
     "fg": "#9DB6E0"
+   }
+  ],
+  "Wilmington": [
+   {
+    "u": "https://fan.hudl.com/usa/il/wilmington/organization/8008/wilmington-high-school",
+    "n": "Wilmington",
+    "bg": "#4B2E83",
+    "fg": "#FFFFFF"
    }
   ]
  }
