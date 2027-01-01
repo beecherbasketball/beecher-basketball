@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:20:00-06:00",
+ "updated": "2026-12-31T22:50:00-06:00",
  "src": "Nesto Hoops NPI spreadsheet (class sheets: NPI and SOS rank within IHSA class)",
  "enrSrc": "IHSA 2026-27 winter enrollments (base enrollment)",
  "teams": {
@@ -890,8 +890,8 @@
   },
   "Mendon Unity": {
    "c": "1A",
-   "npi": 84,
-   "sos": 34,
+   "npi": 85,
+   "sos": 37,
    "of": 255
   },
   "Monmouth United": {
@@ -908,31 +908,31 @@
   },
   "Seymour": {
    "c": "1A",
-   "npi": 204,
+   "npi": 205,
    "sos": 14,
    "of": 255
   },
   "Woodland": {
    "c": "1A",
    "npi": 53,
-   "sos": 56,
+   "sos": 57,
    "of": 255
   },
   "Chicago Christian": {
    "c": "2A",
    "npi": 117,
-   "sos": 122,
+   "sos": 121,
    "of": 178
   },
   "Peoria Manual": {
    "c": "2A",
-   "npi": 123,
+   "npi": 124,
    "sos": 1,
    "of": 178
   },
   "Peoria Notre Dame": {
    "c": "2A",
-   "npi": 54,
+   "npi": 53,
    "sos": 18,
    "of": 178
   },
@@ -945,12 +945,12 @@
   "Joliet West": {
    "c": "4A",
    "npi": 63,
-   "sos": 39,
+   "sos": 42,
    "of": 148
   },
   "Marmion": {
    "c": "3A",
-   "npi": 5,
+   "npi": 4,
    "sos": 32,
    "of": 151
   },
@@ -963,7 +963,7 @@
   "Rantoul": {
    "c": "3A",
    "npi": 65,
-   "sos": 42,
+   "sos": 43,
    "of": 151
   },
   "Taft": {
@@ -974,7 +974,7 @@
   },
   "Westinghouse": {
    "c": "4A",
-   "npi": 74,
+   "npi": 73,
    "sos": 110,
    "of": 148
   }
